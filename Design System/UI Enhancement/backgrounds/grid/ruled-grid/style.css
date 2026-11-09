@@ -1,0 +1,1 @@
+.ue-scope .ue-ruled-grid { background-color: var(--ue-bg); background-image: linear-gradient(var(--ue-rule) 1px, transparent 1px), linear-gradient(90deg, var(--ue-rule) 1px, transparent 1px); background-size: calc(var(--ue-grid-size) * 2) calc(var(--ue-grid-size) * 2); padding: var(--ue-space-lg); }

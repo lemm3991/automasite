@@ -1,0 +1,15 @@
+{
+  "slug": "mudrovitsch-advogados",
+  "clientName": "Mudrovitsch Advogados",
+  "originalUrl": "https://www.mudrovitsch.adv.br/",
+  "redesignOpportunityScore": 89,
+  "aspects": {
+    "firstFoldImpact": 58,
+    "typographyHierarchy": 60,
+    "mobileExperience": 29,
+    "visualProofAwards": 65,
+    "frictionPoints": 82
+  },
+  "verdict": "READY_FOR_REDESIGN",
+  "auditDate": "2026-11-09T13:35:53.371Z"
+}

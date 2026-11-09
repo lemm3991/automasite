@@ -1,0 +1,4 @@
+.ue-scope .ue-nav-underline { display: flex; flex-wrap: wrap; gap: var(--ue-space-md); }
+.ue-scope .ue-nav-underline .ue-nav-link { position: relative; display: inline-flex; align-items: center; min-block-size: var(--ue-target-min); color: inherit; text-decoration: underline; text-underline-offset: .4em; }
+.ue-scope .ue-nav-underline .ue-nav-link:is(:hover,:focus-visible) { text-decoration-thickness: var(--ue-line-emphasis); }
+.ue-scope .ue-nav-underline .ue-nav-link:active { color: var(--ue-accent); }

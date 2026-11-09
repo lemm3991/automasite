@@ -1,0 +1,3 @@
+@media (prefers-reduced-motion: no-preference) { .ue-scope .ue-heading-arrival { animation: ue-heading-arrival var(--ue-duration-reveal) var(--ue-ease-out) both; } }
+.ue-scope .ue-heading-arrival { font: normal var(--ue-type-title)/var(--ue-leading-heading) var(--ue-font-heading); }
+@keyframes ue-heading-arrival { from { opacity: var(--ue-opacity-image); transform: translateY(var(--ue-distance-reveal)); } to { opacity: 1; transform: none; } }

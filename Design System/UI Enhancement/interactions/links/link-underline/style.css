@@ -1,0 +1,2 @@
+.ue-scope .ue-link-underline { text-decoration: underline; text-decoration-thickness: var(--ue-line-width); text-underline-offset: .2em; transition: text-underline-offset var(--ue-duration-fast) var(--ue-ease-standard); }
+.ue-scope .ue-link-underline:is(:hover,:focus-visible) { text-decoration-thickness: 2px; text-underline-offset: .35em; }

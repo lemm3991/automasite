@@ -1,0 +1,2952 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-ui-enhancement",
+  "version": "1.0.0",
+  "language": "pt-BR",
+  "integration": "manual-only",
+  "productionEnabled": false,
+  "scope": ".ue-scope",
+  "tokens": [
+    "tokens/motion.css",
+    "tokens/fluid-type.css",
+    "tokens/fluid-spacing.css",
+    "tokens/surfaces.css",
+    "tokens/shadows.css",
+    "tokens/radii.css"
+  ],
+  "runtime": "motion/reveal/reveal.js",
+  "preview": "previews/index.html",
+  "license": "LICENSE.md",
+  "entries": [
+    {
+      "id": "soft-reveal",
+      "title": "Reveal suave",
+      "category": "motion",
+      "family": "motion/reveal",
+      "summary": "Orientar a leitura ao entrar na área visível, sem bloquear conteúdo.",
+      "tags": [
+        "reveal",
+        "surgimento",
+        "scroll",
+        "fade",
+        "slide",
+        "clean",
+        "calm",
+        "restrained",
+        "humano"
+      ],
+      "intent": "Orientar a leitura ao entrar na área visível, sem bloquear conteúdo.",
+      "use_when": [
+        "Orientar a leitura ao entrar na área visível, sem bloquear conteúdo."
+      ],
+      "avoid_when": [
+        "Usar em wrapper livre de transform. Não animar o contêiner de um controle em uso."
+      ],
+      "intensity": 1,
+      "trigger": "viewport-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Observer disabled and active animations canceled. Content remains visible.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Usar em wrapper livre de transform. Não animar o contêiner de um controle em uso.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "motion/reveal/soft-reveal/style.css",
+        "example": "motion/reveal/soft-reveal/example.html",
+        "guide": "motion/reveal/soft-reveal/README.md",
+        "js": "motion/reveal/reveal.js",
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#soft-reveal",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Reveal suave",
+      "visualPurpose": "Orientar a leitura ao entrar na área visível, sem bloquear conteúdo.",
+      "goodFor": [
+        "medical",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": true,
+      "avoidWhen": [
+        "Usar em wrapper livre de transform. Não animar o contêiner de um controle em uso."
+      ],
+      "implementationPath": "motion/reveal/soft-reveal/style.css",
+      "interaction": "viewport-once",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "opacity-reveal",
+      "title": "Reveal por opacidade",
+      "category": "motion",
+      "family": "motion/reveal",
+      "summary": "Introduzir conteúdo onde transform já pertence a outro efeito.",
+      "tags": [
+        "fade",
+        "opacidade",
+        "reveal",
+        "fotografia",
+        "clean",
+        "calm",
+        "restrained",
+        "human"
+      ],
+      "intent": "Introduzir conteúdo onde transform já pertence a outro efeito.",
+      "use_when": [
+        "Introduzir conteúdo onde transform já pertence a outro efeito."
+      ],
+      "avoid_when": [
+        "Não usar como loading ou para esconder texto importante."
+      ],
+      "intensity": 1,
+      "trigger": "viewport-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Observer disabled and active animations canceled. Content remains visible.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Não usar como loading ou para esconder texto importante.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "motion/reveal/opacity-reveal/style.css",
+        "example": "motion/reveal/opacity-reveal/example.html",
+        "guide": "motion/reveal/opacity-reveal/README.md",
+        "js": "motion/reveal/reveal.js",
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#opacity-reveal",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Reveal por opacidade",
+      "visualPurpose": "Introduzir conteúdo onde transform já pertence a outro efeito.",
+      "goodFor": [
+        "medical",
+        "law",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": true,
+      "avoidWhen": [
+        "Não usar como loading ou para esconder texto importante."
+      ],
+      "implementationPath": "motion/reveal/opacity-reveal/style.css",
+      "interaction": "viewport-once",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "image-settle",
+      "title": "Imagem com entrada curta",
+      "category": "motion",
+      "family": "motion/image",
+      "summary": "Acrescentar uma chegada finita a uma imagem já dimensionada.",
+      "tags": [
+        "imagem",
+        "image",
+        "fotografia",
+        "entrada",
+        "editorial",
+        "dominante"
+      ],
+      "intent": "Acrescentar uma chegada finita a uma imagem já dimensionada.",
+      "use_when": [
+        "Acrescentar uma chegada finita a uma imagem já dimensionada."
+      ],
+      "avoid_when": [
+        "Não duplicar com reveal no mesmo nó; não usar em todas as imagens da página."
+      ],
+      "intensity": 1,
+      "trigger": "entry-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Não duplicar com reveal no mesmo nó; não usar em todas as imagens da página.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "motion/image/image-settle/style.css",
+        "example": "motion/image/image-settle/example.html",
+        "guide": "motion/image/image-settle/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#image-settle",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Imagem com entrada curta",
+      "visualPurpose": "Acrescentar uma chegada finita a uma imagem já dimensionada.",
+      "goodFor": [
+        "beauty",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Não duplicar com reveal no mesmo nó; não usar em todas as imagens da página."
+      ],
+      "implementationPath": "motion/image/image-settle/style.css",
+      "interaction": "entry-once",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "anchor-offset",
+      "title": "Âncora com respiro",
+      "category": "motion",
+      "family": "motion/scroll",
+      "summary": "Manter o destino de uma navegação por âncora legível abaixo de um header.",
+      "tags": [
+        "scroll",
+        "ancora",
+        "navegação",
+        "offset",
+        "clean",
+        "minimalista"
+      ],
+      "intent": "Manter o destino de uma navegação por âncora legível abaixo de um header.",
+      "use_when": [
+        "Manter o destino de uma navegação por âncora legível abaixo de um header."
+      ],
+      "avoid_when": [
+        "Ajustar margem ao header real. Não instala scroll suave global."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Ajustar margem ao header real. Não instala scroll suave global.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "motion/scroll/anchor-offset/style.css",
+        "example": "motion/scroll/anchor-offset/example.html",
+        "guide": "motion/scroll/anchor-offset/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#anchor-offset",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Âncora com respiro",
+      "visualPurpose": "Manter o destino de uma navegação por âncora legível abaixo de um header.",
+      "goodFor": [
+        "medical",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Ajustar margem ao header real. Não instala scroll suave global."
+      ],
+      "implementationPath": "motion/scroll/anchor-offset/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "bounded-stagger",
+      "title": "Stagger limitado",
+      "category": "motion",
+      "family": "motion/stagger",
+      "summary": "Definir uma ordem curta para poucas unidades de informação.",
+      "tags": [
+        "stagger",
+        "sequencia",
+        "reveal",
+        "cards",
+        "technical",
+        "clean",
+        "restrained"
+      ],
+      "intent": "Definir uma ordem curta para poucas unidades de informação.",
+      "use_when": [
+        "Definir uma ordem curta para poucas unidades de informação."
+      ],
+      "avoid_when": [
+        "Limite de atraso total 240ms no runtime. Não sequenciar grandes listas ou informações urgentes."
+      ],
+      "intensity": 1,
+      "trigger": "viewport-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Observer disabled and active animations canceled. Content remains visible.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Limite de atraso total 240ms no runtime. Não sequenciar grandes listas ou informações urgentes.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "motion/stagger/bounded-stagger/style.css",
+        "example": "motion/stagger/bounded-stagger/example.html",
+        "guide": "motion/stagger/bounded-stagger/README.md",
+        "js": "motion/reveal/reveal.js",
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#bounded-stagger",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Stagger limitado",
+      "visualPurpose": "Definir uma ordem curta para poucas unidades de informação.",
+      "goodFor": [
+        "industrial",
+        "medical",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": true,
+      "avoidWhen": [
+        "Limite de atraso total 240ms no runtime. Não sequenciar grandes listas ou informações urgentes."
+      ],
+      "implementationPath": "motion/stagger/bounded-stagger/style.css",
+      "interaction": "viewport-once",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "heading-arrival",
+      "title": "Título com chegada",
+      "category": "motion",
+      "family": "motion/typography",
+      "summary": "Dar ênfase ao título inteiro preservando a leitura por tecnologia assistiva.",
+      "tags": [
+        "tipografia",
+        "titulo",
+        "heading",
+        "entrada",
+        "premium",
+        "editorial",
+        "restrained"
+      ],
+      "intent": "Dar ênfase ao título inteiro preservando a leitura por tecnologia assistiva.",
+      "use_when": [
+        "Dar ênfase ao título inteiro preservando a leitura por tecnologia assistiva."
+      ],
+      "avoid_when": [
+        "Não dividir letras em spans nem atrasar a exibição de LCP; avaliar o hero real."
+      ],
+      "intensity": 1,
+      "trigger": "entry-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Não dividir letras em spans nem atrasar a exibição de LCP; avaliar o hero real.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "motion/typography/heading-arrival/style.css",
+        "example": "motion/typography/heading-arrival/example.html",
+        "guide": "motion/typography/heading-arrival/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#heading-arrival",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Título com chegada",
+      "visualPurpose": "Dar ênfase ao título inteiro preservando a leitura por tecnologia assistiva.",
+      "goodFor": [
+        "law",
+        "beauty",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Não dividir letras em spans nem atrasar a exibição de LCP; avaliar o hero real."
+      ],
+      "implementationPath": "motion/typography/heading-arrival/style.css",
+      "interaction": "entry-once",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "line-arrival",
+      "title": "Linha de assinatura finita",
+      "category": "motion",
+      "family": "motion/decorative",
+      "summary": "Pontuar uma entrada com uma linha que se desenha uma única vez.",
+      "tags": [
+        "linha",
+        "detalhe",
+        "decorativo",
+        "motion",
+        "assinatura",
+        "minimalista",
+        "technical",
+        "precision"
+      ],
+      "intent": "Pontuar uma entrada com uma linha que se desenha uma única vez.",
+      "use_when": [
+        "Pontuar uma entrada com uma linha que se desenha uma única vez."
+      ],
+      "avoid_when": [
+        "Decorativo: manter fora da árvore de acessibilidade. Não repetir em loop."
+      ],
+      "intensity": 1,
+      "trigger": "entry-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Decorativo: manter fora da árvore de acessibilidade. Não repetir em loop.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "motion/decorative/line-arrival/style.css",
+        "example": "motion/decorative/line-arrival/example.html",
+        "guide": "motion/decorative/line-arrival/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#line-arrival",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Linha de assinatura finita",
+      "visualPurpose": "Pontuar uma entrada com uma linha que se desenha uma única vez.",
+      "goodFor": [
+        "architecture",
+        "industrial",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Decorativo: manter fora da árvore de acessibilidade. Não repetir em loop."
+      ],
+      "implementationPath": "motion/decorative/line-arrival/style.css",
+      "interaction": "entry-once",
+      "source": "local-original",
+      "signatureCandidate": true,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "button-lift",
+      "title": "Botão com resposta curta",
+      "category": "interactions",
+      "family": "interactions/buttons",
+      "summary": "Confirmar hover e pressão com deslocamento discreto.",
+      "tags": [
+        "botao",
+        "button",
+        "hover",
+        "press",
+        "focus",
+        "cta",
+        "clean",
+        "restrained"
+      ],
+      "intent": "Confirmar hover e pressão com deslocamento discreto.",
+      "use_when": [
+        "Confirmar hover e pressão com deslocamento discreto."
+      ],
+      "avoid_when": [
+        "Escolher uma família de botão por projeto; o botão de demonstração não executa ações."
+      ],
+      "intensity": 1,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Local paint cost: clip-path, shadow or glass. Avoid large surfaces."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Escolher uma família de botão por projeto; o botão de demonstração não executa ações.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "interactions/buttons/button-lift/style.css",
+        "example": "interactions/buttons/button-lift/example.html",
+        "guide": "interactions/buttons/button-lift/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#button-lift",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Botão com resposta curta",
+      "visualPurpose": "Confirmar hover e pressão com deslocamento discreto.",
+      "goodFor": [
+        "medical",
+        "beauty",
+        "professional-services"
+      ],
+      "performanceCost": "medium",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Escolher uma família de botão por projeto; o botão de demonstração não executa ações."
+      ],
+      "implementationPath": "interactions/buttons/button-lift/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "button-sheen",
+      "title": "Botão com luz de passagem",
+      "category": "interactions",
+      "family": "interactions/buttons",
+      "summary": "Adicionar um brilho breve a um CTA principal quando houver hover.",
+      "tags": [
+        "botao",
+        "brilho",
+        "shimmer",
+        "cta",
+        "hero",
+        "expressive"
+      ],
+      "intent": "Adicionar um brilho breve a um CTA principal quando houver hover.",
+      "use_when": [
+        "Adicionar um brilho breve a um CTA principal quando houver hover."
+      ],
+      "avoid_when": [
+        "Um CTA de destaque. Não automatizar flashes ou repetir animação sem interação."
+      ],
+      "intensity": 2,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Um CTA de destaque. Não automatizar flashes ou repetir animação sem interação.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "interactions/buttons/button-sheen/style.css",
+        "example": "interactions/buttons/button-sheen/example.html",
+        "guide": "interactions/buttons/button-sheen/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#button-sheen",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Botão com luz de passagem",
+      "visualPurpose": "Adicionar um brilho breve a um CTA principal quando houver hover.",
+      "goodFor": [
+        "beauty",
+        "software"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Um CTA de destaque. Não automatizar flashes ou repetir animação sem interação."
+      ],
+      "implementationPath": "interactions/buttons/button-sheen/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "link-underline",
+      "title": "Link com sublinhado expressivo",
+      "category": "interactions",
+      "family": "interactions/links",
+      "summary": "Tornar links reconhecíveis e reagir também ao foco.",
+      "tags": [
+        "link",
+        "sublinhado",
+        "hover",
+        "focus",
+        "clean",
+        "restrained",
+        "minimalista"
+      ],
+      "intent": "Tornar links reconhecíveis e reagir também ao foco.",
+      "use_when": [
+        "Tornar links reconhecíveis e reagir também ao foco."
+      ],
+      "avoid_when": [
+        "Não depender apenas de cor; respeitar movimento reduzido no tempo de transição."
+      ],
+      "intensity": 1,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Não depender apenas de cor; respeitar movimento reduzido no tempo de transição.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "interactions/links/link-underline/style.css",
+        "example": "interactions/links/link-underline/example.html",
+        "guide": "interactions/links/link-underline/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#link-underline",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Link com sublinhado expressivo",
+      "visualPurpose": "Tornar links reconhecíveis e reagir também ao foco.",
+      "goodFor": [
+        "law",
+        "medical",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Não depender apenas de cor; respeitar movimento reduzido no tempo de transição."
+      ],
+      "implementationPath": "interactions/links/link-underline/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "card-elevation",
+      "title": "Card com foco coerente",
+      "category": "interactions",
+      "family": "interactions/cards",
+      "summary": "Dar ao card interativo uma resposta equivalente para mouse e teclado.",
+      "tags": [
+        "card",
+        "hover",
+        "foco",
+        "elevação",
+        "clean",
+        "human",
+        "calm"
+      ],
+      "intent": "Dar ao card interativo uma resposta equivalente para mouse e teclado.",
+      "use_when": [
+        "Dar ao card interativo uma resposta equivalente para mouse e teclado."
+      ],
+      "avoid_when": [
+        "Não aninhar botões ou links dentro de um card que já é link."
+      ],
+      "intensity": 1,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Local paint cost: clip-path, shadow or glass. Avoid large surfaces."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Não aninhar botões ou links dentro de um card que já é link.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "interactions/cards/card-elevation/style.css",
+        "example": "interactions/cards/card-elevation/example.html",
+        "guide": "interactions/cards/card-elevation/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#card-elevation",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Card com foco coerente",
+      "visualPurpose": "Dar ao card interativo uma resposta equivalente para mouse e teclado.",
+      "goodFor": [
+        "medical",
+        "beauty",
+        "professional-services"
+      ],
+      "performanceCost": "medium",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Não aninhar botões ou links dentro de um card que já é link."
+      ],
+      "implementationPath": "interactions/cards/card-elevation/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "nav-marker",
+      "title": "Navegação com estado atual",
+      "category": "interactions",
+      "family": "interactions/navigation",
+      "summary": "Distinguir a página atual sem depender de hover.",
+      "tags": [
+        "nav",
+        "navegação",
+        "current",
+        "estado",
+        "foco",
+        "technical",
+        "precision",
+        "clean"
+      ],
+      "intent": "Distinguir a página atual sem depender de hover.",
+      "use_when": [
+        "Distinguir a página atual sem depender de hover."
+      ],
+      "avoid_when": [
+        "O aria-current deve representar a rota real; este é um exemplo de estado, não roteamento."
+      ],
+      "intensity": 0,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "O aria-current deve representar a rota real; este é um exemplo de estado, não roteamento.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "interactions/navigation/nav-marker/style.css",
+        "example": "interactions/navigation/nav-marker/example.html",
+        "guide": "interactions/navigation/nav-marker/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#nav-marker",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Navegação com estado atual",
+      "visualPurpose": "Distinguir a página atual sem depender de hover.",
+      "goodFor": [
+        "industrial",
+        "medical",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "O aria-current deve representar a rota real; este é um exemplo de estado, não roteamento."
+      ],
+      "implementationPath": "interactions/navigation/nav-marker/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "native-accordion",
+      "title": "Accordion nativo",
+      "category": "interactions",
+      "family": "interactions/accordions",
+      "summary": "Exibir conteúdo sob demanda com teclado e fallback nativos.",
+      "tags": [
+        "accordion",
+        "faq",
+        "details",
+        "summary",
+        "abertura",
+        "clean",
+        "calm",
+        "technical"
+      ],
+      "intent": "Exibir conteúdo sob demanda com teclado e fallback nativos.",
+      "use_when": [
+        "Exibir conteúdo sob demanda com teclado e fallback nativos."
+      ],
+      "avoid_when": [
+        "Preservar o marcador nativo; não tornar texto essencial dependente de abertura."
+      ],
+      "intensity": 0,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Preservar o marcador nativo; não tornar texto essencial dependente de abertura.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "interactions/accordions/native-accordion/style.css",
+        "example": "interactions/accordions/native-accordion/example.html",
+        "guide": "interactions/accordions/native-accordion/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#native-accordion",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Accordion nativo",
+      "visualPurpose": "Exibir conteúdo sob demanda com teclado e fallback nativos.",
+      "goodFor": [
+        "medical",
+        "law",
+        "industrial",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Preservar o marcador nativo; não tornar texto essencial dependente de abertura."
+      ],
+      "implementationPath": "interactions/accordions/native-accordion/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "image-hover",
+      "title": "Imagem com aproximação leve",
+      "category": "interactions",
+      "family": "interactions/media",
+      "summary": "Confirmar que uma imagem clicável conduz a um destino.",
+      "tags": [
+        "imagem",
+        "media",
+        "zoom",
+        "hover",
+        "fotografia",
+        "editorial",
+        "dominante"
+      ],
+      "intent": "Confirmar que uma imagem clicável conduz a um destino.",
+      "use_when": [
+        "Confirmar que uma imagem clicável conduz a um destino."
+      ],
+      "avoid_when": [
+        "Usar apenas quando a imagem for interativa; touch mantém todo o conteúdo visível."
+      ],
+      "intensity": 1,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Usar apenas quando a imagem for interativa; touch mantém todo o conteúdo visível.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "interactions/media/image-hover/style.css",
+        "example": "interactions/media/image-hover/example.html",
+        "guide": "interactions/media/image-hover/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#image-hover",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Imagem com aproximação leve",
+      "visualPurpose": "Confirmar que uma imagem clicável conduz a um destino.",
+      "goodFor": [
+        "beauty",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Usar apenas quando a imagem for interativa; touch mantém todo o conteúdo visível."
+      ],
+      "implementationPath": "interactions/media/image-hover/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "button-states",
+      "title": "Estados de ação",
+      "category": "interactions",
+      "family": "interactions/buttons",
+      "summary": "Documentar disponível, indisponível e ocupado sem inventar um fluxo.",
+      "tags": [
+        "estado",
+        "loading",
+        "busy",
+        "disabled",
+        "button",
+        "erro",
+        "clean",
+        "technical"
+      ],
+      "intent": "Documentar disponível, indisponível e ocupado sem inventar um fluxo.",
+      "use_when": [
+        "Documentar disponível, indisponível e ocupado sem inventar um fluxo."
+      ],
+      "avoid_when": [
+        "O fluxo real deve gerenciar busy, disabled, sucesso, erro e retentativa; esta receita é apenas visual."
+      ],
+      "intensity": 0,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "O fluxo real deve gerenciar busy, disabled, sucesso, erro e retentativa; esta receita é apenas visual.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "interactions/buttons/button-states/style.css",
+        "example": "interactions/buttons/button-states/example.html",
+        "guide": "interactions/buttons/button-states/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#button-states",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Estados de ação",
+      "visualPurpose": "Documentar disponível, indisponível e ocupado sem inventar um fluxo.",
+      "goodFor": [
+        "medical",
+        "industrial",
+        "software",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "O fluxo real deve gerenciar busy, disabled, sucesso, erro e retentativa; esta receita é apenas visual."
+      ],
+      "implementationPath": "interactions/buttons/button-states/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "editorial-wash",
+      "title": "Fundo editorial",
+      "category": "backgrounds",
+      "family": "backgrounds/editorial",
+      "summary": "Criar atmosfera suave que preserve a legibilidade.",
+      "tags": [
+        "background",
+        "editorial",
+        "fundo",
+        "papel",
+        "wash",
+        "premium",
+        "calm"
+      ],
+      "intent": "Criar atmosfera suave que preserve a legibilidade.",
+      "use_when": [
+        "Criar atmosfera suave que preserve a legibilidade."
+      ],
+      "avoid_when": [
+        "Auditar contraste sobre toda a área, especialmente após adaptar a paleta."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Auditar contraste sobre toda a área, especialmente após adaptar a paleta.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "backgrounds/editorial/editorial-wash/style.css",
+        "example": "backgrounds/editorial/editorial-wash/example.html",
+        "guide": "backgrounds/editorial/editorial-wash/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#editorial-wash",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Fundo editorial",
+      "visualPurpose": "Criar atmosfera suave que preserve a legibilidade.",
+      "goodFor": [
+        "law",
+        "beauty",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Auditar contraste sobre toda a área, especialmente após adaptar a paleta."
+      ],
+      "implementationPath": "backgrounds/editorial/editorial-wash/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "technical-dots",
+      "title": "Pontos técnicos",
+      "category": "backgrounds",
+      "family": "backgrounds/technical",
+      "summary": "Indicar precisão com uma textura estática e espaçada.",
+      "tags": [
+        "background",
+        "tecnico",
+        "dots",
+        "pontos",
+        "technical",
+        "precision"
+      ],
+      "intent": "Indicar precisão com uma textura estática e espaçada.",
+      "use_when": [
+        "Indicar precisão com uma textura estática e espaçada."
+      ],
+      "avoid_when": [
+        "Evitar textura densa atrás de texto pequeno."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Evitar textura densa atrás de texto pequeno.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "backgrounds/technical/technical-dots/style.css",
+        "example": "backgrounds/technical/technical-dots/example.html",
+        "guide": "backgrounds/technical/technical-dots/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#technical-dots",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Pontos técnicos",
+      "visualPurpose": "Indicar precisão com uma textura estática e espaçada.",
+      "goodFor": [
+        "industrial",
+        "software"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Evitar textura densa atrás de texto pequeno."
+      ],
+      "implementationPath": "backgrounds/technical/technical-dots/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "grain-surface",
+      "title": "Grão local original",
+      "category": "backgrounds",
+      "family": "backgrounds/grain",
+      "summary": "Introduzir textura leve usando um SVG local sem download externo.",
+      "tags": [
+        "grain",
+        "textura",
+        "ruido",
+        "background",
+        "papel",
+        "editorial",
+        "minimalista"
+      ],
+      "intent": "Introduzir textura leve usando um SVG local sem download externo.",
+      "use_when": [
+        "Introduzir textura leve usando um SVG local sem download externo."
+      ],
+      "avoid_when": [
+        "Manter opacidade baixa; URL relativa ao CSS, copiar o SVG junto."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Manter opacidade baixa; URL relativa ao CSS, copiar o SVG junto.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "backgrounds/grain/grain-surface/style.css",
+        "example": "backgrounds/grain/grain-surface/example.html",
+        "guide": "backgrounds/grain/grain-surface/README.md",
+        "js": null,
+        "assets": [
+          "backgrounds/grain/grain-surface/grain.svg"
+        ]
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#grain-surface",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Grão local original",
+      "visualPurpose": "Introduzir textura leve usando um SVG local sem download externo.",
+      "goodFor": [
+        "architecture",
+        "beauty",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Manter opacidade baixa; URL relativa ao CSS, copiar o SVG junto."
+      ],
+      "implementationPath": "backgrounds/grain/grain-surface/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "ruled-grid",
+      "title": "Grid de fundo",
+      "category": "backgrounds",
+      "family": "backgrounds/grid",
+      "summary": "Explicar alinhamento com linhas discretas e um painel legível.",
+      "tags": [
+        "grid",
+        "background",
+        "linhas",
+        "estrutura",
+        "technical",
+        "precision",
+        "minimalista"
+      ],
+      "intent": "Explicar alinhamento com linhas discretas e um painel legível.",
+      "use_when": [
+        "Explicar alinhamento com linhas discretas e um painel legível."
+      ],
+      "avoid_when": [
+        "Não usar como decoração padrão para todas as marcas."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Não usar como decoração padrão para todas as marcas.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "backgrounds/grid/ruled-grid/style.css",
+        "example": "backgrounds/grid/ruled-grid/example.html",
+        "guide": "backgrounds/grid/ruled-grid/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#ruled-grid",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Grid de fundo",
+      "visualPurpose": "Explicar alinhamento com linhas discretas e um painel legível.",
+      "goodFor": [
+        "industrial",
+        "architecture",
+        "software"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Não usar como decoração padrão para todas as marcas."
+      ],
+      "implementationPath": "backgrounds/grid/ruled-grid/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "edge-lines",
+      "title": "Linhas de contorno",
+      "category": "backgrounds",
+      "family": "backgrounds/lines",
+      "summary": "Dar acabamento a uma área sem adicionar mais cards.",
+      "tags": [
+        "linhas",
+        "borda",
+        "editorial",
+        "composição",
+        "minimalista",
+        "technical",
+        "precision"
+      ],
+      "intent": "Dar acabamento a uma área sem adicionar mais cards.",
+      "use_when": [
+        "Dar acabamento a uma área sem adicionar mais cards."
+      ],
+      "avoid_when": [
+        "Usar com hierarquia; evitar várias bordas competindo."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Usar com hierarquia; evitar várias bordas competindo.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "backgrounds/lines/edge-lines/style.css",
+        "example": "backgrounds/lines/edge-lines/example.html",
+        "guide": "backgrounds/lines/edge-lines/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#edge-lines",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Linhas de contorno",
+      "visualPurpose": "Dar acabamento a uma área sem adicionar mais cards.",
+      "goodFor": [
+        "architecture",
+        "industrial",
+        "law",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Usar com hierarquia; evitar várias bordas competindo."
+      ],
+      "implementationPath": "backgrounds/lines/edge-lines/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "ambient-glow",
+      "title": "Luz ambiental estática",
+      "category": "backgrounds",
+      "family": "backgrounds/glow",
+      "summary": "Criar um ponto de atmosfera sem blur animado ou canvas.",
+      "tags": [
+        "glow",
+        "luz",
+        "background",
+        "hero",
+        "ambiente",
+        "calm",
+        "clean",
+        "radial"
+      ],
+      "intent": "Criar um ponto de atmosfera sem blur animado ou canvas.",
+      "use_when": [
+        "Criar um ponto de atmosfera sem blur animado ou canvas."
+      ],
+      "avoid_when": [
+        "Confirmar identidade e contraste. Evitar luz colorida genérica sobre fotografia real."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Confirmar identidade e contraste. Evitar luz colorida genérica sobre fotografia real.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "backgrounds/glow/ambient-glow/style.css",
+        "example": "backgrounds/glow/ambient-glow/example.html",
+        "guide": "backgrounds/glow/ambient-glow/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#ambient-glow",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Luz ambiental estática",
+      "visualPurpose": "Criar um ponto de atmosfera sem blur animado ou canvas.",
+      "goodFor": [
+        "beauty",
+        "medical",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Confirmar identidade e contraste. Evitar luz colorida genérica sobre fotografia real."
+      ],
+      "implementationPath": "backgrounds/glow/ambient-glow/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "hero-sequence",
+      "title": "Sequência de hero",
+      "category": "hero",
+      "family": "hero/reveals",
+      "summary": "Mostrar hierarquia de entrada em uma pequena composição de texto e ação.",
+      "tags": [
+        "hero",
+        "sequencia",
+        "cta",
+        "reveal",
+        "clean",
+        "human",
+        "calm",
+        "premium"
+      ],
+      "intent": "Mostrar hierarquia de entrada em uma pequena composição de texto e ação.",
+      "use_when": [
+        "Mostrar hierarquia de entrada em uma pequena composição de texto e ação."
+      ],
+      "avoid_when": [
+        "CTA sem atraso. É uma receita parcial, não um hero pronto de cliente."
+      ],
+      "intensity": 1,
+      "trigger": "viewport-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Observer disabled and active animations canceled. Content remains visible.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "CTA sem atraso. É uma receita parcial, não um hero pronto de cliente.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "hero/reveals/hero-sequence/style.css",
+        "example": "hero/reveals/hero-sequence/example.html",
+        "guide": "hero/reveals/hero-sequence/README.md",
+        "js": "motion/reveal/reveal.js",
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#hero-sequence",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Sequência de hero",
+      "visualPurpose": "Mostrar hierarquia de entrada em uma pequena composição de texto e ação.",
+      "goodFor": [
+        "law",
+        "medical",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": true,
+      "avoidWhen": [
+        "CTA sem atraso. É uma receita parcial, não um hero pronto de cliente."
+      ],
+      "implementationPath": "hero/reveals/hero-sequence/style.css",
+      "interaction": "viewport-once",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "portrait-frame",
+      "title": "Moldura de imagem",
+      "category": "hero",
+      "family": "hero/image-treatments",
+      "summary": "Valorizar uma fotografia com recorte, legenda e moldura discreta.",
+      "tags": [
+        "hero",
+        "fotografia",
+        "imagem",
+        "moldura",
+        "frame",
+        "premium",
+        "editorial",
+        "portrait",
+        "human"
+      ],
+      "intent": "Valorizar uma fotografia com recorte, legenda e moldura discreta.",
+      "use_when": [
+        "Valorizar uma fotografia com recorte, legenda e moldura discreta."
+      ],
+      "avoid_when": [
+        "Não alterar rosto, produto ou informação relevante com recorte. Preservar dimensões para evitar CLS."
+      ],
+      "intensity": 1,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Não alterar rosto, produto ou informação relevante com recorte. Preservar dimensões para evitar CLS.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "hero/image-treatments/portrait-frame/style.css",
+        "example": "hero/image-treatments/portrait-frame/example.html",
+        "guide": "hero/image-treatments/portrait-frame/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#portrait-frame",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Moldura de imagem",
+      "visualPurpose": "Valorizar uma fotografia com recorte, legenda e moldura discreta.",
+      "goodFor": [
+        "law",
+        "architecture",
+        "beauty",
+        "medical",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Não alterar rosto, produto ou informação relevante com recorte. Preservar dimensões para evitar CLS."
+      ],
+      "implementationPath": "hero/image-treatments/portrait-frame/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "signature-corner",
+      "title": "Canto de assinatura",
+      "category": "hero",
+      "family": "hero/signature-effects",
+      "summary": "Adicionar um detalhe gráfico ligado à composição.",
+      "tags": [
+        "hero",
+        "assinatura",
+        "detalhe",
+        "canto",
+        "efeito",
+        "technical",
+        "precision",
+        "arquitetura"
+      ],
+      "intent": "Adicionar um detalhe gráfico ligado à composição.",
+      "use_when": [
+        "Adicionar um detalhe gráfico ligado à composição."
+      ],
+      "avoid_when": [
+        "O detalhe deve responder à marca; não introduzir selos ou estatísticas inventadas."
+      ],
+      "intensity": 1,
+      "trigger": "entry-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "O detalhe deve responder à marca; não introduzir selos ou estatísticas inventadas.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "hero/signature-effects/signature-corner/style.css",
+        "example": "hero/signature-effects/signature-corner/example.html",
+        "guide": "hero/signature-effects/signature-corner/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#signature-corner",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Canto de assinatura",
+      "visualPurpose": "Adicionar um detalhe gráfico ligado à composição.",
+      "goodFor": [
+        "industrial",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "O detalhe deve responder à marca; não introduzir selos ou estatísticas inventadas."
+      ],
+      "implementationPath": "hero/signature-effects/signature-corner/style.css",
+      "interaction": "entry-once",
+      "source": "local-original",
+      "signatureCandidate": true,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "glass-caption",
+      "title": "Legenda em superfície",
+      "category": "hero",
+      "family": "hero/signature-effects",
+      "summary": "Mostrar uma camada translúcida com fallback opaco.",
+      "tags": [
+        "glass",
+        "vidro",
+        "hero",
+        "imagem",
+        "legenda",
+        "superfície",
+        "premium",
+        "editorial",
+        "fotografia"
+      ],
+      "intent": "Mostrar uma camada translúcida com fallback opaco.",
+      "use_when": [
+        "Mostrar uma camada translúcida com fallback opaco."
+      ],
+      "avoid_when": [
+        "Blur moderado e local. Não assumir contraste válido apenas por usar glass."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Local paint cost: clip-path, shadow or glass. Avoid large surfaces."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Blur moderado e local. Não assumir contraste válido apenas por usar glass.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "hero/signature-effects/glass-caption/style.css",
+        "example": "hero/signature-effects/glass-caption/example.html",
+        "guide": "hero/signature-effects/glass-caption/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#glass-caption",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Legenda em superfície",
+      "visualPurpose": "Mostrar uma camada translúcida com fallback opaco.",
+      "goodFor": [
+        "beauty",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "medium",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Blur moderado e local. Não assumir contraste válido apenas por usar glass."
+      ],
+      "implementationPath": "hero/signature-effects/glass-caption/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "fluid-reading",
+      "title": "Texto fluido e legível",
+      "category": "polish",
+      "family": "polish/recipes",
+      "summary": "Unificar medida de texto, título e espaçamento por tokens.",
+      "tags": [
+        "tipografia",
+        "fluida",
+        "clamp",
+        "spacing",
+        "leitura",
+        "clean",
+        "calm",
+        "minimalista"
+      ],
+      "intent": "Unificar medida de texto, título e espaçamento por tokens.",
+      "use_when": [
+        "Unificar medida de texto, título e espaçamento por tokens."
+      ],
+      "avoid_when": [
+        "Testar zoom de texto, palavras longas e idioma real antes de adotar a escala."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Testar zoom de texto, palavras longas e idioma real antes de adotar a escala.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "polish/recipes/fluid-reading/style.css",
+        "example": "polish/recipes/fluid-reading/example.html",
+        "guide": "polish/recipes/fluid-reading/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#fluid-reading",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Texto fluido e legível",
+      "visualPurpose": "Unificar medida de texto, título e espaçamento por tokens.",
+      "goodFor": [
+        "medical",
+        "law",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Testar zoom de texto, palavras longas e idioma real antes de adotar a escala."
+      ],
+      "implementationPath": "polish/recipes/fluid-reading/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "fluid-cluster",
+      "title": "Grupo com espaçamento fluido",
+      "category": "polish",
+      "family": "polish/recipes",
+      "summary": "Organizar pequenos grupos sem impor um template completo.",
+      "tags": [
+        "spacing",
+        "fluido",
+        "flex",
+        "wrap",
+        "composição",
+        "cta",
+        "clean",
+        "calm",
+        "layout"
+      ],
+      "intent": "Organizar pequenos grupos sem impor um template completo.",
+      "use_when": [
+        "Organizar pequenos grupos sem impor um template completo."
+      ],
+      "avoid_when": [
+        "Preservar ordem lógica do DOM. Não esconder ações secundárias no mobile."
+      ],
+      "intensity": 0,
+      "trigger": "static",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Preservar ordem lógica do DOM. Não esconder ações secundárias no mobile.",
+        "Do not combine transforms on the same node with ParallaxScroll or existing client motion."
+      ],
+      "files": {
+        "css": "polish/recipes/fluid-cluster/style.css",
+        "example": "polish/recipes/fluid-cluster/example.html",
+        "guide": "polish/recipes/fluid-cluster/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#fluid-cluster",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Grupo com espaçamento fluido",
+      "visualPurpose": "Organizar pequenos grupos sem impor um template completo.",
+      "goodFor": [
+        "medical",
+        "beauty",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Preservar ordem lógica do DOM. Não esconder ações secundárias no mobile."
+      ],
+      "implementationPath": "polish/recipes/fluid-cluster/style.css",
+      "interaction": "static",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "arrow-slide",
+      "title": "Seta com deslocamento",
+      "category": "interactions",
+      "family": "interactions/buttons",
+      "summary": "Indicar a direção de uma ação com um deslocamento curto do ícone.",
+      "tags": [
+        "botao",
+        "seta",
+        "button",
+        "arrow",
+        "slide",
+        "cta",
+        "restrained",
+        "premium",
+        "precision"
+      ],
+      "intent": "Indicar a direção de uma ação com um deslocamento curto do ícone.",
+      "use_when": [
+        "Indicar a direção de uma ação com um deslocamento curto do ícone."
+      ],
+      "avoid_when": [
+        "O ícone é decorativo e nunca deve substituir o nome da ação."
+      ],
+      "intensity": 1,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "O ícone é decorativo e nunca deve substituir o nome da ação."
+      ],
+      "files": {
+        "css": "interactions/buttons/arrow-slide/style.css",
+        "example": "interactions/buttons/arrow-slide/example.html",
+        "guide": "interactions/buttons/arrow-slide/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#arrow-slide",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Seta com deslocamento",
+      "visualPurpose": "Indicar a direção de uma ação com um deslocamento curto do ícone.",
+      "goodFor": [
+        "law",
+        "architecture",
+        "industrial",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "O ícone é decorativo e nunca deve substituir o nome da ação."
+      ],
+      "implementationPath": "interactions/buttons/arrow-slide/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "card-border",
+      "title": "Card com borda de resposta",
+      "category": "interactions",
+      "family": "interactions/cards",
+      "summary": "Diferenciar um card interativo por contorno, preservando sua posição.",
+      "tags": [
+        "card",
+        "borda",
+        "border",
+        "hover",
+        "foco",
+        "restrained",
+        "technical",
+        "precision",
+        "clean",
+        "calm"
+      ],
+      "intent": "Diferenciar um card interativo por contorno, preservando sua posição.",
+      "use_when": [
+        "Diferenciar um card interativo por contorno, preservando sua posição."
+      ],
+      "avoid_when": [
+        "Indicar click com semântica de link; não tornar cards informativos falsamente clicáveis."
+      ],
+      "intensity": 0,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Indicar click com semântica de link; não tornar cards informativos falsamente clicáveis."
+      ],
+      "files": {
+        "css": "interactions/cards/card-border/style.css",
+        "example": "interactions/cards/card-border/example.html",
+        "guide": "interactions/cards/card-border/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#card-border",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Card com borda de resposta",
+      "visualPurpose": "Diferenciar um card interativo por contorno, preservando sua posição.",
+      "goodFor": [
+        "industrial",
+        "medical",
+        "law",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Indicar click com semântica de link; não tornar cards informativos falsamente clicáveis."
+      ],
+      "implementationPath": "interactions/cards/card-border/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "card-media",
+      "title": "Card com imagem contida",
+      "category": "interactions",
+      "family": "interactions/cards",
+      "summary": "Dar resposta à imagem do card preservando texto e foco estáveis.",
+      "tags": [
+        "card",
+        "imagem",
+        "media",
+        "scale",
+        "fotografia",
+        "editorial",
+        "dominante"
+      ],
+      "intent": "Dar resposta à imagem do card preservando texto e foco estáveis.",
+      "use_when": [
+        "Dar resposta à imagem do card preservando texto e foco estáveis."
+      ],
+      "avoid_when": [
+        "Não usar links aninhados; recorte deve preservar a informação real da foto."
+      ],
+      "intensity": 1,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Não usar links aninhados; recorte deve preservar a informação real da foto."
+      ],
+      "files": {
+        "css": "interactions/cards/card-media/style.css",
+        "example": "interactions/cards/card-media/example.html",
+        "guide": "interactions/cards/card-media/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#card-media",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Card com imagem contida",
+      "visualPurpose": "Dar resposta à imagem do card preservando texto e foco estáveis.",
+      "goodFor": [
+        "beauty",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Não usar links aninhados; recorte deve preservar a informação real da foto."
+      ],
+      "implementationPath": "interactions/cards/card-media/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "nav-underline",
+      "title": "Navegação com linha responsiva",
+      "category": "interactions",
+      "family": "interactions/navigation",
+      "summary": "Confirmar hover, foco e pressão sem ocultar o estado atual.",
+      "tags": [
+        "nav",
+        "underline",
+        "navegação",
+        "sublinhado",
+        "minimalista",
+        "editorial",
+        "restrained"
+      ],
+      "intent": "Confirmar hover, foco e pressão sem ocultar o estado atual.",
+      "use_when": [
+        "Confirmar hover, foco e pressão sem ocultar o estado atual."
+      ],
+      "avoid_when": [
+        "Manter nomes curtos e wrap no mobile; não interceptar a navegação nativa."
+      ],
+      "intensity": 0,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Manter nomes curtos e wrap no mobile; não interceptar a navegação nativa."
+      ],
+      "files": {
+        "css": "interactions/navigation/nav-underline/style.css",
+        "example": "interactions/navigation/nav-underline/example.html",
+        "guide": "interactions/navigation/nav-underline/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#nav-underline",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Navegação com linha responsiva",
+      "visualPurpose": "Confirmar hover, foco e pressão sem ocultar o estado atual.",
+      "goodFor": [
+        "law",
+        "architecture",
+        "beauty",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Manter nomes curtos e wrap no mobile; não interceptar a navegação nativa."
+      ],
+      "implementationPath": "interactions/navigation/nav-underline/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "portrait-mask-reveal",
+      "title": "Retrato com máscara editorial",
+      "category": "hero",
+      "family": "hero/signature-effects",
+      "summary": "Dar protagonismo a uma imagem por um recorte de entrada finito.",
+      "tags": [
+        "premium",
+        "editorial",
+        "portrait",
+        "retrato",
+        "humano",
+        "fotografia",
+        "signature",
+        "juridico",
+        "arquitetura",
+        "cabeleireiro",
+        "human"
+      ],
+      "intent": "Dar protagonismo a uma imagem por um recorte de entrada finito.",
+      "use_when": [
+        "Dar protagonismo a uma imagem por um recorte de entrada finito."
+      ],
+      "avoid_when": [
+        "Uma ocorrência por página como candidato a signature moment. Clip-path pode pintar; evitar imagens muito grandes."
+      ],
+      "intensity": 2,
+      "trigger": "entry-once",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Local paint cost: clip-path, shadow or glass. Avoid large surfaces."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Uma ocorrência por página como candidato a signature moment. Clip-path pode pintar; evitar imagens muito grandes."
+      ],
+      "files": {
+        "css": "hero/signature-effects/portrait-mask-reveal/style.css",
+        "example": "hero/signature-effects/portrait-mask-reveal/example.html",
+        "guide": "hero/signature-effects/portrait-mask-reveal/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#portrait-mask-reveal",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Retrato com máscara editorial",
+      "visualPurpose": "Dar protagonismo a uma imagem por um recorte de entrada finito.",
+      "goodFor": [
+        "law",
+        "architecture",
+        "beauty",
+        "professional-services"
+      ],
+      "performanceCost": "medium",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Uma ocorrência por página como candidato a signature moment. Clip-path pode pintar; evitar imagens muito grandes."
+      ],
+      "implementationPath": "hero/signature-effects/portrait-mask-reveal/style.css",
+      "interaction": "entry-once",
+      "source": "local-original",
+      "signatureCandidate": true,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "button-fill",
+      "title": "Botão com preenchimento",
+      "category": "interactions",
+      "family": "interactions/buttons",
+      "summary": "Confirmar interação com uma superfície de cor, mantendo contraste.",
+      "tags": [
+        "button",
+        "botao",
+        "fill",
+        "hover",
+        "foco",
+        "clean",
+        "calm",
+        "restrained"
+      ],
+      "intent": "Confirmar interação com uma superfície de cor, mantendo contraste.",
+      "use_when": [
+        "Confirmar interação com uma superfície de cor, mantendo contraste."
+      ],
+      "avoid_when": [
+        "Conferir contraste tanto no estado inicial quanto no preenchido."
+      ],
+      "intensity": 0,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "Conferir contraste tanto no estado inicial quanto no preenchido."
+      ],
+      "files": {
+        "css": "interactions/buttons/button-fill/style.css",
+        "example": "interactions/buttons/button-fill/example.html",
+        "guide": "interactions/buttons/button-fill/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#button-fill",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Botão com preenchimento",
+      "visualPurpose": "Confirmar interação com uma superfície de cor, mantendo contraste.",
+      "goodFor": [
+        "medical",
+        "law",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "Conferir contraste tanto no estado inicial quanto no preenchido."
+      ],
+      "implementationPath": "interactions/buttons/button-fill/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    },
+    {
+      "id": "link-arrow",
+      "title": "Link com seta discreta",
+      "category": "interactions",
+      "family": "interactions/links",
+      "summary": "Reforçar a direção do link sem esconder seu nome.",
+      "tags": [
+        "link",
+        "seta",
+        "arrow",
+        "underline",
+        "premium",
+        "editorial",
+        "restrained"
+      ],
+      "intent": "Reforçar a direção do link sem esconder seu nome.",
+      "use_when": [
+        "Reforçar a direção do link sem esconder seu nome."
+      ],
+      "avoid_when": [
+        "A seta é redundante e decorativa. O link deve continuar reconhecível sem hover."
+      ],
+      "intensity": 1,
+      "trigger": "user-or-native-state",
+      "duration_policy": "Finite. Token based. No autoplay loops.",
+      "reduced_motion": "Entry animations require no-preference; transitions use zero-duration tokens; final content remains static.",
+      "mobile": "Content and controls remain available without hover. Pointer transforms require hover:hover and pointer:fine.",
+      "accessibility": [
+        "Visible keyboard focus on interactive controls.",
+        "Semantic HTML preserved.",
+        "Contrast must be rechecked against real brand colors."
+      ],
+      "performance": {
+        "continuous_loop": false,
+        "npm_dependencies": [],
+        "notes": "Small finite transforms/opacity or static CSS."
+      },
+      "compatibility": {
+        "astro": "HTML/CSS, no framework hydration required.",
+        "tailwind": "Prefix ue-; optional scoped usage.",
+        "integration": "manual-only"
+      },
+      "conflicts": [
+        "A seta é redundante e decorativa. O link deve continuar reconhecível sem hover."
+      ],
+      "files": {
+        "css": "interactions/links/link-arrow/style.css",
+        "example": "interactions/links/link-arrow/example.html",
+        "guide": "interactions/links/link-arrow/README.md",
+        "js": null,
+        "assets": []
+      },
+      "requires": [
+        "tokens/index.css",
+        "base.css"
+      ],
+      "preview": "previews/index.html#link-arrow",
+      "provenance": {
+        "kind": "original-local",
+        "external_code": false,
+        "license": "ISC",
+        "conceptual_reference": "User supplied UI guide; no code or prompts imported."
+      },
+      "status": "local-demo",
+      "name": "Link com seta discreta",
+      "visualPurpose": "Reforçar a direção do link sem esconder seu nome.",
+      "goodFor": [
+        "law",
+        "architecture",
+        "professional-services"
+      ],
+      "performanceCost": "low",
+      "mobileSafe": true,
+      "reducedMotionSafe": true,
+      "requiresJavaScript": false,
+      "avoidWhen": [
+        "A seta é redundante e decorativa. O link deve continuar reconhecível sem hover."
+      ],
+      "implementationPath": "interactions/links/link-arrow/style.css",
+      "interaction": "user-or-native-state",
+      "source": "local-original",
+      "signatureCandidate": false,
+      "validationScope": "Local examples; brand contrast and real-content review remain required."
+    }
+  ],
+  "intensityScale": {
+    "0": "static",
+    "1": "restrained",
+    "2": "subtle expressive",
+    "3": "expressive",
+    "4": "high impact"
+  },
+  "preferredIntensity": [
+    1,
+    2
+  ],
+  "defaultSearchMaxIntensity": 2
+}

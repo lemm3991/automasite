@@ -1,0 +1,6 @@
+.ue-scope {
+  --ue-radius-sm: .25rem;
+  --ue-radius-md: var(--radius-base, .75rem);
+  --ue-radius-lg: 1.5rem;
+  --ue-radius-pill: 999px;
+}

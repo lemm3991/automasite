@@ -1,0 +1,35 @@
+.ue-scope {
+  --ue-duration-fast: 160ms;
+  --ue-duration-base: 240ms;
+  --ue-duration-reveal: 560ms;
+  --ue-duration-signature: 1200ms;
+  --ue-ease-standard: cubic-bezier(.2, 0, .2, 1);
+  --ue-ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ue-ease-spring-soft: cubic-bezier(.2, .8, .3, 1);
+  --ue-ease-emphasized: cubic-bezier(.2, 0, 0, 1);
+  --ue-distance-xs: 3px;
+  --ue-distance-sm: 8px;
+  --ue-distance-md: 12px;
+  --ue-distance-reveal: var(--ue-distance-md);
+  --ue-distance-hover: -2px;
+  --ue-stagger-step: 60ms;
+  --ue-stagger-cap: 240ms;
+  --ue-scale-soft: 1.025;
+  --ue-opacity-enter: .35;
+  --ue-opacity-image: .45;
+  --ue-mask-reveal-inset: 16%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ue-scope {
+    --ue-duration-fast: 0ms;
+    --ue-duration-base: 0ms;
+    --ue-duration-reveal: 0ms;
+    --ue-duration-signature: 0ms;
+    --ue-distance-xs: 0px;
+    --ue-distance-sm: 0px;
+    --ue-distance-md: 0px;
+    --ue-distance-hover: 0px;
+    --ue-stagger-step: 0ms;
+    --ue-stagger-cap: 0ms;
+  }
+}

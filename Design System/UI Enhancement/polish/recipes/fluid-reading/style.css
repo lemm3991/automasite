@@ -1,0 +1,3 @@
+.ue-scope .ue-fluid-reading { font: var(--ue-type-body)/var(--ue-leading-body) var(--ue-font-body); max-inline-size: var(--ue-measure); overflow-wrap: anywhere; }
+.ue-scope .ue-fluid-reading h3 { font: normal var(--ue-type-title)/var(--ue-leading-heading) var(--ue-font-heading); margin: 0 0 var(--ue-space-md); }
+.ue-scope .ue-fluid-reading p { margin-block: var(--ue-space-sm); }

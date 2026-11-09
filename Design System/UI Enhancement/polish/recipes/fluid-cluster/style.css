@@ -1,0 +1,2 @@
+.ue-scope .ue-fluid-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ue-space-md); }
+.ue-scope .ue-fluid-cluster > * { min-inline-size: 0; max-inline-size: 100%; overflow-wrap: anywhere; }

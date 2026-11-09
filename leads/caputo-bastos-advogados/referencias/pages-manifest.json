@@ -1,0 +1,168 @@
+{
+  "slug": "caputo-bastos-advogados",
+  "client": "Caputo Bastos e Fruet Advogados",
+  "domain": "caputobastos.adv.br",
+  "auditTimestamp": "2026-11-09T14:06:35.639Z",
+  "sitemapsInspected": [
+    "/sitemap.xml",
+    "/wp-sitemap.xml",
+    "/page-sitemap.xml",
+    "/sitemap_index.xml",
+    "/robots.txt"
+  ],
+  "realPages": [
+    {
+      "url": "https://caputobastos.adv.br/",
+      "type": "ROTA_REAL_PRINCIPAL",
+      "category": "home",
+      "localPath": "referencias/site-baixado/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 22010
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-01.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-01.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8815
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-02.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-02.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 9377
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-03.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-03.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8841
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-04.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-04.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8554
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-05.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-05.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 9798
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-06.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-06.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8946
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-07.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-07.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 10198
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-08.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-08.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 9415
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-09.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-09.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8144
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-11.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-11.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8924
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-12.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-12.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8879
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-13.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-13.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 7801
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-14.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-14.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8305
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-15.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-15.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8693
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-16.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-16.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 8106
+    },
+    {
+      "url": "https://caputobastos.adv.br/advogados/advogado-17.html",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "outros",
+      "localPath": "referencias/site-baixado/advogados/advogado-17.html/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 9456
+    }
+  ],
+  "homeAnchors": [
+    {
+      "anchor": "#hero",
+      "label": "#hero",
+      "targetUrl": "https://caputobastos.adv.br/#hero"
+    },
+    {
+      "anchor": "#quem-somos",
+      "label": "QUEM SOMOS",
+      "targetUrl": "https://caputobastos.adv.br/#quem-somos"
+    },
+    {
+      "anchor": "#advogados",
+      "label": "ADVOGADOS",
+      "targetUrl": "https://caputobastos.adv.br/#advogados"
+    }
+  ]
+}

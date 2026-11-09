@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 3,
+  "slug": "luiz-fernando-matias-advocacia",
+  "name": "Luiz Fernando Matias Advocacia",
+  "niche": "Direito Civil, Trabalhista, Previdenciário e Regularização Imobiliária",
+  "audience": "Pessoas físicas e famílias de Forquilhinha e da Região Carbonífera / Sul Catarinense que necessitam de orientação em inventários, divórcios, direitos trabalhistas, aposentadorias e regularização de imóveis.",
+  "facts": [
+    {
+      "id": "company-name",
+      "kind": "name",
+      "entityId": "company",
+      "value": "Luiz Fernando Matias Advocacia",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Luiz Fernando Matias Advocacia"
+        }
+      ]
+    },
+    {
+      "id": "lawyer-name",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Luiz Fernando Iladi Matias",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+          "quote": "Luiz Fernando Iladi Matias"
+        }
+      ]
+    },
+    {
+      "id": "tagline-hero",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Respeito. Resultados. Humanizado",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Respeito. Resultados. Humanizado"
+        }
+      ]
+    },
+    {
+      "id": "oab-registration",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "OAB&#x2F;SC 57.323",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "OAB&#x2F;SC 57.323"
+        }
+      ]
+    },
+    {
+      "id": "phone-contact",
+      "kind": "phone",
+      "entityId": "company",
+      "value": "48 98809-4141",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "quote": "48 98809-4141"
+        }
+      ]
+    },
+    {
+      "id": "email-contact",
+      "kind": "email",
+      "entityId": "company",
+      "value": "luiz.fermatias@hotmail.com",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "luiz.fermatias@hotmail.com"
+        }
+      ]
+    },
+    {
+      "id": "consulting-promise",
+      "kind": "service",
+      "entityId": "company",
+      "value": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo."
+        }
+      ]
+    },
+    {
+      "id": "practice-areas",
+      "kind": "service",
+      "entityId": "company",
+      "value": "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "assets": [
+    {
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "category": "logo",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T17:13:44.014Z",
+      "description": "Marca original Luiz Fernando Matias Advocacia presente no site Wix.",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (00-logo-original.jpg)",
+        "Hash sha256 validado: e5af150c12c2c6c1..."
+      ],
+      "allowedCaptions": [
+        "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+        "Atendimento Jurídico Humanizado",
+        "Luiz Fernando Matias Advocacia"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp",
+      "sha256": "5d775aa73ee5a9831d795a9ad85101a466778697cbc215f5aa42276d346f8cd7",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T17:13:44.014Z",
+      "description": "Fotografia profissional de Dr. Luiz Fernando Matias em sua mesa de atendimento com livros jurídicos ao fundo.",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (01-luiz-fernando-hero.webp)",
+        "Hash sha256 validado: 5d775aa73ee5a983..."
+      ],
+      "allowedCaptions": [
+        "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+        "Atendimento Jurídico Humanizado",
+        "Luiz Fernando Matias Advocacia"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/02-luiz-fernando-perfil.webp",
+      "sha256": "527e576965cf40984b9f856d4228b3b381da30a4b83b69893bb2576dc56c177d",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T17:13:44.015Z",
+      "description": "Retrato executivo formal de Dr. Luiz Fernando Matias, advogado OAB/SC 57.323.",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (02-luiz-fernando-perfil.webp)",
+        "Hash sha256 validado: 527e576965cf4098..."
+      ],
+      "allowedCaptions": [
+        "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+        "Atendimento Jurídico Humanizado",
+        "Luiz Fernando Matias Advocacia"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T17:13:44.016Z",
+      "description": "Retrato institucional de Dr. Luiz Fernando Matias de braços cruzados na biblioteca do escritório.",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (03-luiz-fernando-escritorio.webp)",
+        "Hash sha256 validado: 184a13addd59c36a..."
+      ],
+      "allowedCaptions": [
+        "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+        "Atendimento Jurídico Humanizado",
+        "Luiz Fernando Matias Advocacia"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/04-luiz-fernando-avatar.webp",
+      "sha256": "301e25369ae0b4086b14749eb6d1200f07caaa1500cd5909b8923076827ba5d0",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T17:13:44.017Z",
+      "description": "Retrato aproximado de Dr. Luiz Fernando Matias com enquadramento quadrado para identificação e selo profissional.",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (04-luiz-fernando-avatar.webp)",
+        "Hash sha256 validado: 301e25369ae0b408..."
+      ],
+      "allowedCaptions": [
+        "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+        "Atendimento Jurídico Humanizado",
+        "Luiz Fernando Matias Advocacia"
+      ],
+      "provenance": "client-source"
+    }
+  ],
+  "baseline": {
+    "method": "image-inspection",
+    "reviewedBy": "prospector-agent",
+    "reviewedAt": "2026-11-09T17:13:45.443Z",
+    "firstFold": {
+      "desktop": "Cabeçalho Wix com logotipo simples, slogan \"Respeito. Resultados. Humanizado\" e identificação OAB/SC 57.323.",
+      "mobile": "Versão mobile compacta com telefone em evidência e navegação simplificada."
+    },
+    "inspections": [
+      {
+        "path": "leads/luiz-fernando-matias-advocacia/screenshots/site-desktop.png",
+        "sha256": "c46cee824628fc84cdf58f61252a82ad75eb0d54333d181fc5a41c8317f64808",
+        "width": 1440,
+        "height": 900,
+        "finding": "Captura original (site-desktop.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+        "regions": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 120,
+            "description": "Cabeçalho e marca original"
+          },
+          {
+            "x": 0,
+            "y": 120,
+            "width": 390,
+            "height": 400,
+            "description": "Conteúdo principal e dados de contato"
+          }
+        ]
+      },
+      {
+        "path": "leads/luiz-fernando-matias-advocacia/screenshots/site-desktop-full.png",
+        "sha256": "c46cee824628fc84cdf58f61252a82ad75eb0d54333d181fc5a41c8317f64808",
+        "width": 1440,
+        "height": 900,
+        "finding": "Captura original (site-desktop-full.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+        "regions": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 120,
+            "description": "Cabeçalho e marca original"
+          },
+          {
+            "x": 0,
+            "y": 120,
+            "width": 390,
+            "height": 400,
+            "description": "Conteúdo principal e dados de contato"
+          }
+        ]
+      },
+      {
+        "path": "leads/luiz-fernando-matias-advocacia/screenshots/site-mobile.png",
+        "sha256": "1ea4f045c16d71f492b67c6b37a253ce1727d8aa084961494ca2754e3ae1b4bd",
+        "width": 390,
+        "height": 844,
+        "finding": "Captura original (site-mobile.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+        "regions": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 120,
+            "description": "Cabeçalho e marca original"
+          },
+          {
+            "x": 0,
+            "y": 120,
+            "width": 390,
+            "height": 400,
+            "description": "Conteúdo principal e dados de contato"
+          }
+        ]
+      },
+      {
+        "path": "leads/luiz-fernando-matias-advocacia/screenshots/site-mobile-full.png",
+        "sha256": "1ea4f045c16d71f492b67c6b37a253ce1727d8aa084961494ca2754e3ae1b4bd",
+        "width": 390,
+        "height": 844,
+        "finding": "Captura original (site-mobile-full.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+        "regions": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 120,
+            "description": "Cabeçalho e marca original"
+          },
+          {
+            "x": 0,
+            "y": 120,
+            "width": 390,
+            "height": 400,
+            "description": "Conteúdo principal e dados de contato"
+          }
+        ]
+      }
+    ],
+    "preserve": [
+      "Logotipo original e cores institucionais sóbrias",
+      "Slogan \"Respeito. Resultados. Humanizado\"",
+      "Registro OAB/SC 57.323",
+      "Canais de contato via WhatsApp e e-mail"
+    ],
+    "improve": [
+      "Eliminar a barra de template padrão Wix (\"Este site foi criado no Wix\")",
+      "Inserir retratos profissionais reais em alta definição do Dr. Luiz Fernando",
+      "Elevar a hierarquia tipográfica com fontes nobres e linhas de precisão geométrica",
+      "Estruturar as áreas de prática jurídica de forma clara, consultiva e humanizada"
+    ],
+    "limitations": [
+      "Site Wix original com apenas 1 página de conteúdo estático.",
+      "Fotografias em alta definição foram fornecidas diretamente pelo cliente."
+    ],
+    "visualQualityScore": 5.2,
+    "scoreReason": "Site original construído em plataforma Wix padrão, com layout básico e sem uso de fotos profissionais do titular.",
+    "redesignOpportunityScore": 94,
+    "opportunityReason": "Excelente acervo fotográfico profissional do advogado disponível para criar uma presença digital de alto prestígio e autoridade em Santa Catarina."
+  },
+  "architecture": [
+    {
+      "pageId": "page-1",
+      "url": "https://luizfermatias.wixsite.com/advocacia",
+      "headings": [
+        {
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+          "text": "Luiz Fernando Iladi Matias Advocacia"
+        },
+        {
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+          "text": "Serviços"
+        },
+        {
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h3:nth-of-type(1)",
+          "text": "Áreas de atuação"
+        },
+        {
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+          "text": "Entre em contato"
+        },
+        {
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > h2:nth-of-type(1)",
+          "text": "Entre em contato com Luiz Fernando Iladi Matias Advogado"
+        }
+      ]
+    }
+  ],
+  "palette": {
+    "priority": [
+      "logo",
+      "observed-css-usage",
+      "asset",
+      "explicit-visual-inference"
+    ],
+    "colors": [
+      {
+        "value": "#ffffff",
+        "source": "logo",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "pixels": 698395,
+        "method": "exact-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#fffeff",
+        "source": "logo",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "pixels": 8469,
+        "method": "exact-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#feffff",
+        "source": "logo",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "pixels": 7570,
+        "method": "exact-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#803030",
+        "source": "logo",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "pixels": 2330,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#902020",
+        "source": "logo",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "pixels": 2050,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#902030",
+        "source": "logo",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "pixels": 1463,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#d0b0b0",
+        "source": "logo",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "pixels": 1186,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#c0a0a0",
+        "source": "logo",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "pixels": 1149,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#fdfdfd",
+        "source": "asset",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "pixels": 99,
+        "method": "exact-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#fefefe",
+        "source": "asset",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "pixels": 69,
+        "method": "exact-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#fcfbfc",
+        "source": "asset",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "pixels": 60,
+        "method": "exact-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#303050",
+        "source": "asset",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "pixels": 193,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#807060",
+        "source": "asset",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "pixels": 154,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#202040",
+        "source": "asset",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "pixels": 136,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#404060",
+        "source": "asset",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "pixels": 95,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#403020",
+        "source": "asset",
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "pixels": 77,
+        "method": "quantized-pixel-sample",
+        "status": "candidate"
+      },
+      {
+        "value": "#5f6360",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(2)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#000",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#080808",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#eff1f2",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#166aea",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#116dff",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#20303c",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#fff",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#7fccf7",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(13)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#3899ec",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(13)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#ff4040",
+        "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(15)",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      },
+      {
+        "value": "#ffffff",
+        "selector": "[id=\"css_masterPage\"]",
+        "source": "css",
+        "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+        "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+        "status": "candidate",
+        "origin": "css-declaration",
+        "usageVerified": false,
+        "usageMethod": "declaration-only"
+      }
+    ]
+  },
+  "retrieval": [
+    {
+      "query": "Direito Civil, Trabalhista, Previdenciário e Regularização Imobiliária",
+      "results": []
+    },
+    {
+      "query": "juridico premium editorial",
+      "results": [
+        {
+          "id": "ai-saas-landing-27.aura.build",
+          "path": "Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/design-system.html",
+          "score": 6.67,
+          "reasons": [
+            "Padrões visuais: editorial.",
+            "Cobertura de termos: 1/3."
+          ],
+          "method": "lexical_reviewed_metadata",
+          "tokenStatus": "partial_requires_director"
+        },
+        {
+          "id": "luxury-desert-retreat-1.aura.build",
+          "path": "Design System/temas_claros/luxury-desert-retreat-1.aura.build/luxury-desert-retreat-1.aura.build/design-system.html",
+          "score": 6.67,
+          "reasons": [
+            "Padrões visuais: editorial.",
+            "Cobertura de termos: 1/3."
+          ],
+          "method": "lexical_reviewed_metadata",
+          "tokenStatus": "draft_requires_project_adaptation"
+        },
+        {
+          "id": "architecture-studio.aura.build",
+          "path": "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/design-system.html",
+          "score": 6.67,
+          "reasons": [
+            "Padrões visuais: editorial.",
+            "Cobertura de termos: 1/3."
+          ],
+          "method": "lexical_reviewed_metadata",
+          "tokenStatus": "draft_requires_project_adaptation"
+        },
+        {
+          "id": "green-museum",
+          "path": "Design System/temas_claros/green-museum/design-system.html",
+          "score": 6.67,
+          "reasons": [
+            "Padrões visuais: editorial.",
+            "Cobertura de termos: 1/3."
+          ],
+          "method": "lexical_reviewed_metadata",
+          "tokenStatus": "draft_requires_project_adaptation"
+        },
+        {
+          "id": "genlabs.aura.build",
+          "path": "Design System/temas_claros/genlabs.aura.build/design-system.html",
+          "score": 6.67,
+          "reasons": [
+            "Padrões visuais: editorial.",
+            "Cobertura de termos: 1/3."
+          ],
+          "method": "lexical_reviewed_metadata",
+          "tokenStatus": "draft_requires_project_adaptation"
+        },
+        {
+          "id": "savory-plate.aura.build",
+          "path": "Design System/temas_claros/savory-plate.aura.build/savory-plate.aura.build/design-system.html",
+          "score": 6.67,
+          "reasons": [
+            "Padrões visuais: editorial.",
+            "Cobertura de termos: 1/3."
+          ],
+          "method": "lexical_reviewed_metadata",
+          "tokenStatus": "draft_requires_project_adaptation"
+        }
+      ]
+    },
+    {
+      "query": "advocacia humanizada e consultoria",
+      "results": [
+        {
+          "id": "ai-saas-landing-27.aura.build",
+          "path": "Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/design-system.html",
+          "score": 13.33,
+          "reasons": [
+            "Contexto do modelo: consultoria.",
+            "Cobertura de termos: 1/3."
+          ],
+          "method": "lexical_reviewed_metadata",
+          "tokenStatus": "partial_requires_director"
+        }
+      ]
+    },
+    {
+      "query": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.",
+      "results": []
+    },
+    {
+      "query": "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis",
+      "results": []
+    }
+  ],
+  "sourceHashes": {
+    "leads/luiz-fernando-matias-advocacia/referencias/source-evidence.json": "dcdae688ed0ab5941b451a6bc5c2916fbc9f6b438ac67d330cecf206ad227a9f",
+    "leads/luiz-fernando-matias-advocacia/referencias/source-review.json": "808e049472bf20b8abedf1e658864151f33448721fe24afe8995dbd730032cd5",
+    "leads/luiz-fernando-matias-advocacia/referencias/asset-review.json": "ed58d035b8a397dfc29bac271de41be4f075bef0b8c35ac82da3547ae41b1c6e",
+    "leads/luiz-fernando-matias-advocacia/referencias/palette-candidates.json": "99baf33ece0b31af91ad24f671bb5f2525f7002463bbefa661deeef35eee7dc7",
+    "leads/luiz-fernando-matias-advocacia/visual/original-review.json": "9e1ff06ce2adea6b07f2695cbacee683e799790537c91d5f6626f21505793e62"
+  }
+}

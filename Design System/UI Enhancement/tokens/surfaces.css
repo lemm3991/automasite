@@ -1,0 +1,26 @@
+/* Neutral fallbacks are for the local demos. Audit brand contrast before use. */
+.ue-scope {
+  --ue-bg: var(--color-bg, #f4f3ee);
+  --ue-text: var(--color-text, #20352e);
+  --ue-accent: var(--color-accent, #386852);
+  --ue-surface: var(--color-secondary, #ffffff);
+  --ue-on-accent: #ffffff;
+  --ue-focus: var(--ue-accent);
+  --ue-rule: #a4b3aa;
+  --ue-tint: #e1e9e3;
+  --ue-glass-fallback: var(--ue-surface);
+  --ue-font-heading: var(--font-heading, Georgia, serif);
+  --ue-font-body: var(--font-body, system-ui, sans-serif);
+}
+.ue-scope[data-ue-theme="dark"] {
+  --ue-bg: #111c19;
+  --ue-text: #edf4ef;
+  --ue-surface: #20352e;
+  --ue-accent: #a9d6b6;
+  --ue-on-accent: #111c19;
+  --ue-focus: #c4efcf;
+  --ue-rule: #748c80;
+  --ue-tint: #2b4539;
+}
+
+.ue-scope { --ue-glass-blur: 8px; --ue-sheen-highlight: #ffffff30; }

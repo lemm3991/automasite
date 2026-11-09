@@ -1,0 +1,6 @@
+.ue-scope {
+  --ue-shadow-rest: 0 2px 5px #10291b0a;
+  --ue-shadow-lift: 0 10px 28px #10291b18;
+  --ue-shadow-inset: inset 0 0 0 var(--ue-line-width) var(--ue-rule);
+  --ue-shadow-glow: 0 0 22px #38685225;
+}

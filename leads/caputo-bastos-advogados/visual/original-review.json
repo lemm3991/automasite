@@ -1,0 +1,114 @@
+{
+  "method": "image-inspection",
+  "reviewedBy": "prospector-agent",
+  "reviewedAt": "2026-11-09T14:11:37.737Z",
+  "inspections": [
+    {
+      "path": "leads/caputo-bastos-advogados/screenshots/site-desktop.png",
+      "sha256": "279a352838871337a593f4f7fa7b34955bfeb23b41f73a3c7d44e5c3f4af79b7",
+      "finding": "Primeira dobra desktop do site oficial com cabeçalho institucional, logotipo CB&F e chamada \"Especializado na condução global de demandas judiciais com elevado nível de complexidade.\"",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 100,
+          "description": "Barra de navegação superior com logo e menus"
+        },
+        {
+          "x": 0,
+          "y": 100,
+          "width": 1280,
+          "height": 800,
+          "description": "Primeira dobra hero com headline institucional e imagem de fundo da sede"
+        }
+      ]
+    },
+    {
+      "path": "leads/caputo-bastos-advogados/screenshots/site-desktop-full.png",
+      "sha256": "56d08490cc56a276e81ae4f99c3e40ddd3b24c5c962076de14d699bf0af291d0",
+      "finding": "Página completa desktop com seção Quem Somos detalhando mais de 30 anos de fundação e atuação no STF/STJ, grade de advogados e rodapé com endereços de Brasília e RJ.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1265,
+          "height": 1000,
+          "description": "Hero institucional e abertura"
+        },
+        {
+          "x": 0,
+          "y": 1000,
+          "width": 1265,
+          "height": 1200,
+          "description": "Seção Quem Somos e histórico da fundação"
+        }
+      ]
+    },
+    {
+      "path": "leads/caputo-bastos-advogados/screenshots/site-mobile.png",
+      "sha256": "af49b69452084b5e3a5f912d9c51ff7e9466471e5c0778bd25df3600830c92d0",
+      "finding": "Primeira dobra móvel em viewport 390x844 com menu recolhido e mensagem de abertura.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 80,
+          "description": "Barra de navegação móvel compacta"
+        },
+        {
+          "x": 0,
+          "y": 80,
+          "width": 390,
+          "height": 764,
+          "description": "Primeira dobra mobile"
+        }
+      ]
+    },
+    {
+      "path": "leads/caputo-bastos-advogados/screenshots/site-mobile-full.png",
+      "sha256": "717498e600d9a967f5fd86ffdcce0800ff078c5051bbd60303b21a8eab22e52b",
+      "finding": "Página móvel completa com empilhamento vertical das seções e fotos da equipe.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 1200,
+          "description": "Bloco institucional e apresentação"
+        },
+        {
+          "x": 0,
+          "y": 1200,
+          "width": 390,
+          "height": 1500,
+          "description": "Lista vertical de advogados e rodapé"
+        }
+      ]
+    }
+  ],
+  "firstFold": {
+    "desktop": "Cabeçalho sóbrio com logotipo horizontal Caputo Bastos & Fruet, menu de navegação e headline principal de condução global de demandas judiciais de alta complexidade.",
+    "mobile": "Cabeçalho mobile compacto em 390x844 com logo e chamada principal."
+  },
+  "preserve": [
+    "Logotipo oficial Caputo Bastos & Fruet e monograma CB&F Advogados",
+    "Acervo autêntico de fotos em alta resolução da sede no Lago Sul (_MG_7404, _MG_7292, _MG_7384)",
+    "Retratos reais dos sócios Carlos Eduardo Caputo Bastos, Cláudio Bonato Fruet e equipe",
+    "Endereços oficiais da sede em Brasília (Lago Sul) e filial no Rio de Janeiro (Leblon)"
+  ],
+  "improve": [
+    "Modernização da primeira dobra com hierarquia tipográfica editorial contemporânea e alto impacto",
+    "Apresentação interativa e estruturada das especialidades jurídicas e setores atendidos",
+    "Otimização de performance móvel e conformidade estrita com acessibilidade WCAG 2.2 AA"
+  ],
+  "limitations": [
+    "Site original não possui formulário interativo de contato (contato apenas por telefone fixo e e-mail).",
+    "Página estática sem área de artigos ou publicações recentes."
+  ],
+  "visualQualityScore": 6.8,
+  "scoreReason": "Site original institucional sóbrio e profissional, porém estático, sem animações ou hierarquia tipográfica de destaque.",
+  "redesignOpportunityScore": 86,
+  "opportunityReason": "Banca jurídica de topo nacional (Chambers Band 1) com sede nobre em Brasília que merece uma experiência digital de padrão internacional com direção de arte editorial refinada."
+}

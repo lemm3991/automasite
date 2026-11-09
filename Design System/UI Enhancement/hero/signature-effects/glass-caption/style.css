@@ -1,0 +1,2 @@
+.ue-scope .ue-glass-caption { padding: var(--ue-space-md); color: var(--ue-text); background: var(--ue-glass-fallback); border: var(--ue-line-width) solid var(--ue-rule); border-radius: var(--ue-radius-md); }
+@supports (backdrop-filter: blur(8px)) { .ue-scope .ue-glass-caption { background: color-mix(in srgb, var(--ue-surface) 92%, transparent); backdrop-filter: blur(var(--ue-glass-blur)); } }

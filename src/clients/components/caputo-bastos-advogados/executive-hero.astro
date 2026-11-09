@@ -1,0 +1,57 @@
+---
+import './caputo.css';
+const { content } = Astro.props;
+---
+<header class="cbf-header">
+  <a href="#hero" aria-label="Caputo Bastos & Fruet Advogados — Início">
+    <img src="/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png" alt="Logotipo horizontal padrão Caputo Bastos & Fruet Advogados" width="220" height="88" />
+  </a>
+  <nav aria-label="Navegação institucional">
+    <a href="#sobre">Quem Somos</a>
+    <a href="#atuacao">Atuação</a>
+    <a href="#equipe">Advogados</a>
+    <a href="#escritorios" class="cbf-nav-contact">Sedes & Contato</a>
+  </nav>
+</header>
+
+<section id="hero" class="cbf-hero" data-visual-signature="hero">
+  <div class="cbf-wrap cbf-hero-grid">
+    <div class="cbf-hero-heading">
+      <div class="cbf-signature-line">
+        <span>Caputo Bastos &amp; Fruet Advogados</span>
+      </div>
+      <h1 style="font-family: 'Playfair Display', serif;">
+        {content?.headline || 'Especializado na condução global de demandas judiciais com elevado nível de complexidade.'}
+      </h1>
+    </div>
+
+    <figure class="cbf-hero-photo">
+      <img
+        src="/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp"
+        alt="Sede institucional Caputo Bastos & Fruet Advogados no Lago Sul em Brasília"
+        width="1920"
+        height="1280"
+        loading="eager"
+        fetchpriority="high"
+      />
+      <figcaption>
+        <span aria-hidden="true">🏛️</span> Sede Institucional — Lago Sul, Brasília - DF
+      </figcaption>
+    </figure>
+
+    <p class="cbf-hero-message">
+      {content?.subheadline || 'Desde 1988, representamos grupos empresariais e clientes institucionais no STF, STJ, TSE e agências reguladoras com rigor técnico e estratégias sob medida.'}
+    </p>
+
+    <div class="cbf-hero-actions">
+      <a class="cbf-button-primary" href="#escritorios">
+        <span>Consultar Sede Brasília</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a class="cbf-text-link" href="#equipe">
+        <span>Conhecer Corpo Jurídico</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+  </div>
+</section>

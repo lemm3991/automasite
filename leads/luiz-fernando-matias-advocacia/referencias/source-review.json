@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "slug": "luiz-fernando-matias-advocacia",
+  "status": "approved",
+  "reviewedBy": "prospector-agent",
+  "reviewedAt": "2026-11-09T17:13:44.013Z",
+  "niche": "Direito Civil, Trabalhista, Previdenciário e Regularização Imobiliária",
+  "audience": "Pessoas físicas e famílias de Forquilhinha e da Região Carbonífera / Sul Catarinense que necessitam de orientação em inventários, divórcios, direitos trabalhistas, aposentadorias e regularização de imóveis.",
+  "businessModelReason": "Banca jurídica individual com foco em atendimento consultivo e contencioso humanizado, combinando rigor técnico processual com proximidade e agilidade via WhatsApp e e-mail.",
+  "primaryEntityId": "company",
+  "primaryEntityReason": "Escritório sede e centro de atuação profissional do advogado titular em Forquilhinha/SC.",
+  "facts": [
+    {
+      "id": "company-name",
+      "kind": "name",
+      "entityId": "company",
+      "value": "Luiz Fernando Matias Advocacia",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Luiz Fernando Matias Advocacia"
+        }
+      ]
+    },
+    {
+      "id": "lawyer-name",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Luiz Fernando Iladi Matias",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+          "quote": "Luiz Fernando Iladi Matias"
+        }
+      ]
+    },
+    {
+      "id": "tagline-hero",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Respeito. Resultados. Humanizado",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Respeito. Resultados. Humanizado"
+        }
+      ]
+    },
+    {
+      "id": "oab-registration",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "OAB&#x2F;SC 57.323",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "OAB&#x2F;SC 57.323"
+        }
+      ]
+    },
+    {
+      "id": "phone-contact",
+      "kind": "phone",
+      "entityId": "company",
+      "value": "48 98809-4141",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "quote": "48 98809-4141"
+        }
+      ]
+    },
+    {
+      "id": "email-contact",
+      "kind": "email",
+      "entityId": "company",
+      "value": "luiz.fermatias@hotmail.com",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "luiz.fermatias@hotmail.com"
+        }
+      ]
+    },
+    {
+      "id": "consulting-promise",
+      "kind": "service",
+      "entityId": "company",
+      "value": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo."
+        }
+      ]
+    },
+    {
+      "id": "practice-areas",
+      "kind": "service",
+      "entityId": "company",
+      "value": "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis"
+        }
+      ]
+    }
+  ],
+  "operationalCriteria": [
+    {
+      "label": "Acessibilidade e Atendimento Humanizado",
+      "score": 9.5,
+      "weight": 0.35,
+      "finding": "Proposta clara de suporte contínuo em todas as etapas do processo com canal direto via WhatsApp e e-mail.",
+      "reason": "Clientes de causas familiares, previdenciárias e cíveis demandam atenção próxima, comunicação compreensível e empatia.",
+      "factIds": [
+        "tagline-hero",
+        "consulting-promise",
+        "phone-contact"
+      ],
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Respeito. Resultados. Humanizado"
+        }
+      ]
+    },
+    {
+      "label": "Autoridade e Regularidade Profissional",
+      "score": 9,
+      "weight": 0.35,
+      "finding": "Inscrição regular OAB/SC 57.323, histórico acadêmico pela UNESC (2014-2019) e experiência parlamentar na ALESC.",
+      "reason": "Garante respaldo ético e segurança jurídica indispensável para clientes em disputas contratuais e patrimoniais.",
+      "factIds": [
+        "company-name",
+        "lawyer-name",
+        "oab-registration"
+      ],
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "OAB&#x2F;SC 57.323"
+        }
+      ]
+    },
+    {
+      "label": "Especialização e Amplitude em Demandas Relevantes",
+      "score": 8.8,
+      "weight": 0.3,
+      "finding": "Atuação consolidada em Direito Cível, Trabalhista, Previdenciário, Extrajudicial (Divórcios e Inventários) e Regularização de Imóveis.",
+      "reason": "Cobre o espectro essencial de necessidades jurídicas da comunidade local e regional.",
+      "factIds": [
+        "practice-areas",
+        "consulting-promise"
+      ],
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Site Wix original apresentava layout simples com subutilização de fotografia profissional.",
+    "Informações curriculares complementares de processos judiciais e atividade parlamentar na ALESC foram validadas em fontes públicas oficiais."
+  ]
+}

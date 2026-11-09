@@ -1,0 +1,286 @@
+{
+  "priority": [
+    "logo",
+    "observed-css-usage",
+    "asset",
+    "explicit-visual-inference"
+  ],
+  "colors": [
+    {
+      "value": "#ffffff",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "pixels": 698395,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#fffeff",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "pixels": 8469,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#feffff",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "pixels": 7570,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#803030",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "pixels": 2330,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#902020",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "pixels": 2050,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#902030",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "pixels": 1463,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0b0b0",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "pixels": 1186,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0a0a0",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "pixels": 1149,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#fdfdfd",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "pixels": 99,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#fefefe",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "pixels": 69,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#fcfbfc",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "pixels": 60,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#303050",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "pixels": 193,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#807060",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "pixels": 154,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#202040",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "pixels": 136,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#404060",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "pixels": 95,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#403020",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "pixels": 77,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#5f6360",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(2)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#000",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#080808",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#eff1f2",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#166aea",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#116dff",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#20303c",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#fff",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(6)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#7fccf7",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(13)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#3899ec",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(13)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#ff4040",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(15)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#ffffff",
+      "selector": "[id=\"css_masterPage\"]",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias-advocacia/referencias/site-baixado/index.html",
+      "sha256": "a6644c70847104f5be352c82f5004ca33c185d49edf4bcf16f0caeca7d566fd1",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    }
+  ]
+}

@@ -1,0 +1,849 @@
+{
+  "slug": "caputo-bastos-advogados",
+  "client": "Caputo Bastos e Fruet Advogados",
+  "inventoryTimestamp": "2026-11-09T14:06:54.726Z",
+  "totalDiscovered": 24,
+  "totalDownloaded": 23,
+  "assets": [
+    {
+      "id": "asset-1",
+      "category": "logo",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+        "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+        "category": "logo",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.705Z",
+        "description": "Logotipo horizontal oficial padrão Caputo Bastos & Fruet Advogados.",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (1000x400)",
+          "Hash sha256 validado: 19317f1b827e9e69..."
+        ],
+        "allowedCaptions": [
+          "Logotipo Caputo Bastos & Fruet Advogados",
+          "CB&F Advogados"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "01-logo-padrao-maior.png",
+      "originalUrl": "https://caputobastos.adv.br/assets/logos/logo-padrao-maior.png",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "localRefPath": "referencias/site-baixado/assets/01-logo-padrao-maior.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 400
+      },
+      "format": "png",
+      "fileSizeBytes": 108745,
+      "altOriginal": "Caputo Bastos & Fruet Advogados",
+      "downloadStatus": "SUCCESS",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf"
+    },
+    {
+      "id": "asset-2",
+      "category": "logo",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+        "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4",
+        "category": "logo",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.705Z",
+        "description": "Marca em sigla CB&F Advogados monocromática institucional.",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (700x226)",
+          "Hash sha256 validado: 68405086a926e371..."
+        ],
+        "allowedCaptions": [
+          "Marca CB&F Advogados",
+          "Sigla Caputo Bastos & Fruet"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "02-logo-sigla-advogados-maior.png",
+      "originalUrl": "https://caputobastos.adv.br/assets/logos/logo-sigla-advogados-maior.png",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+      "localRefPath": "referencias/site-baixado/assets/02-logo-sigla-advogados-maior.png",
+      "dimensions": {
+        "width": 700,
+        "height": 226
+      },
+      "format": "png",
+      "fileSizeBytes": 46725,
+      "altOriginal": "CB&F Advogados",
+      "downloadStatus": "SUCCESS",
+      "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4"
+    },
+    {
+      "id": "asset-3",
+      "category": "environment",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/03-quemsomos1.png",
+        "sha256": "6905b43b056b57699c6bbb69857cd6b6a710371a79be11d697afe14d82717586",
+        "category": "environment",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.706Z",
+        "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 03-quemsomos1.png",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (795x900)",
+          "Hash sha256 validado: 6905b43b056b5769..."
+        ],
+        "allowedCaptions": [
+          "Sede Brasília - Lago Sul",
+          "Estrutura institucional Caputo Bastos & Fruet Advogados",
+          "Salas de reuniões estratégicas"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "03-quemsomos1.png",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/quemsomos1.png",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/03-quemsomos1.png",
+      "localRefPath": "referencias/site-baixado/assets/03-quemsomos1.png",
+      "dimensions": {
+        "width": 795,
+        "height": 900
+      },
+      "format": "png",
+      "fileSizeBytes": 220204,
+      "altOriginal": "",
+      "downloadStatus": "SUCCESS",
+      "sha256": "6905b43b056b57699c6bbb69857cd6b6a710371a79be11d697afe14d82717586"
+    },
+    {
+      "id": "asset-4",
+      "category": "environment",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/04-quemsomos2.png",
+        "sha256": "e9e460940500c209ccffd1b5a4bee3dc96e6afbd10cc8d2ec27bb2e84852275a",
+        "category": "environment",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.707Z",
+        "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 04-quemsomos2.png",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (435x574)",
+          "Hash sha256 validado: e9e460940500c209..."
+        ],
+        "allowedCaptions": [
+          "Sede Brasília - Lago Sul",
+          "Estrutura institucional Caputo Bastos & Fruet Advogados",
+          "Salas de reuniões estratégicas"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "04-quemsomos2.png",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/quemsomos2.png",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/04-quemsomos2.png",
+      "localRefPath": "referencias/site-baixado/assets/04-quemsomos2.png",
+      "dimensions": {
+        "width": 435,
+        "height": 574
+      },
+      "format": "png",
+      "fileSizeBytes": 71259,
+      "altOriginal": "",
+      "downloadStatus": "SUCCESS",
+      "sha256": "e9e460940500c209ccffd1b5a4bee3dc96e6afbd10cc8d2ec27bb2e84852275a"
+    },
+    {
+      "id": "asset-5",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/05-advogado-01.webp",
+        "sha256": "e4f58feb57c533a2f7af23faba60f7ee1f1dad486efc1b737610965e01d0a098",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.708Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 05-advogado-01.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (422x633)",
+          "Hash sha256 validado: e4f58feb57c533a2..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "05-advogado-01.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-01.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/05-advogado-01.webp",
+      "localRefPath": "referencias/site-baixado/assets/05-advogado-01.webp",
+      "dimensions": {
+        "width": 422,
+        "height": 633
+      },
+      "format": "webp",
+      "fileSizeBytes": 29810,
+      "altOriginal": "Carlos Eduardo Caputo Bastos, sócio fundador",
+      "downloadStatus": "SUCCESS",
+      "sha256": "e4f58feb57c533a2f7af23faba60f7ee1f1dad486efc1b737610965e01d0a098"
+    },
+    {
+      "id": "asset-6",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/06-advogado-02.webp",
+        "sha256": "36a9f95c3ae0886f74efcda2a70aa0d19538c1932f10c145967467bc398e11f3",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.709Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 06-advogado-02.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (422x633)",
+          "Hash sha256 validado: 36a9f95c3ae0886f..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "06-advogado-02.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-02.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/06-advogado-02.webp",
+      "localRefPath": "referencias/site-baixado/assets/06-advogado-02.webp",
+      "dimensions": {
+        "width": 422,
+        "height": 633
+      },
+      "format": "webp",
+      "fileSizeBytes": 25438,
+      "altOriginal": "Cláudio Bonato Fruet, sócio fundador",
+      "downloadStatus": "SUCCESS",
+      "sha256": "36a9f95c3ae0886f74efcda2a70aa0d19538c1932f10c145967467bc398e11f3"
+    },
+    {
+      "id": "asset-7",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/07-advogado-03.webp",
+        "sha256": "960eb211ab9934eb1f5ad151e82f5fea35db17db72be5ae1bf48159b6307946b",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.709Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 07-advogado-03.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (467x700)",
+          "Hash sha256 validado: 960eb211ab9934eb..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "07-advogado-03.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-03.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/07-advogado-03.webp",
+      "localRefPath": "referencias/site-baixado/assets/07-advogado-03.webp",
+      "dimensions": {
+        "width": 467,
+        "height": 700
+      },
+      "format": "webp",
+      "fileSizeBytes": 31102,
+      "altOriginal": "Alexandre Müller Buarque Viveiros",
+      "downloadStatus": "SUCCESS",
+      "sha256": "960eb211ab9934eb1f5ad151e82f5fea35db17db72be5ae1bf48159b6307946b"
+    },
+    {
+      "id": "asset-8",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/08-advogado-04.webp",
+        "sha256": "00d9a8e39848085dfc278e50423e743e7d75a766c85a3a360c847f1f3719eddf",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.710Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 08-advogado-04.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (467x700)",
+          "Hash sha256 validado: 00d9a8e39848085d..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "08-advogado-04.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-04.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/08-advogado-04.webp",
+      "localRefPath": "referencias/site-baixado/assets/08-advogado-04.webp",
+      "dimensions": {
+        "width": 467,
+        "height": 700
+      },
+      "format": "webp",
+      "fileSizeBytes": 36080,
+      "altOriginal": "Alexandre Pacheco Bastos",
+      "downloadStatus": "SUCCESS",
+      "sha256": "00d9a8e39848085dfc278e50423e743e7d75a766c85a3a360c847f1f3719eddf"
+    },
+    {
+      "id": "asset-9",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/09-advogado-05.webp",
+        "sha256": "7e53d30ea9f134c50bdb911089466d666854d3d46d6417b82ffc95600ee558dc",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.710Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 09-advogado-05.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (467x700)",
+          "Hash sha256 validado: 7e53d30ea9f134c5..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "09-advogado-05.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-05.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/09-advogado-05.webp",
+      "localRefPath": "referencias/site-baixado/assets/09-advogado-05.webp",
+      "dimensions": {
+        "width": 467,
+        "height": 700
+      },
+      "format": "webp",
+      "fileSizeBytes": 23362,
+      "altOriginal": "Ana Carolina A. Caputo Bastos",
+      "downloadStatus": "SUCCESS",
+      "sha256": "7e53d30ea9f134c50bdb911089466d666854d3d46d6417b82ffc95600ee558dc"
+    },
+    {
+      "id": "asset-10",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/10-advogado-06.webp",
+        "sha256": "b30fdf1a1a3b2800954b4a95a06e67d34b5e2a0a9e98f2c8198a7bb85ae380a9",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.711Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 10-advogado-06.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (400x600)",
+          "Hash sha256 validado: b30fdf1a1a3b2800..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "10-advogado-06.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-06.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/10-advogado-06.webp",
+      "localRefPath": "referencias/site-baixado/assets/10-advogado-06.webp",
+      "dimensions": {
+        "width": 400,
+        "height": 600
+      },
+      "format": "webp",
+      "fileSizeBytes": 17674,
+      "altOriginal": "Beatriz Donaire de Mello e Oliveira",
+      "downloadStatus": "SUCCESS",
+      "sha256": "b30fdf1a1a3b2800954b4a95a06e67d34b5e2a0a9e98f2c8198a7bb85ae380a9"
+    },
+    {
+      "id": "asset-11",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/11-advogado-07.webp",
+        "sha256": "058d445ecac6f5e60f563f9cb308019693e26287294be94d000a81b4e8238d66",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.711Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 11-advogado-07.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (400x600)",
+          "Hash sha256 validado: 058d445ecac6f5e6..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "11-advogado-07.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-07.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/11-advogado-07.webp",
+      "localRefPath": "referencias/site-baixado/assets/11-advogado-07.webp",
+      "dimensions": {
+        "width": 400,
+        "height": 600
+      },
+      "format": "webp",
+      "fileSizeBytes": 24520,
+      "altOriginal": "Bruno Andrada Peña",
+      "downloadStatus": "SUCCESS",
+      "sha256": "058d445ecac6f5e60f563f9cb308019693e26287294be94d000a81b4e8238d66"
+    },
+    {
+      "id": "asset-12",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/12-advogado-08.webp",
+        "sha256": "664d74d36bc3d52c920edc929b4d2e513b9b6c870dfa7ba01592f93e60a3f480",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.712Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 12-advogado-08.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (467x700)",
+          "Hash sha256 validado: 664d74d36bc3d52c..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "12-advogado-08.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-08.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/12-advogado-08.webp",
+      "localRefPath": "referencias/site-baixado/assets/12-advogado-08.webp",
+      "dimensions": {
+        "width": 467,
+        "height": 700
+      },
+      "format": "webp",
+      "fileSizeBytes": 29250,
+      "altOriginal": "Carlos Enrique A. Caputo Bastos",
+      "downloadStatus": "SUCCESS",
+      "sha256": "664d74d36bc3d52c920edc929b4d2e513b9b6c870dfa7ba01592f93e60a3f480"
+    },
+    {
+      "id": "asset-13",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/13-advogado-09.webp",
+        "sha256": "0a806f154df6721b45a37d16fb1bff77c03fb8b8c833d64c1f4f772f6d4d5d44",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.712Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 13-advogado-09.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (467x700)",
+          "Hash sha256 validado: 0a806f154df6721b..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "13-advogado-09.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-09.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/13-advogado-09.webp",
+      "localRefPath": "referencias/site-baixado/assets/13-advogado-09.webp",
+      "dimensions": {
+        "width": 467,
+        "height": 700
+      },
+      "format": "webp",
+      "fileSizeBytes": 22716,
+      "altOriginal": "Daniel Augusto A. Caputo Bastos",
+      "downloadStatus": "SUCCESS",
+      "sha256": "0a806f154df6721b45a37d16fb1bff77c03fb8b8c833d64c1f4f772f6d4d5d44"
+    },
+    {
+      "id": "asset-14",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/14-advogado-11.webp",
+        "sha256": "b533d620c2cf081bbf6b37132a3eb903ba05e653ebed319ec928a865f4a16385",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.712Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 14-advogado-11.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (400x600)",
+          "Hash sha256 validado: b533d620c2cf081b..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "14-advogado-11.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-11.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/14-advogado-11.webp",
+      "localRefPath": "referencias/site-baixado/assets/14-advogado-11.webp",
+      "dimensions": {
+        "width": 400,
+        "height": 600
+      },
+      "format": "webp",
+      "fileSizeBytes": 20860,
+      "altOriginal": "Debora de Oliveira",
+      "downloadStatus": "SUCCESS",
+      "sha256": "b533d620c2cf081bbf6b37132a3eb903ba05e653ebed319ec928a865f4a16385"
+    },
+    {
+      "id": "asset-15",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/15-advogado-12.webp",
+        "sha256": "1d280870afdf2daa15640b79e1919d0d9dde9ab195599c854d96686beade1d3a",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.713Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 15-advogado-12.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (400x600)",
+          "Hash sha256 validado: 1d280870afdf2daa..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "15-advogado-12.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-12.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/15-advogado-12.webp",
+      "localRefPath": "referencias/site-baixado/assets/15-advogado-12.webp",
+      "dimensions": {
+        "width": 400,
+        "height": 600
+      },
+      "format": "webp",
+      "fileSizeBytes": 21398,
+      "altOriginal": "Flavia Cardim de Carvalho Silveira",
+      "downloadStatus": "SUCCESS",
+      "sha256": "1d280870afdf2daa15640b79e1919d0d9dde9ab195599c854d96686beade1d3a"
+    },
+    {
+      "id": "asset-16",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/16-advogado-14.webp",
+        "sha256": "be6bd0300dc93528f8fe29f1ff0b8c4ad57190bfdc73a064ef504ff435250dae",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.713Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 16-advogado-14.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (400x550)",
+          "Hash sha256 validado: be6bd0300dc93528..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "16-advogado-14.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-14.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/16-advogado-14.webp",
+      "localRefPath": "referencias/site-baixado/assets/16-advogado-14.webp",
+      "dimensions": {
+        "width": 400,
+        "height": 550
+      },
+      "format": "webp",
+      "fileSizeBytes": 24308,
+      "altOriginal": "Henrique Romanó",
+      "downloadStatus": "SUCCESS",
+      "sha256": "be6bd0300dc93528f8fe29f1ff0b8c4ad57190bfdc73a064ef504ff435250dae"
+    },
+    {
+      "id": "asset-17",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/17-advogado-15.webp",
+        "sha256": "fd3cca6fa2b1b738b799492d1b8094541c640648ce86e7489f5aac9ccbcf55c7",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.714Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 17-advogado-15.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (467x700)",
+          "Hash sha256 validado: fd3cca6fa2b1b738..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "17-advogado-15.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-15.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/17-advogado-15.webp",
+      "localRefPath": "referencias/site-baixado/assets/17-advogado-15.webp",
+      "dimensions": {
+        "width": 467,
+        "height": 700
+      },
+      "format": "webp",
+      "fileSizeBytes": 29710,
+      "altOriginal": "Maria Estelita G. de Jesus Santos",
+      "downloadStatus": "SUCCESS",
+      "sha256": "fd3cca6fa2b1b738b799492d1b8094541c640648ce86e7489f5aac9ccbcf55c7"
+    },
+    {
+      "id": "asset-18",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/18-advogado-16.webp",
+        "sha256": "e0242afdedd9092e191539617588b27d6ada7aa4031d31088bddd2bd139c3061",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.714Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 18-advogado-16.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (467x700)",
+          "Hash sha256 validado: e0242afdedd9092e..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "18-advogado-16.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-16.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/18-advogado-16.webp",
+      "localRefPath": "referencias/site-baixado/assets/18-advogado-16.webp",
+      "dimensions": {
+        "width": 467,
+        "height": 700
+      },
+      "format": "webp",
+      "fileSizeBytes": 27550,
+      "altOriginal": "Mauricio Trombka Ayres da Fonseca",
+      "downloadStatus": "SUCCESS",
+      "sha256": "e0242afdedd9092e191539617588b27d6ada7aa4031d31088bddd2bd139c3061"
+    },
+    {
+      "id": "asset-19",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/19-advogado-17.webp",
+        "sha256": "b4d9a80c821f12868cbc5c403e313686c4f461988162f5eb194a8259fc095f92",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.715Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 19-advogado-17.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (467x700)",
+          "Hash sha256 validado: b4d9a80c821f1286..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "19-advogado-17.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-17.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/19-advogado-17.webp",
+      "localRefPath": "referencias/site-baixado/assets/19-advogado-17.webp",
+      "dimensions": {
+        "width": 467,
+        "height": 700
+      },
+      "format": "webp",
+      "fileSizeBytes": 30638,
+      "altOriginal": "Ricardo Mesquita Queiroz de Abeci",
+      "downloadStatus": "SUCCESS",
+      "sha256": "b4d9a80c821f12868cbc5c403e313686c4f461988162f5eb194a8259fc095f92"
+    },
+    {
+      "id": "asset-20",
+      "category": "team",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/20-advogado-18.webp",
+        "sha256": "29eaa9a55c7d4aea882977c81bac6d64504af10418fdb753d70173f20be2eed3",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.715Z",
+        "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 20-advogado-18.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (744x800)",
+          "Hash sha256 validado: 29eaa9a55c7d4aea..."
+        ],
+        "allowedCaptions": [
+          "Equipe Caputo Bastos & Fruet Advogados",
+          "Corpo Jurídico Especializado"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "20-advogado-18.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/advogado-18.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/20-advogado-18.webp",
+      "localRefPath": "referencias/site-baixado/assets/20-advogado-18.webp",
+      "dimensions": {
+        "width": 744,
+        "height": 800
+      },
+      "format": "webp",
+      "fileSizeBytes": 65404,
+      "altOriginal": "Maurício de Campos Bastos, in memoriam",
+      "downloadStatus": "SUCCESS",
+      "sha256": "29eaa9a55c7d4aea882977c81bac6d64504af10418fdb753d70173f20be2eed3"
+    },
+    {
+      "id": "asset-21",
+      "category": "environment",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+        "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+        "category": "environment",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.717Z",
+        "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 21-_MG_7404.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (1920x1280)",
+          "Hash sha256 validado: 3f19b907fa4d73cb..."
+        ],
+        "allowedCaptions": [
+          "Sede Brasília - Lago Sul",
+          "Estrutura institucional Caputo Bastos & Fruet Advogados",
+          "Salas de reuniões estratégicas"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "21-_MG_7404.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/escritorio/_MG_7404.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "localRefPath": "referencias/site-baixado/assets/21-_MG_7404.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 1280
+      },
+      "format": "webp",
+      "fileSizeBytes": 159876,
+      "altOriginal": "Hero Background CSS",
+      "downloadStatus": "SUCCESS",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30"
+    },
+    {
+      "id": "asset-22",
+      "category": "environment",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+        "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+        "category": "environment",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.719Z",
+        "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 22-_MG_7292.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (1920x1206)",
+          "Hash sha256 validado: 9737ce7246f6c165..."
+        ],
+        "allowedCaptions": [
+          "Sede Brasília - Lago Sul",
+          "Estrutura institucional Caputo Bastos & Fruet Advogados",
+          "Salas de reuniões estratégicas"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "22-_MG_7292.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/escritorio/_MG_7292.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "localRefPath": "referencias/site-baixado/assets/22-_MG_7292.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 1206
+      },
+      "format": "webp",
+      "fileSizeBytes": 314284,
+      "altOriginal": "Hero Background CSS",
+      "downloadStatus": "SUCCESS",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56"
+    },
+    {
+      "id": "asset-23",
+      "category": "environment",
+      "classification": {
+        "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+        "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+        "category": "environment",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T14:11:37.720Z",
+        "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 23-_MG_7384.webp",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (1920x1280)",
+          "Hash sha256 validado: 97be970b09710996..."
+        ],
+        "allowedCaptions": [
+          "Sede Brasília - Lago Sul",
+          "Estrutura institucional Caputo Bastos & Fruet Advogados",
+          "Salas de reuniões estratégicas"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      },
+      "filename": "23-_MG_7384.webp",
+      "originalUrl": "https://caputobastos.adv.br/assets/images/escritorio/_MG_7384.webp",
+      "localPublicPath": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "localRefPath": "referencias/site-baixado/assets/23-_MG_7384.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 1280
+      },
+      "format": "webp",
+      "fileSizeBytes": 241202,
+      "altOriginal": "Hero Background CSS",
+      "downloadStatus": "SUCCESS",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527"
+    }
+  ],
+  "notDownloaded": [
+    {
+      "url": "https://caputobastos.adv.br/assets/images/advogado-13.jpg",
+      "reason": "DOWNLOAD_FAILED_HTTP_404"
+    }
+  ],
+  "schemaVersion": 2
+}

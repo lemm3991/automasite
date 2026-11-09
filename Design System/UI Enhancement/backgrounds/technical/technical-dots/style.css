@@ -1,0 +1,2 @@
+.ue-scope .ue-technical-dots { background-color: var(--ue-bg); background-image: radial-gradient(var(--ue-rule) .7px, transparent .8px); background-size: var(--ue-grid-size) var(--ue-grid-size); padding: var(--ue-space-lg); }
+.ue-scope .ue-technical-dots > .ue-panel { background: var(--ue-surface); }

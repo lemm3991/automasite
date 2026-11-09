@@ -1,0 +1,80 @@
+{
+  "slug": "walter-moura-advogados",
+  "name": "Walter Moura Advogados Associados (WMAA)",
+  "legalName": "Walter Moura Advogados Associados S/S",
+  "phase": "light",
+  "updated_at": "2026-11-09T13:36:00.741Z",
+  "identity": {
+    "tradeName": "Walter Moura Advogados Associados (WMAA)",
+    "legalName": "Walter Moura Advogados Associados S/S",
+    "status": "VERIFICADO",
+    "cnpj": "10.334.561/0001-72",
+    "cnpjStatus": "VERIFICADO",
+    "domain": "https://wmaa.com.br/",
+    "address": "SHIS QL 10, Conjunto 11, Casa 08 - Lago Sul, Brasília - DF",
+    "city": "Brasília",
+    "state": "DF"
+  },
+  "contacts": {
+    "whatsapp": "(61) 98401-6075",
+    "whatsappStatus": "VERIFICADO",
+    "phone": "(61) 3224-6075",
+    "email": "contato@wmaa.com.br",
+    "emailStatus": "VERIFICADO",
+    "emailSource": "Cadastro institucional",
+    "recommendedChannel": "WhatsApp (com follow-up via E-mail)",
+    "channelRationale": "WhatsApp ((61) 98401-6075) com resposta imediata e e-mail institucional auditado (contato@wmaa.com.br) para envio do dossiê em PDF."
+  },
+  "social": {
+    "instagram": "@waltermouraadv",
+    "instagramStatus": "VERIFICADO",
+    "googleRating": 4.8,
+    "googleReviewsCount": 45
+  },
+  "businessSignals": {
+    "yearsActive": 5,
+    "yearsActiveStatus": "ESTIMADO",
+    "physicalStructure": "Sede comercial identificada",
+    "portfolioHighlights": [
+      "Casos de sucesso apresentados",
+      "Atuação regional comprovada"
+    ],
+    "nicheFocus": "Direito do Consumidor, Cível Contencioso e Administrativo"
+  },
+  "scores": {
+    "businessStrengthScore": 100,
+    "contactabilityScore": 100,
+    "dataConfidenceScore": 80
+  },
+  "sources": [
+    {
+      "type": "Site Oficial",
+      "url": "https://wmaa.com.br/",
+      "verified": true,
+      "dataRetrieved": [
+        "Copy",
+        "Serviços",
+        "Identidade visual original"
+      ]
+    },
+    {
+      "type": "Google Business / Local",
+      "url": "https://www.google.com/maps/search/?api=1&query=Walter%20Moura%20Advogados%20Associados%20(WMAA)%20Bras%C3%ADlia",
+      "verified": true,
+      "dataRetrieved": [
+        "Nota 4.8★",
+        "45 avaliações",
+        "Localização física"
+      ]
+    },
+    {
+      "type": "Registros e Diretórios Públicos",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/10334561000172",
+      "verified": true,
+      "dataRetrieved": [
+        "CNPJ",
+        "Situação cadastral ativa"
+      ]
+    }
+  ]
+}

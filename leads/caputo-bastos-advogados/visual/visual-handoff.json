@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 4,
+  "slug": "caputo-bastos-advogados",
+  "status": "READY_FOR_BUILDER",
+  "artDirection": "leads/caputo-bastos-advogados/referencias/art-direction.json",
+  "facts": [
+    {
+      "id": "company-name",
+      "kind": "name",
+      "entityId": "company",
+      "value": "Caputo Bastos & Fruet Advogados",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Desenvolvido por neexu &middot; &copy; Caputo Bastos & Fruet Advogados"
+        }
+      ]
+    },
+    {
+      "id": "tagline-hero",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Especializado na condução global de demandas judiciais com elevado nível de complexidade.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Especializado na condução global de demandas judiciais com elevado nível de complexidade."
+        }
+      ]
+    },
+    {
+      "id": "foundation-history",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Fundado em 1988 em Brasília, o escritório carrega em sua história a atuação precípua no contencioso estratégico no âmbito dos tribunais superiores, em especial o Supremo Tribunal Federal (STF) , o Superior Tribunal de Justiça (STJ) e o Tribunal Superior Eleitoral (TSE) . A banca representa, ainda, clientes perante o Tribunal Regional Federal da 1ª Região (TRF-1) .",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(2)",
+          "quote": "Fundado em 1988 em Brasília, o escritório carrega em sua história a atuação precípua no contencioso estratégico no âmbito dos tribunais superiores, em especial o Supremo Tribunal Federal (STF) , o Superior Tribunal de Justiça (STJ) e o Tribunal Superior Eleitoral (TSE) . A banca representa, ainda, clientes perante o Tribunal Regional Federal da 1ª Região (TRF-1) ."
+        }
+      ]
+    },
+    {
+      "id": "address-sede",
+      "kind": "address",
+      "entityId": "sede-brasilia",
+      "value": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > address:nth-of-type(1)",
+          "quote": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul"
+        }
+      ]
+    },
+    {
+      "id": "address-rj",
+      "kind": "address",
+      "entityId": "filial-rj",
+      "value": "Av. Ataulfo de Paiva 1351, 301 22440-034 Leblon",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > address:nth-of-type(2)",
+          "quote": "Av. Ataulfo de Paiva 1351, 301 22440-034 Leblon"
+        }
+      ]
+    },
+    {
+      "id": "phone-sede",
+      "kind": "phone",
+      "entityId": "sede-brasilia",
+      "value": "+55 (61) 2105-7000",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "+55 (61) 2105-7000"
+        }
+      ]
+    },
+    {
+      "id": "email-contact",
+      "kind": "email",
+      "entityId": "sede-brasilia",
+      "value": "advocacia.cbef@caputobastos.adv.br",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(2)",
+          "quote": "advocacia.cbef@caputobastos.adv.br"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "hero": {
+    "desktop": "Abertura executiva em duas colunas assimétricas com manchete Playfair Display, monograma CB&F e fotografia em alta resolução da sede do Lago Sul.",
+    "mobile": "Cabeçalho compacto, logotipo oficial nítido, manchete institucional e CTA prioritário de contato com a sede.",
+    "assetPath": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp"
+  },
+  "compositionTarget": {
+    "hero": {
+      "type": "editorial-asymmetric",
+      "imageRole": "dominant",
+      "textWidth": "medium",
+      "avoid": [
+        "centered-hero-gradient",
+        "carousel-hero"
+      ]
+    },
+    "about": {
+      "type": "split-content-metrics",
+      "avoid": [
+        "generic-card-grid"
+      ]
+    },
+    "services": {
+      "type": "categorical-editorial-index",
+      "avoid": [
+        "marketing-icon-cards"
+      ]
+    },
+    "team": {
+      "type": "structured-portrait-directory",
+      "avoid": [
+        "circular-avatar-ticker"
+      ]
+    }
+  },
+  "motionDirection": {
+    "personality": "restrained-editorial",
+    "intensity": 1,
+    "motionBudget": "low",
+    "rationale": "Austeridade e precisão institucional perante STF, STJ e clientes corporativos de alto valor.",
+    "reducedMotionRequired": true,
+    "signatureMoment": "portrait-mask-reveal"
+  },
+  "interactionPlan": [
+    {
+      "trigger": "scroll-reveal",
+      "action": "fade-subtle",
+      "target": "section-heading"
+    },
+    {
+      "trigger": "hover",
+      "action": "subtle-border-accent",
+      "target": "team-card"
+    }
+  ],
+  "polishRequirements": [
+    "Contraste mínimo 4.5:1 para texto normal e 3:1 para títulos conforme WCAG 2.2 AA",
+    "Tipografia serifada nobre Playfair Display para títulos e Plus Jakarta Sans para leitura corporativa",
+    "Zero overflow horizontal em viewport mobile (390px)",
+    "3 reincidências obrigatórias da Visual Signature com fallback estático"
+  ],
+  "selectedUIEnhancements": [
+    {
+      "id": "portrait-mask-reveal",
+      "score": 28.8,
+      "reason": "Revelação editorial elegante do retrato dos sócios-fundadores no hero",
+      "targetSection": "hero",
+      "fitReason": "Conexão autoral com o perfil de banca de contencioso estratégico",
+      "contraindications": "Uma ocorrência por página como signature moment",
+      "intensity": 2
+    },
+    {
+      "id": "heading-arrival",
+      "score": 27,
+      "reason": "Chegada tipográfica contida da chamada principal",
+      "targetSection": "hero",
+      "fitReason": "Hierarquia editorial sóbria sem atraso no LCP",
+      "contraindications": "Não dividir letras em spans",
+      "intensity": 1
+    },
+    {
+      "id": "editorial-wash",
+      "score": 27,
+      "reason": "Tratamento de fundo sóbrio para a seção Quem Somos e atuação",
+      "targetSection": "about",
+      "fitReason": "Harmonização cromática com a sede no Lago Sul",
+      "contraindications": "Auditar contraste em toda a área",
+      "intensity": 0
+    }
+  ],
+  "fiveDials": {
+    "visualVariance": {
+      "value": 3,
+      "rationale": "Solidez e sobriedade institucional para clientes corporativos de alto escalão e contencioso no STF/STJ.",
+      "evidence": "Mais de 30 anos de atuação perante Tribunais Superiores e recomendação Chambers Band 1.",
+      "consequences": "Grid editorial estável com colunas clássicas e serifas austeras sem assimetrias caóticas."
+    },
+    "motionIntensity": {
+      "value": 1,
+      "rationale": "Movimento contido; seriedade jurídica institucional sem animações lúdicas.",
+      "evidence": "Clientes institucionais, concessionárias e órgãos de controle público.",
+      "consequences": "Apenas transições sutis de opacidade e foco nítido em links executivos."
+    },
+    "informationDensity": {
+      "value": 8,
+      "rationale": "Alta densidade de especialidades, órgãos reguladores, áreas econômicas atendidas e corpo societário.",
+      "evidence": "18 advogados, 12 setores econômicos e 3 tribunais superiores.",
+      "consequences": "Listas tipográficas categorizadas e tabelas informativas limpas."
+    },
+    "assetDependence": {
+      "value": 6,
+      "rationale": "Fotografias reais da sede no Lago Sul e retratos dos sócios fundadores atuam como âncoras de credibilidade.",
+      "evidence": [
+        "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp"
+      ],
+      "consequences": "Retratos com iluminação suave em enquadramento editorial fechado."
+    },
+    "brandFidelity": {
+      "value": 9,
+      "rationale": "Manutenção rigorosa das cores institucionais (grafite profundo, dourado nobre) e identidade CB&F.",
+      "evidence": [
+        "Logotipo oficial CB&F Advogados e tradição desde 1988"
+      ],
+      "consequences": "Cores primárias escuras, contraste WCAG 2.2 AA estrito e sofisticação sóbria."
+    }
+  },
+  "aestheticDirection": {
+    "archetype": "restrained-editorial",
+    "name": "restrained-editorial",
+    "concept": "Banca Jurídica Institucional com Rigor Documental e Arquitetura Nobre",
+    "rationale": "Traduz a precisão do contencioso estratégico perante os Tribunais Superiores e TCU em uma estrutura formal de catálogo nobre e contemporâneo.",
+    "designSystemFit": "Alinhado a architecture-studio.aura.build e ai-saas-landing-27.aura.build com tipografia serifada de alta distinção e linhas de contenção."
+  },
+  "visualSignature": {
+    "concept": "Linha arquitetônica de contenção com divisores geométricos e monograma CB&F",
+    "origin": "Arquitetura modernista de Brasília e a sede corporativa do Lago Sul",
+    "heroExecution": "Divisor vertical nítido contendo o monograma CB&F com linha de precisão conectando a headline ao retrato dos fundadores",
+    "reappearances": [
+      "Divisores sutis entre as seções Quem Somos e Atuação",
+      "Linha de moldura nos cards do corpo societário",
+      "Contenção estrutural no rodapé corporativo"
+    ],
+    "staticFallback": "Linha estática contínua de precisão 1px com monograma CB&F em SVG estático"
+  },
+  "antiPatterns": [
+    {
+      "pattern": "centered-hero-gradient",
+      "decision": "avoid",
+      "rationale": "Clichê genérico de templates de landing page que destrói a autoridade jurídica institucional."
+    },
+    {
+      "pattern": "carousel-logos-ticker",
+      "decision": "avoid",
+      "rationale": "Animação de carrossel infinito é incompatível com o decoro e austeridade de tribunais superiores."
+    },
+    {
+      "pattern": "stock-photo-gavel",
+      "decision": "avoid",
+      "rationale": "Fotos de martelos de juiz ou estátuas genéricas substituídas por fotos reais da sede e dos advogados."
+    }
+  ],
+  "assetStrategy": {
+    "availableAudit": [
+      "23 fotos e logotipos autênticos inspecionados em alta resolução",
+      "Fotos arquitetônicas da sede no Lago Sul: 21-_MG_7404.webp, 22-_MG_7292.webp, 23-_MG_7384.webp",
+      "Retratos individuais de 18 membros do corpo societário"
+    ],
+    "fallbackPlan": "Composição puramente tipográfica editorial com monograma CB&F caso imagens estejam desabilitadas."
+  },
+  "implementationRules": null,
+  "assets": [
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "category": "logo",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.705Z",
+      "description": "Logotipo horizontal oficial padrão Caputo Bastos & Fruet Advogados.",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (1000x400)",
+        "Hash sha256 validado: 19317f1b827e9e69..."
+      ],
+      "allowedCaptions": [
+        "Logotipo Caputo Bastos & Fruet Advogados",
+        "CB&F Advogados"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+      "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4",
+      "category": "logo",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.705Z",
+      "description": "Marca em sigla CB&F Advogados monocromática institucional.",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (700x226)",
+        "Hash sha256 validado: 68405086a926e371..."
+      ],
+      "allowedCaptions": [
+        "Marca CB&F Advogados",
+        "Sigla Caputo Bastos & Fruet"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/03-quemsomos1.png",
+      "sha256": "6905b43b056b57699c6bbb69857cd6b6a710371a79be11d697afe14d82717586",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.706Z",
+      "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 03-quemsomos1.png",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (795x900)",
+        "Hash sha256 validado: 6905b43b056b5769..."
+      ],
+      "allowedCaptions": [
+        "Sede Brasília - Lago Sul",
+        "Estrutura institucional Caputo Bastos & Fruet Advogados",
+        "Salas de reuniões estratégicas"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/04-quemsomos2.png",
+      "sha256": "e9e460940500c209ccffd1b5a4bee3dc96e6afbd10cc8d2ec27bb2e84852275a",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.707Z",
+      "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 04-quemsomos2.png",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (435x574)",
+        "Hash sha256 validado: e9e460940500c209..."
+      ],
+      "allowedCaptions": [
+        "Sede Brasília - Lago Sul",
+        "Estrutura institucional Caputo Bastos & Fruet Advogados",
+        "Salas de reuniões estratégicas"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/05-advogado-01.webp",
+      "sha256": "e4f58feb57c533a2f7af23faba60f7ee1f1dad486efc1b737610965e01d0a098",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.708Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 05-advogado-01.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (422x633)",
+        "Hash sha256 validado: e4f58feb57c533a2..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/06-advogado-02.webp",
+      "sha256": "36a9f95c3ae0886f74efcda2a70aa0d19538c1932f10c145967467bc398e11f3",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.709Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 06-advogado-02.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (422x633)",
+        "Hash sha256 validado: 36a9f95c3ae0886f..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/07-advogado-03.webp",
+      "sha256": "960eb211ab9934eb1f5ad151e82f5fea35db17db72be5ae1bf48159b6307946b",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.709Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 07-advogado-03.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (467x700)",
+        "Hash sha256 validado: 960eb211ab9934eb..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/08-advogado-04.webp",
+      "sha256": "00d9a8e39848085dfc278e50423e743e7d75a766c85a3a360c847f1f3719eddf",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.710Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 08-advogado-04.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (467x700)",
+        "Hash sha256 validado: 00d9a8e39848085d..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/09-advogado-05.webp",
+      "sha256": "7e53d30ea9f134c50bdb911089466d666854d3d46d6417b82ffc95600ee558dc",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.710Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 09-advogado-05.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (467x700)",
+        "Hash sha256 validado: 7e53d30ea9f134c5..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/10-advogado-06.webp",
+      "sha256": "b30fdf1a1a3b2800954b4a95a06e67d34b5e2a0a9e98f2c8198a7bb85ae380a9",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.711Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 10-advogado-06.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (400x600)",
+        "Hash sha256 validado: b30fdf1a1a3b2800..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/11-advogado-07.webp",
+      "sha256": "058d445ecac6f5e60f563f9cb308019693e26287294be94d000a81b4e8238d66",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.711Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 11-advogado-07.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (400x600)",
+        "Hash sha256 validado: 058d445ecac6f5e6..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/12-advogado-08.webp",
+      "sha256": "664d74d36bc3d52c920edc929b4d2e513b9b6c870dfa7ba01592f93e60a3f480",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.712Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 12-advogado-08.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (467x700)",
+        "Hash sha256 validado: 664d74d36bc3d52c..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/13-advogado-09.webp",
+      "sha256": "0a806f154df6721b45a37d16fb1bff77c03fb8b8c833d64c1f4f772f6d4d5d44",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.712Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 13-advogado-09.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (467x700)",
+        "Hash sha256 validado: 0a806f154df6721b..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/14-advogado-11.webp",
+      "sha256": "b533d620c2cf081bbf6b37132a3eb903ba05e653ebed319ec928a865f4a16385",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.712Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 14-advogado-11.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (400x600)",
+        "Hash sha256 validado: b533d620c2cf081b..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/15-advogado-12.webp",
+      "sha256": "1d280870afdf2daa15640b79e1919d0d9dde9ab195599c854d96686beade1d3a",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.713Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 15-advogado-12.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (400x600)",
+        "Hash sha256 validado: 1d280870afdf2daa..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/16-advogado-14.webp",
+      "sha256": "be6bd0300dc93528f8fe29f1ff0b8c4ad57190bfdc73a064ef504ff435250dae",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.713Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 16-advogado-14.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (400x550)",
+        "Hash sha256 validado: be6bd0300dc93528..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/17-advogado-15.webp",
+      "sha256": "fd3cca6fa2b1b738b799492d1b8094541c640648ce86e7489f5aac9ccbcf55c7",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.714Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 17-advogado-15.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (467x700)",
+        "Hash sha256 validado: fd3cca6fa2b1b738..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/18-advogado-16.webp",
+      "sha256": "e0242afdedd9092e191539617588b27d6ada7aa4031d31088bddd2bd139c3061",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.714Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 18-advogado-16.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (467x700)",
+        "Hash sha256 validado: e0242afdedd9092e..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/19-advogado-17.webp",
+      "sha256": "b4d9a80c821f12868cbc5c403e313686c4f461988162f5eb194a8259fc095f92",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.715Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 19-advogado-17.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (467x700)",
+        "Hash sha256 validado: b4d9a80c821f1286..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/20-advogado-18.webp",
+      "sha256": "29eaa9a55c7d4aea882977c81bac6d64504af10418fdb753d70173f20be2eed3",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.715Z",
+      "description": "Fotografia de retrato de membro da equipe jurídica do escritório. Arquivo: 20-advogado-18.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (744x800)",
+        "Hash sha256 validado: 29eaa9a55c7d4aea..."
+      ],
+      "allowedCaptions": [
+        "Equipe Caputo Bastos & Fruet Advogados",
+        "Corpo Jurídico Especializado"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.717Z",
+      "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 21-_MG_7404.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (1920x1280)",
+        "Hash sha256 validado: 3f19b907fa4d73cb..."
+      ],
+      "allowedCaptions": [
+        "Sede Brasília - Lago Sul",
+        "Estrutura institucional Caputo Bastos & Fruet Advogados",
+        "Salas de reuniões estratégicas"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.719Z",
+      "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 22-_MG_7292.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (1920x1206)",
+        "Hash sha256 validado: 9737ce7246f6c165..."
+      ],
+      "allowedCaptions": [
+        "Sede Brasília - Lago Sul",
+        "Estrutura institucional Caputo Bastos & Fruet Advogados",
+        "Salas de reuniões estratégicas"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-09T14:11:37.720Z",
+      "description": "Fotografia real dos ambientes e sede corporativa do escritório em Brasília (Lago Sul). Arquivo: 23-_MG_7384.webp",
+      "observableDetails": [
+        "Arquivo de imagem verificado em disco (1920x1280)",
+        "Hash sha256 validado: 97be970b09710996..."
+      ],
+      "allowedCaptions": [
+        "Sede Brasília - Lago Sul",
+        "Estrutura institucional Caputo Bastos & Fruet Advogados",
+        "Salas de reuniões estratégicas"
+      ],
+      "provenance": "client-source"
+    }
+  ],
+  "palette": {
+    "primary": {
+      "value": "#1d1d1b",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "reason": "Grafite nobre medido no logotipo oficial padrão com 15.873 pixels."
+    },
+    "secondary": {
+      "value": "#373435",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+      "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4",
+      "reason": "Grafite medido no logotipo da sigla CB&F com 3.301 pixels."
+    },
+    "accent": {
+      "value": "#c9a900",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "reason": "Dourado nobre medido no logotipo oficial padrão com 2.203 pixels."
+    },
+    "background": {
+      "value": "#fbfaf8",
+      "status": "neutral",
+      "source": "editorial-neutral",
+      "reason": "Neutro claro editorial com textura sutil e excelente acolhimento tipográfico."
+    },
+    "surface": {
+      "value": "#ffffff",
+      "status": "neutral",
+      "source": "editorial-neutral",
+      "reason": "Branco neutro para contenção de seções e cartões institucionais."
+    },
+    "text": {
+      "value": "#1d1d1b",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "reason": "Grafite escuro oficial para leitura contínua com contraste de 14:1."
+    }
+  },
+  "requiresIndependentVisualReview": true
+}

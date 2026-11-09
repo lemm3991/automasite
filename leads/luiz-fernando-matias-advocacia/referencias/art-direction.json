@@ -1,0 +1,710 @@
+{
+  "schema_version": 4,
+  "slug": "luiz-fernando-matias-advocacia",
+  "client": "Luiz Fernando Matias Advocacia",
+  "status": "READY_FOR_BUILDER",
+  "createdBy": "art-director-agent-v4",
+  "createdAt": "2026-11-09T17:19:44.443Z",
+  "contextSha256": "2cda0169809ef99a88b6014ef4186ac60eafd51393bdb905a52e2e1d1ff9c8cf",
+  "decisionSha256": "ece5f433116f3d397094478af4f66a5a8557b5f41ea129312cf713ee57d74cb4",
+  "sourceHashes": {
+    "leads/luiz-fernando-matias-advocacia/referencias/source-evidence.json": "dcdae688ed0ab5941b451a6bc5c2916fbc9f6b438ac67d330cecf206ad227a9f",
+    "leads/luiz-fernando-matias-advocacia/referencias/source-review.json": "808e049472bf20b8abedf1e658864151f33448721fe24afe8995dbd730032cd5",
+    "leads/luiz-fernando-matias-advocacia/referencias/asset-review.json": "ed58d035b8a397dfc29bac271de41be4f075bef0b8c35ac82da3547ae41b1c6e",
+    "leads/luiz-fernando-matias-advocacia/referencias/palette-candidates.json": "99baf33ece0b31af91ad24f671bb5f2525f7002463bbefa661deeef35eee7dc7",
+    "leads/luiz-fernando-matias-advocacia/visual/original-review.json": "9e1ff06ce2adea6b07f2695cbacee683e799790537c91d5f6626f21505793e62"
+  },
+  "clientFactualSummary": {
+    "name": "Luiz Fernando Matias Advocacia",
+    "niche": "Direito Civil, Trabalhista, Previdenciário e Regularização Imobiliária",
+    "audience": "Pessoas físicas e famílias de Forquilhinha e da Região Carbonífera / Sul Catarinense que necessitam de orientação em inventários, divórcios, direitos trabalhistas, aposentadorias e regularização de imóveis.",
+    "services": [
+      "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.",
+      "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis"
+    ],
+    "facts": [
+      {
+        "id": "company-name",
+        "kind": "name",
+        "entityId": "company",
+        "value": "Luiz Fernando Matias Advocacia",
+        "status": "verified",
+        "evidence": [
+          {
+            "pageId": "page-1",
+            "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+            "quote": "Luiz Fernando Matias Advocacia"
+          }
+        ]
+      },
+      {
+        "id": "lawyer-name",
+        "kind": "identity",
+        "entityId": "company",
+        "value": "Luiz Fernando Iladi Matias",
+        "status": "verified",
+        "evidence": [
+          {
+            "pageId": "page-1",
+            "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+            "quote": "Luiz Fernando Iladi Matias"
+          }
+        ]
+      },
+      {
+        "id": "tagline-hero",
+        "kind": "identity",
+        "entityId": "company",
+        "value": "Respeito. Resultados. Humanizado",
+        "status": "verified",
+        "evidence": [
+          {
+            "pageId": "page-1",
+            "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+            "quote": "Respeito. Resultados. Humanizado"
+          }
+        ]
+      },
+      {
+        "id": "oab-registration",
+        "kind": "identity",
+        "entityId": "company",
+        "value": "OAB&#x2F;SC 57.323",
+        "status": "verified",
+        "evidence": [
+          {
+            "pageId": "page-1",
+            "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+            "quote": "OAB&#x2F;SC 57.323"
+          }
+        ]
+      },
+      {
+        "id": "phone-contact",
+        "kind": "phone",
+        "entityId": "company",
+        "value": "48 98809-4141",
+        "status": "verified",
+        "evidence": [
+          {
+            "pageId": "page-1",
+            "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "quote": "48 98809-4141"
+          }
+        ]
+      },
+      {
+        "id": "email-contact",
+        "kind": "email",
+        "entityId": "company",
+        "value": "luiz.fermatias@hotmail.com",
+        "status": "verified",
+        "evidence": [
+          {
+            "pageId": "page-1",
+            "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+            "quote": "luiz.fermatias@hotmail.com"
+          }
+        ]
+      },
+      {
+        "id": "consulting-promise",
+        "kind": "service",
+        "entityId": "company",
+        "value": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.",
+        "status": "verified",
+        "evidence": [
+          {
+            "pageId": "page-1",
+            "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+            "quote": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo."
+          }
+        ]
+      },
+      {
+        "id": "practice-areas",
+        "kind": "service",
+        "entityId": "company",
+        "value": "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis",
+        "status": "verified",
+        "evidence": [
+          {
+            "pageId": "page-1",
+            "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+            "quote": "- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis"
+          }
+        ]
+      }
+    ]
+  },
+  "aesthetic_concept": "Editorial Restrained & Advocacia de Confiança Humanizada",
+  "concept_rationale": "A alternativa Editorial Restrained une perfeitamente a sobriedade jurídica, o prestígio dos retratos reais em alta resolução e o acolhimento humanizado em 7 blocos lógicos.",
+  "rankedAlternatives": [
+    {
+      "id": "alt-editorial-restrained",
+      "concept": "Editorial Restrained & Advocacia de Confiança Humanizada",
+      "rationale": "Banca jurídica de Forquilhinha/SC organizada na jornada completa de 7 etapas solicitada, unindo serenidade, autoridade ética OAB/SC e acolhimento humanizado.",
+      "tradeoff": "Menos pirotecnia de animações desnecessárias em favor de ritmo calmo, parallax sutil em fundos e clareza impecável.",
+      "clientTriggers": [
+        {
+          "decision": "Grid editorial de alta contenção",
+          "factIds": [
+            "company-name",
+            "oab-registration"
+          ]
+        },
+        {
+          "decision": "Valorização dos retratos reais no gabinete",
+          "factIds": [
+            "lawyer-name",
+            "tagline-hero"
+          ]
+        }
+      ],
+      "contextBindings": {
+        "positioning": {
+          "reason": "Advocacia com atuação ética e humanizada",
+          "factIds": [
+            "tagline-hero",
+            "oab-registration"
+          ]
+        },
+        "audience": {
+          "reason": "Famílias, trabalhadores e empresários da região",
+          "factIds": [
+            "company-name",
+            "practice-areas"
+          ]
+        },
+        "services": {
+          "reason": "Cível, Família, Trabalhista, Previdenciário e Imóveis",
+          "factIds": [
+            "practice-areas",
+            "consulting-promise"
+          ]
+        },
+        "identity": {
+          "reason": "Monograma LFM, vinho clássico e selo OAB/SC",
+          "factIds": [
+            "company-name",
+            "oab-registration"
+          ]
+        },
+        "architecture": {
+          "reason": "Atendimento personalizado em Forquilhinha e digital",
+          "factIds": [
+            "phone-contact",
+            "email-contact"
+          ]
+        }
+      },
+      "assetPaths": [
+        "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp",
+        "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg"
+      ],
+      "referenceIds": [
+        "architecture-studio.aura.build",
+        "ai-saas-landing-27.aura.build"
+      ],
+      "composition": {
+        "heroType": "editorial-asymmetric",
+        "sectionOrder": "hero-identification-solutions-credibility-security-faq-contact-footer",
+        "imageStrategy": "dominant-architectural-authentic",
+        "gridStrategy": "restrained-classical-columns",
+        "backgroundTreatment": "off-white-paper-warm",
+        "cardTreatment": "thin-border-restrained",
+        "typography": "playfair-serif-contrast",
+        "motion": "subtle-opacity-fade",
+        "ctaStyle": "executive-understated",
+        "rhythm": "continuous-paced-spacious"
+      },
+      "assessment": {
+        "identity": {
+          "score": 9.8,
+          "reason": "Expressa exatamente a estatura de advogado ético, preparado e acessível."
+        },
+        "assets": {
+          "score": 9.9,
+          "reason": "Aproveita com máxima resolução os 4 retratos autênticos no gabinete."
+        },
+        "audience": {
+          "score": 9.7,
+          "reason": "Comunicação acolhedora e direta para pessoas com demandas sensíveis."
+        },
+        "references": {
+          "score": 9.5,
+          "reason": "Linhas arquitetônicas e tipografia nobre elevam o padrão percebido."
+        }
+      },
+      "score": 9.725000000000001
+    },
+    {
+      "id": "alt-modern-speed",
+      "concept": "Digital Ágil & Hub de Atendimento Rápido",
+      "rationale": "Foco total em triagem imediata de WhatsApp e formulário de contato simplificado.",
+      "tradeoff": "Perde em gravidade institucional e parece uma landing page comercial comum.",
+      "clientTriggers": [
+        {
+          "decision": "Botões gigantes de WhatsApp no topo",
+          "factIds": [
+            "phone-contact",
+            "email-contact"
+          ]
+        },
+        {
+          "decision": "Cards resumidos com ícones rápidos",
+          "factIds": [
+            "practice-areas",
+            "tagline-hero"
+          ]
+        }
+      ],
+      "contextBindings": {
+        "positioning": {
+          "reason": "Rapidez de primeiro contato",
+          "factIds": [
+            "phone-contact"
+          ]
+        },
+        "audience": {
+          "reason": "Usuários móveis em busca de resposta rápida",
+          "factIds": [
+            "tagline-hero"
+          ]
+        },
+        "services": {
+          "reason": "Serviços imediatos",
+          "factIds": [
+            "practice-areas"
+          ]
+        },
+        "identity": {
+          "reason": "Verde e azul chamativo",
+          "factIds": [
+            "company-name"
+          ]
+        },
+        "architecture": {
+          "reason": "Foco em canal direto",
+          "factIds": [
+            "phone-contact"
+          ]
+        }
+      },
+      "assetPaths": [
+        "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp",
+        "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg"
+      ],
+      "referenceIds": [
+        "architecture-studio.aura.build"
+      ],
+      "composition": {
+        "heroType": "split-hero-metric-cards",
+        "sectionOrder": "hero-solutions-contact-credibility-faq-footer",
+        "imageStrategy": "split-photo-card",
+        "gridStrategy": "modular-3-column-grid",
+        "backgroundTreatment": "clean-slate-cool",
+        "cardTreatment": "subtle-shadow-lift",
+        "typography": "sans-modern-geometric",
+        "motion": "card-hover-microinteraction",
+        "ctaStyle": "solid-button-prominent",
+        "rhythm": "fast-paced-segmented"
+      },
+      "assessment": {
+        "identity": {
+          "score": 7.5,
+          "reason": "Pode parecer informal demais para a solenidade da advocacia."
+        },
+        "assets": {
+          "score": 8.5,
+          "reason": "Boa disposição das imagens."
+        },
+        "audience": {
+          "score": 8.4,
+          "reason": "Excelente para quem quer apenas clicar no WhatsApp."
+        },
+        "references": {
+          "score": 8,
+          "reason": "Usa a contenção geométrica, mas sem o requinte editorial."
+        }
+      },
+      "score": 8.1
+    },
+    {
+      "id": "alt-academic-classic",
+      "concept": "Clássico Acadêmico & Tradição Forense",
+      "rationale": "Foca na formação pela UNESC, rigor das teses jurídicas e citações doutrinárias.",
+      "tradeoff": "Torna a leitura mais densa e formal, diminuindo a sensação de calor humano.",
+      "clientTriggers": [
+        {
+          "decision": "Ênfase em textos densos e referências jurídicas",
+          "factIds": [
+            "oab-registration",
+            "consulting-promise"
+          ]
+        },
+        {
+          "decision": "Citações de jurisprudência e solenidade",
+          "factIds": [
+            "company-name",
+            "lawyer-name"
+          ]
+        }
+      ],
+      "contextBindings": {
+        "positioning": {
+          "reason": "Formação sólida e pesquisa acadêmica",
+          "factIds": [
+            "oab-registration"
+          ]
+        },
+        "audience": {
+          "reason": "Clientes que buscam pareceres formais",
+          "factIds": [
+            "consulting-promise"
+          ]
+        },
+        "services": {
+          "reason": "Demandas cíveis complexas",
+          "factIds": [
+            "practice-areas"
+          ]
+        },
+        "identity": {
+          "reason": "Monocromático austero e preto/branco",
+          "factIds": [
+            "company-name"
+          ]
+        },
+        "architecture": {
+          "reason": "Estrutura tradicional",
+          "factIds": [
+            "phone-contact"
+          ]
+        }
+      },
+      "assetPaths": [
+        "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp"
+      ],
+      "referenceIds": [
+        "ai-saas-landing-27.aura.build"
+      ],
+      "composition": {
+        "heroType": "text-dominant-centered",
+        "sectionOrder": "hero-credibility-solutions-security-faq-contact-footer",
+        "imageStrategy": "minimal-grayscale-secondary",
+        "gridStrategy": "single-column-monograph",
+        "backgroundTreatment": "monochrome-warm-cream",
+        "cardTreatment": "flat-borderless-ruled",
+        "typography": "cormorant-academic-serif",
+        "motion": "static-zero-motion",
+        "ctaStyle": "text-link-ruled",
+        "rhythm": "dense-book-flow"
+      },
+      "assessment": {
+        "identity": {
+          "score": 8.4,
+          "reason": "Muito austero, pode soar distante para quem busca divórcio ou previdência."
+        },
+        "assets": {
+          "score": 7.8,
+          "reason": "Subutiliza as imagens coloridas no ambiente de escritório."
+        },
+        "audience": {
+          "score": 7.9,
+          "reason": "Menos acolhedor do que a proposta humanizada exige."
+        },
+        "references": {
+          "score": 8.2,
+          "reason": "Fiel à tipografia nobre, porém menos equilibrado."
+        }
+      },
+      "score": 8.075
+    }
+  ],
+  "chosenId": "alt-editorial-restrained",
+  "fingerprint": {
+    "heroType": "editorial-asymmetric",
+    "sectionOrder": "hero-identification-solutions-credibility-security-faq-contact-footer",
+    "imageStrategy": "dominant-architectural-authentic",
+    "gridStrategy": "restrained-classical-columns",
+    "backgroundTreatment": "off-white-paper-warm",
+    "cardTreatment": "thin-border-restrained",
+    "typography": "playfair-serif-contrast",
+    "motion": "subtle-opacity-fade",
+    "ctaStyle": "executive-understated",
+    "rhythm": "continuous-paced-spacious",
+    "selectedVariants": [
+      "agent-to-select",
+      "agent-to-select",
+      "agent-to-select",
+      "agent-to-select",
+      "agent-to-select",
+      "agent-to-select",
+      "agent-to-select",
+      "agent-to-select"
+    ]
+  },
+  "consulted_design_systems": [
+    "architecture-studio.aura.build",
+    "ai-saas-landing-27.aura.build"
+  ],
+  "sectionsBlueprint": [
+    {
+      "id": "hero",
+      "title": "01 — Primeira Impressão: Apresentação e Proposta de Valor",
+      "compositionRationale": "Abertura executiva em duas colunas assimétricas com headline, selo OAB/SC 57.323, retrato autêntico na mesa de atendimento e CTAs prioritários.",
+      "factIds": [
+        "company-name",
+        "lawyer-name",
+        "tagline-hero",
+        "oab-registration"
+      ]
+    },
+    {
+      "id": "identification",
+      "title": "02 — Identificação: As Situações Vividas pelos Clientes",
+      "compositionRationale": "Bloco de conexão e acolhimento com perguntas e dores jurídicas que fazem o cliente se reconhecer imediatamente.",
+      "factIds": [
+        "consulting-promise",
+        "practice-areas"
+      ]
+    },
+    {
+      "id": "solutions",
+      "title": "03 — Soluções Jurídicas: Áreas de Atuação Especializadas",
+      "compositionRationale": "Grid disciplinado com explicações claras sobre Cível, Trabalhista, Previdenciário, Extrajudicial e Imóveis com divisor arquitetônico.",
+      "factIds": [
+        "company-name",
+        "practice-areas",
+        "consulting-promise"
+      ]
+    },
+    {
+      "id": "credibility",
+      "title": "04 — Credibilidade: Conheça Luiz Fernando Matias",
+      "compositionRationale": "Perfil biográfico com retrato na biblioteca de gabinete, formação UNESC, pesquisa acadêmica e identificação OAB/SC.",
+      "factIds": [
+        "company-name",
+        "lawyer-name",
+        "oab-registration"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "05 — Segurança: Como Funciona o Atendimento",
+      "compositionRationale": "Etapas claras desde o contato inicial reservado até a orientação técnica e ação sob medida.",
+      "factIds": [
+        "tagline-hero",
+        "consulting-promise"
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "06 — Esclarecimento: Dúvidas Frequentes",
+      "compositionRationale": "Respostas acolhedoras e diretas às principais dúvidas de prazos, documentação, sigilo e formatos de consulta.",
+      "factIds": [
+        "consulting-promise",
+        "phone-contact"
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "07 — Contato: WhatsApp e Atendimento Direto",
+      "compositionRationale": "Canais descomplicados com rota imediata via WhatsApp, e-mail institucional e localização em Forquilhinha/SC.",
+      "factIds": [
+        "phone-contact",
+        "email-contact",
+        "company-name"
+      ]
+    },
+    {
+      "id": "footer",
+      "title": "Rodapé Institucional & Direitos",
+      "compositionRationale": "Encerramento institucional com dados de registro OAB/SC 57.323, créditos e assinatura visual de contenção.",
+      "factIds": [
+        "company-name",
+        "lawyer-name",
+        "oab-registration"
+      ]
+    }
+  ],
+  "heroSpecification": {
+    "desktop": "Abertura executiva em duas colunas assimétricas com manchete Playfair Display, selo OAB/SC 57.323 e fotografia em alta definição do Dr. Luiz Fernando.",
+    "mobile": "Cabeçalho compacto, logotipo nítido, manchete humanizada e CTA prioritário de contato via WhatsApp.",
+    "assetPath": "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp"
+  },
+  "compositionTarget": {
+    "hero": {
+      "type": "editorial-asymmetric",
+      "imageRole": "dominant",
+      "textWidth": "medium",
+      "avoid": [
+        "centered-hero-gradient",
+        "carousel-hero"
+      ]
+    },
+    "solutions": {
+      "type": "categorical-editorial-index",
+      "avoid": [
+        "marketing-icon-cards"
+      ]
+    },
+    "credibility": {
+      "type": "split-content-metrics",
+      "avoid": [
+        "generic-card-grid"
+      ]
+    }
+  },
+  "motionDirection": {
+    "personality": "austere-monumental",
+    "intensity": 1,
+    "motionBudget": "sub-250ms",
+    "reducedMotionRequired": true,
+    "signatureMoment": "hero-subtle-reveal"
+  },
+  "interactionPlan": null,
+  "polishRequirements": null,
+  "selectedUIEnhancements": [],
+  "fiveDials": {
+    "visualVariance": {
+      "value": 3,
+      "rationale": "Solidez e serenidade institucional com grid proporcional e simetria calma.",
+      "evidence": "Identificação formal OAB/SC 57.323 e atuação em causas patrimoniais e familiares.",
+      "consequences": "Alinhamento em 1200px com margens respiradas e ausência de sobreposições agressivas."
+    },
+    "motionIntensity": {
+      "value": 1,
+      "rationale": "Movimento contido e refinado para decoro profissional sem distrações.",
+      "evidence": "Clientes em busca de segurança jurídica e resolução de conflitos.",
+      "consequences": "Microinterações sub-200ms de opacidade e suporte pleno a prefers-reduced-motion."
+    },
+    "informationDensity": {
+      "value": 7,
+      "rationale": "Clareza profunda nas 7 etapas da página com respostas às dores e dúvidas do cliente.",
+      "evidence": "Estruturação da jornada completa em 7 blocos lógicos solicitada pelo usuário.",
+      "consequences": "Cartões estruturados com linhas finas e tipografia legível."
+    },
+    "assetDependence": {
+      "value": 8,
+      "rationale": "Fotografias reais de excelência fornecidas pelo próprio advogado são a peça-chave de conexão humana.",
+      "evidence": [
+        "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp"
+      ],
+      "consequences": "Hero foto-dominante com tratamento de proporção e iluminação natural."
+    },
+    "brandFidelity": {
+      "value": 8,
+      "rationale": "Respeito estrito à paleta de tons bordô (#803030) da marca original e valorização do slogan \"Respeito. Resultados. Humanizado\".",
+      "evidence": [
+        "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "Slogan oficial verificado"
+      ],
+      "consequences": "Cores de alto contraste sobre fundo acolhedor #fbfaf8."
+    }
+  },
+  "aestheticDirection": {
+    "archetype": "restrained-editorial",
+    "name": "restrained-editorial",
+    "concept": "Boutique Jurídica com Rigor Ético e Atendimento Humanizado",
+    "rationale": "Traduz a autoridade e proximidade do advogado no Sul Catarinense em uma estrutura editorial nobre e contemporânea.",
+    "designSystemFit": "Alinhado a architecture-studio.aura.build e ai-saas-landing-27.aura.build com tipografia serifada de alta distinção e linhas de contenção."
+  },
+  "visualSignature": {
+    "concept": "Insígnia Monograma LFM com Linha Arquitetônica e Selo OAB/SC 57.323",
+    "origin": "A insígnia institucional e o número de ordem OAB/SC do titular em Forquilhinha",
+    "heroExecution": "Linha vertical de precisão conectando a identificação OAB ao monograma LFM e à headline no Hero",
+    "reappearances": [
+      "Divisor arquitetônico na abertura da seção Soluções Jurídicas",
+      "Moldura sutil no cartão biográfico de Credibilidade",
+      "Contenção estrutural com linha de precisão no rodapé corporativo"
+    ],
+    "staticFallback": "Linha estática contínua de precisão 1px em CSS puro com símbolo vetorial estático"
+  },
+  "antiPatterns": [
+    {
+      "pattern": "centered-hero-gradient",
+      "decision": "avoid",
+      "rationale": "Clichê genérico de templates que desqualifica a banca jurídica."
+    },
+    {
+      "pattern": "carousel-logos-ticker",
+      "decision": "avoid",
+      "rationale": "Incompatível com a sobriedade e seriedade da advocacia individual."
+    },
+    {
+      "pattern": "stock-photo-gavel",
+      "decision": "avoid",
+      "rationale": "Substituição total por fotografias autênticas do titular no gabinete."
+    }
+  ],
+  "assetStrategy": {
+    "availableAudit": [
+      "4 fotografias profissionais autênticas de Dr. Luiz Fernando Matias em alta resolução",
+      "Logotipo original da banca preservado"
+    ],
+    "fallbackPlan": "Composição puramente tipográfica editorial com selo OAB/SC caso imagens sejam desabilitadas."
+  },
+  "implementationRules": null,
+  "paletteEvidence": {
+    "primary": {
+      "value": "#803030",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "reason": "Bordô institucional medido no logotipo original oficial com 2.330 pixels amostrados."
+    },
+    "secondary": {
+      "value": "#902030",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "reason": "Vinho profundo oficial medido no logotipo para hierarquia de contraste."
+    },
+    "accent": {
+      "value": "#d0b0b0",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "reason": "Rosa acinzentado sóbrio do logotipo para divisores e sutilezas de acabamento."
+    },
+    "background": {
+      "value": "#fbfaf8",
+      "status": "neutral",
+      "source": "editorial-neutral",
+      "reason": "Fundo papel editorial acolhedor para conforto de leitura e sofisticação sóbria."
+    },
+    "text": {
+      "value": "#1a1a1a",
+      "status": "neutral",
+      "source": "editorial-neutral",
+      "reason": "Grafite neutro escuro com alto contraste WCAG 2.2 AA (15:1) sobre o fundo."
+    }
+  },
+  "primaryColor": "#803030",
+  "secondaryColor": "#902030",
+  "accentColor": "#d0b0b0",
+  "backgroundColor": "#fbfaf8",
+  "textColor": "#1a1a1a",
+  "headingFont": "Playfair Display",
+  "bodyFont": "Plus Jakarta Sans",
+  "themeMode": "light",
+  "keyAssetsMapping": {
+    "heroMain": {
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp",
+      "description": "Fotografia profissional de Dr. Luiz Fernando Matias em sua mesa de atendimento com livros jurídicos ao fundo."
+    },
+    "logo": {
+      "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg"
+    }
+  },
+  "antiClone": {
+    "method": "planned-composition-requires-render-review",
+    "reviewRequired": true,
+    "limitations": "Percentuais de código não comprovam semelhança percebida."
+  }
+}

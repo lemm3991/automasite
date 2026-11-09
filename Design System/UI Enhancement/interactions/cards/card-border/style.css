@@ -1,0 +1,3 @@
+.ue-scope .ue-card-border { display: block; color: inherit; text-decoration: none; border-color: var(--ue-rule); }
+.ue-scope .ue-card-border:is(:hover,:focus-visible) { border-color: var(--ue-accent); box-shadow: var(--ue-shadow-inset); }
+.ue-scope .ue-card-border:active { background: var(--ue-tint); }

@@ -1,0 +1,144 @@
+{
+  "handoffVersion": "4.0-evidence",
+  "leadSlug": "caputo-bastos-advogados",
+  "companyName": "Caputo Bastos & Fruet Advogados",
+  "officialUrl": "https://caputobastos.adv.br/",
+  "niche": "Direito Empresarial e Tribunais Superiores",
+  "status": "READY_FOR_ART_DIRECTION",
+  "errors": [],
+  "facts": [
+    {
+      "id": "company-name",
+      "kind": "name",
+      "entityId": "company",
+      "value": "Caputo Bastos & Fruet Advogados",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Desenvolvido por neexu &middot; &copy; Caputo Bastos & Fruet Advogados"
+        }
+      ]
+    },
+    {
+      "id": "tagline-hero",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Especializado na condução global de demandas judiciais com elevado nível de complexidade.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Especializado na condução global de demandas judiciais com elevado nível de complexidade."
+        }
+      ]
+    },
+    {
+      "id": "foundation-history",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Fundado em 1988 em Brasília, o escritório carrega em sua história a atuação precípua no contencioso estratégico no âmbito dos tribunais superiores, em especial o Supremo Tribunal Federal (STF) , o Superior Tribunal de Justiça (STJ) e o Tribunal Superior Eleitoral (TSE) . A banca representa, ainda, clientes perante o Tribunal Regional Federal da 1ª Região (TRF-1) .",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(2)",
+          "quote": "Fundado em 1988 em Brasília, o escritório carrega em sua história a atuação precípua no contencioso estratégico no âmbito dos tribunais superiores, em especial o Supremo Tribunal Federal (STF) , o Superior Tribunal de Justiça (STJ) e o Tribunal Superior Eleitoral (TSE) . A banca representa, ainda, clientes perante o Tribunal Regional Federal da 1ª Região (TRF-1) ."
+        }
+      ]
+    },
+    {
+      "id": "address-sede",
+      "kind": "address",
+      "entityId": "sede-brasilia",
+      "value": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > address:nth-of-type(1)",
+          "quote": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul"
+        }
+      ]
+    },
+    {
+      "id": "address-rj",
+      "kind": "address",
+      "entityId": "filial-rj",
+      "value": "Av. Ataulfo de Paiva 1351, 301 22440-034 Leblon",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > address:nth-of-type(2)",
+          "quote": "Av. Ataulfo de Paiva 1351, 301 22440-034 Leblon"
+        }
+      ]
+    },
+    {
+      "id": "phone-sede",
+      "kind": "phone",
+      "entityId": "sede-brasilia",
+      "value": "+55 (61) 2105-7000",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "+55 (61) 2105-7000"
+        }
+      ]
+    },
+    {
+      "id": "email-contact",
+      "kind": "email",
+      "entityId": "sede-brasilia",
+      "value": "advocacia.cbef@caputobastos.adv.br",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(2)",
+          "quote": "advocacia.cbef@caputobastos.adv.br"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "ambiguities": [],
+  "primaryEntityId": "sede-brasilia",
+  "primaryEntityReason": "Sede fundacional e principal centro decisório em Brasília (SHIS QL 12 Conjunto 11 Casa 11 - Lago Sul, Brasília/DF), próxima aos Tribunais Superiores.",
+  "primaryLogoLocal": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+  "primaryHeroImageLocal": null,
+  "primaryFacilityPhotoLocal": "/assets/clients/caputo-bastos-advogados/03-quemsomos1.png",
+  "filesMap": {
+    "leadJson": "leads/caputo-bastos-advogados/lead.json",
+    "siteAtualMd": "leads/caputo-bastos-advogados/referencias/site-atual.md",
+    "pagesManifest": "leads/caputo-bastos-advogados/referencias/pages-manifest.json",
+    "assetsManifest": "leads/caputo-bastos-advogados/referencias/assets-manifest.json",
+    "sources": "leads/caputo-bastos-advogados/referencias/source-evidence.json",
+    "factsReview": "leads/caputo-bastos-advogados/referencias/source-review.json",
+    "assetReview": "leads/caputo-bastos-advogados/referencias/asset-review.json",
+    "screenshots": {
+      "desktopFull": "leads/caputo-bastos-advogados/screenshots/site-desktop-full.png",
+      "desktopFold": "leads/caputo-bastos-advogados/screenshots/site-desktop.png",
+      "mobileFull": "leads/caputo-bastos-advogados/screenshots/site-mobile-full.png",
+      "mobileFold": "leads/caputo-bastos-advogados/screenshots/site-mobile.png"
+    }
+  },
+  "metricsSummary": {
+    "opportunityScore": 9.1,
+    "pagesDownloaded": 17,
+    "assetsDownloaded": 23
+  },
+  "limitations": [
+    "A coleta não atribui notas estéticas. Critérios operacionais exigem avaliação do agente com fontes.",
+    "Classificação dimensional não identifica assunto; assets sem inspeção permanecem indisponíveis para descrições factuais."
+  ],
+  "auditReport": {
+    "passed": true,
+    "errors": []
+  }
+}

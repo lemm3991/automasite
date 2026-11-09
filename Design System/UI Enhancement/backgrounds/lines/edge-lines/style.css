@@ -1,0 +1,3 @@
+.ue-scope .ue-edge-lines { padding: var(--ue-space-lg); border-block: var(--ue-line-width) solid var(--ue-rule); background: var(--ue-surface); }
+.ue-scope .ue-edge-lines > :first-child { margin-block-start: 0; }
+.ue-scope .ue-edge-lines > :last-child { margin-block-end: 0; }

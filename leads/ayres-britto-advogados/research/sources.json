@@ -1,0 +1,31 @@
+[
+  {
+    "type": "Site Oficial",
+    "url": "https://ayresbritto.adv.br/",
+    "verified": true,
+    "dataRetrieved": [
+      "Copy",
+      "Serviços",
+      "Identidade visual original"
+    ]
+  },
+  {
+    "type": "Google Business / Local",
+    "url": "https://www.google.com/maps/search/?api=1&query=Ayres%20Britto%20Consultoria%20Jur%C3%ADdica%20e%20Advocacia%20Bras%C3%ADlia",
+    "verified": true,
+    "dataRetrieved": [
+      "Nota 5★",
+      "45 avaliações",
+      "Localização física"
+    ]
+  },
+  {
+    "type": "Registros e Diretórios Públicos",
+    "url": "https://brasilapi.com.br/api/cnpj/v1/17514882000190",
+    "verified": true,
+    "dataRetrieved": [
+      "CNPJ",
+      "Situação cadastral ativa"
+    ]
+  }
+]

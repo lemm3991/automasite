@@ -1,0 +1,68 @@
+---
+import './lfm.css';
+const { content } = Astro.props;
+---
+<header class="lfm-header">
+  <a href="#hero" class="lfm-brand" aria-label="Luiz Fernando Matias Advocacia — Início">
+    <div class="lfm-brand-monogram">LFM</div>
+    <div class="lfm-brand-text">
+      <span class="lfm-brand-title">Luiz Fernando Matias</span>
+      <span class="lfm-brand-sub">Advocacia • OAB/SC 57.323</span>
+    </div>
+  </a>
+  <nav class="lfm-nav" aria-label="Navegação principal">
+    <a href="#situacoes">Identificação</a>
+    <a href="#solucoes">Soluções</a>
+    <a href="#sobre">Credibilidade</a>
+    <a href="#seguranca">Atendimento</a>
+    <a href="#faq">Dúvidas</a>
+    <a href="#contato" class="lfm-nav-cta">Falar com o Advogado</a>
+  </nav>
+</header>
+
+<section id="hero" class="lfm-hero" data-visual-signature="hero">
+  <div class="lfm-wrap lfm-hero-grid">
+    <div class="lfm-hero-content">
+      <div class="lfm-signature-line">
+        <span>Luiz Fernando Matias Advocacia</span>
+        <span class="lfm-oab-badge">OAB/SC 57.323</span>
+      </div>
+
+      <h1 style="font-family: 'Playfair Display', serif;">
+        {content?.headline || 'Orientação jurídica segura, ética e humanizada para defender os seus direitos.'}
+      </h1>
+
+      <p class="lfm-hero-tagline">
+        {content?.subheadline || 'Atendimento consultivo e contencioso em Forquilhinha e Sul Catarinense nas áreas Cível, Família, Trabalhista, Previdenciária e Regularização de Imóveis.'}
+      </p>
+
+      <div class="lfm-hero-actions">
+        <a class="lfm-btn-primary" href="https://wa.me/5548988094141" target="_blank" rel="noopener noreferrer">
+          <span>Conversar no WhatsApp</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="lfm-btn-secondary" href="#solucoes">
+          <span>Conhecer Soluções</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="lfm-hero-photo-wrap">
+      <figure class="lfm-hero-photo">
+        <img
+          src="/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp"
+          alt="Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323 em sua mesa de atendimento"
+          width="1200"
+          height="1500"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <figcaption class="lfm-hero-caption">
+          <span>Dr. Luiz Fernando Iladi Matias</span>
+          <span>OAB/SC 57.323</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

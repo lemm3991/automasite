@@ -1,0 +1,18 @@
+.ue-scope {
+  --ue-space-xs: clamp(.5rem, .4167rem + .3704vw, .75rem);
+  --ue-space-sm: clamp(.75rem, .6667rem + .3704vw, 1rem);
+  --ue-space-md: clamp(1rem, .8333rem + .7407vw, 1.5rem);
+  --ue-space-lg: clamp(1.5rem, 1.1667rem + 1.4815vw, 2.5rem);
+  --ue-space-xl: clamp(2rem, 1.3333rem + 2.963vw, 4rem);
+  --ue-space-section: clamp(3rem, 2rem + 4.4444vw, 6rem);
+  --ue-section-gap: var(--ue-space-section);
+  --ue-container-padding: var(--ue-space-lg);
+  --ue-card-gap: var(--ue-space-md);
+  --ue-content-gap: var(--ue-space-sm);
+  --ue-target-min: 44px;
+  --ue-line-width: 1px;
+  --ue-line-emphasis: 3px;
+  --ue-focus-width: 3px;
+  --ue-focus-offset: 4px;
+  --ue-grid-size: 24px;
+}

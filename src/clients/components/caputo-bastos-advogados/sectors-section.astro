@@ -1,0 +1,35 @@
+---
+import './caputo.css';
+const { content } = Astro.props;
+
+const sectors = [
+  { name: 'Tribunais Superiores', desc: 'Sustentações orais e recursos extraordinários perante STF, STJ, TSE e TRF-1.' },
+  { name: 'Direito Regulatório & TCU', desc: 'Assessoria em concorrências públicas, processos perante agências e fiscalização federal.' },
+  { name: 'Energia & Infraestrutura', desc: 'Representação de concessionárias e operadoras em contratos e litígios complexos.' },
+  { name: 'Telecomunicações & Tecnologia', desc: 'Contencioso estratégico e regulação em ecossistemas digitais e redes.' },
+  { name: 'Serviços Financeiros & Bancários', desc: 'Defesa institucional perante órgãos reguladores do sistema financeiro nacional.' },
+  { name: 'Saúde & Farmacêutica', desc: 'Compliance regulatório e demandas de alta repercussão no setor da saúde.' }
+];
+---
+<section id="atuacao" class="cbf-section">
+  <div class="cbf-wrap">
+    <div class="cbf-section-heading">
+      <div class="cbf-signature-line">
+        <span>Especialidades Corporativas</span>
+      </div>
+      <h2>Setores Econômicos &amp; Práticas Jurídicas</h2>
+      <p class="cbf-section-subtitle">
+        Atendimento multidisciplinar sob medida para os principais segmentos da economia nacional.
+      </p>
+    </div>
+
+    <div class="cbf-sectors-grid">
+      {sectors.map((s) => (
+        <article class="cbf-sector-card">
+          <h3>{s.name}</h3>
+          <p>{s.desc}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

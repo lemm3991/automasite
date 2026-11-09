@@ -1,0 +1,4 @@
+.ue-scope .ue-native-accordion { border-block-end: var(--ue-line-width) solid var(--ue-rule); }
+.ue-scope .ue-native-accordion .ue-summary { min-block-size: var(--ue-target-min); padding: var(--ue-space-sm); cursor: pointer; font-weight: 600; }
+.ue-scope .ue-native-accordion .ue-accordion-body { padding: 0 var(--ue-space-sm) var(--ue-space-md); }
+.ue-scope .ue-native-accordion[open] { background: var(--ue-tint); }

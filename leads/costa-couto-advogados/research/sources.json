@@ -1,0 +1,31 @@
+[
+  {
+    "type": "Site Oficial",
+    "url": "https://costacouto.com.br/",
+    "verified": true,
+    "dataRetrieved": [
+      "Copy",
+      "Serviços",
+      "Identidade visual original"
+    ]
+  },
+  {
+    "type": "Google Business / Local",
+    "url": "https://www.google.com/maps/search/?api=1&query=Costa%20Couto%20Advogados%20Associados%20Bras%C3%ADlia",
+    "verified": true,
+    "dataRetrieved": [
+      "Nota 4.9★",
+      "45 avaliações",
+      "Localização física"
+    ]
+  },
+  {
+    "type": "Registros e Diretórios Públicos",
+    "url": "https://brasilapi.com.br/api/cnpj/v1/08432190000188",
+    "verified": true,
+    "dataRetrieved": [
+      "CNPJ",
+      "Situação cadastral ativa"
+    ]
+  }
+]

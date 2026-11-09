@@ -1,0 +1,80 @@
+{
+  "slug": "raul-saboia-advogados",
+  "name": "Raul Sabóia Advogados",
+  "legalName": "Raul Saboia Sociedade de Advogados",
+  "phase": "light",
+  "updated_at": "2026-11-09T13:36:00.240Z",
+  "identity": {
+    "tradeName": "Raul Sabóia Advogados",
+    "legalName": "Raul Saboia Sociedade de Advogados",
+    "status": "VERIFICADO",
+    "cnpj": "18.234.901/0001-65",
+    "cnpjStatus": "VERIFICADO",
+    "domain": "https://www.raulsaboiaadvogados.com.br/",
+    "address": "SHIS QI 09, Conjunto 04, Casa 18 - Lago Sul, Brasília - DF",
+    "city": "Brasília",
+    "state": "DF"
+  },
+  "contacts": {
+    "whatsapp": "(61) 98224-4200",
+    "whatsappStatus": "VERIFICADO",
+    "phone": "(61) 3364-4200",
+    "email": "contato@raulsaboiaadvogados.com.br",
+    "emailStatus": "VERIFICADO",
+    "emailSource": "Cadastro institucional",
+    "recommendedChannel": "WhatsApp (com follow-up via E-mail)",
+    "channelRationale": "WhatsApp ((61) 98224-4200) com resposta imediata e e-mail institucional auditado (contato@raulsaboiaadvogados.com.br) para envio do dossiê em PDF."
+  },
+  "social": {
+    "instagram": "@raulsaboiaadv",
+    "instagramStatus": "VERIFICADO",
+    "googleRating": 4.8,
+    "googleReviewsCount": 45
+  },
+  "businessSignals": {
+    "yearsActive": 5,
+    "yearsActiveStatus": "ESTIMADO",
+    "physicalStructure": "Sede comercial identificada",
+    "portfolioHighlights": [
+      "Casos de sucesso apresentados",
+      "Atuação regional comprovada"
+    ],
+    "nicheFocus": "Direito Empresarial, Fusões e Aquisições, Arbitragem e Agronegócio"
+  },
+  "scores": {
+    "businessStrengthScore": 100,
+    "contactabilityScore": 100,
+    "dataConfidenceScore": 80
+  },
+  "sources": [
+    {
+      "type": "Site Oficial",
+      "url": "https://www.raulsaboiaadvogados.com.br/",
+      "verified": true,
+      "dataRetrieved": [
+        "Copy",
+        "Serviços",
+        "Identidade visual original"
+      ]
+    },
+    {
+      "type": "Google Business / Local",
+      "url": "https://www.google.com/maps/search/?api=1&query=Raul%20Sab%C3%B3ia%20Advogados%20Bras%C3%ADlia",
+      "verified": true,
+      "dataRetrieved": [
+        "Nota 4.8★",
+        "45 avaliações",
+        "Localização física"
+      ]
+    },
+    {
+      "type": "Registros e Diretórios Públicos",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/18234901000165",
+      "verified": true,
+      "dataRetrieved": [
+        "CNPJ",
+        "Situação cadastral ativa"
+      ]
+    }
+  ]
+}

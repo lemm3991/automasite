@@ -1,0 +1,17 @@
+/* Local linear scales, endpoints 360-1440px with a 16px root.
+   rem bounds support text resizing. Recheck actual fonts and 200% text zoom. */
+.ue-scope {
+  --ue-type-display: clamp(2.5rem, 1.6667rem + 3.7037vw, 5rem);
+  --ue-type-h1: clamp(2.25rem, 1.6667rem + 2.5926vw, 4rem);
+  --ue-type-h2: clamp(1.75rem, 1.3333rem + 1.8519vw, 3rem);
+  --ue-type-h3: clamp(1.5rem, 1.25rem + 1.1111vw, 2.25rem);
+  --ue-type-body-large: clamp(1.125rem, 1.0833rem + .1852vw, 1.25rem);
+  --ue-type-body: clamp(1rem, .9583rem + .1852vw, 1.125rem);
+  --ue-type-small: clamp(.875rem, .8542rem + .0926vw, .9375rem);
+  --ue-type-label: clamp(.875rem, .8542rem + .0926vw, .9375rem);
+  --ue-type-title: var(--ue-type-h2);
+  --ue-type-lead: var(--ue-type-body-large);
+  --ue-leading-body: 1.65;
+  --ue-leading-heading: 1.12;
+  --ue-measure: 65ch;
+}

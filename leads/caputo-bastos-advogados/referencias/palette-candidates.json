@@ -1,0 +1,361 @@
+{
+  "priority": [
+    "logo",
+    "observed-css-usage",
+    "asset",
+    "explicit-visual-inference"
+  ],
+  "colors": [
+    {
+      "value": "#1d1d1b",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "pixels": 15873,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#1c1c1a",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "pixels": 5140,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c9a900",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "pixels": 2203,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0b000",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "pixels": 4854,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0a000",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "pixels": 110,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0b000",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "pixels": 103,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0a000",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "pixels": 31,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0b010",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/01-logo-padrao-maior.png",
+      "sha256": "19317f1b827e9e695bfbdad8d49fb9fc50bcb9e819499c1ffd2c062785f2fccf",
+      "pixels": 3,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#373435",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+      "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4",
+      "pixels": 3301,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#373536",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+      "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4",
+      "pixels": 1837,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#a6903f",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+      "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4",
+      "pixels": 1387,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#a09040",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+      "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4",
+      "pixels": 2140,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#b09040",
+      "source": "logo",
+      "path": "/assets/clients/caputo-bastos-advogados/02-logo-sigla-advogados-maior.png",
+      "sha256": "68405086a926e371647aae21cee7947845e4b1c1be738f33fb1d5d2bac96ecb4",
+      "pixels": 1121,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#313131",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/03-quemsomos1.png",
+      "sha256": "6905b43b056b57699c6bbb69857cd6b6a710371a79be11d697afe14d82717586",
+      "pixels": 1,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#282828",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/03-quemsomos1.png",
+      "sha256": "6905b43b056b57699c6bbb69857cd6b6a710371a79be11d697afe14d82717586",
+      "pixels": 1,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#e0d8d4",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "pixels": 43,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#ddd5ce",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "pixels": 37,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#ded5d1",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "pixels": 29,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0c0b0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "pixels": 263,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#e0d0c0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "pixels": 185,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0b090",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "pixels": 166,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#605030",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "pixels": 123,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#908050",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/21-_MG_7404.webp",
+      "sha256": "3f19b907fa4d73cb440156ef2d0d0a73084cc524279246031b490f890676ce30",
+      "pixels": 116,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#e0edf4",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "pixels": 35,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#edf5fb",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "pixels": 30,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#b4cfed",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "pixels": 27,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0e0f0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "pixels": 487,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#e0f0ff",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "pixels": 266,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0d0f0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "pixels": 243,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#b0d0f0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "pixels": 239,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#a0b0c0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/22-_MG_7292.webp",
+      "sha256": "9737ce7246f6c165b59c55e63c624ef33a1776b72fc67158d29ce0ad45eeda56",
+      "pixels": 228,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#ffffff",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "pixels": 54,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#e1dad1",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "pixels": 38,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#e0d8d0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "pixels": 34,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#ffd080",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "pixels": 185,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#ffc060",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "pixels": 170,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0b0a0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "pixels": 112,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#ffc070",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "pixels": 107,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0c0b0",
+      "source": "asset",
+      "path": "/assets/clients/caputo-bastos-advogados/23-_MG_7384.webp",
+      "sha256": "97be970b097109967883e13b4bce98f9bf97f9211ef5e5f781dcb694a00fd527",
+      "pixels": 102,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    }
+  ]
+}

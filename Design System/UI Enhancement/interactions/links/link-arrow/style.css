@@ -1,0 +1,4 @@
+.ue-scope .ue-link-arrow { display: inline-flex; align-items: baseline; gap: var(--ue-space-xs); }
+.ue-scope .ue-link-arrow .ue-arrow { opacity: .65; transition: opacity var(--ue-duration-fast) var(--ue-ease-standard); }
+.ue-scope .ue-link-arrow:is(:hover,:focus-visible) .ue-arrow { opacity: 1; }
+.ue-scope .ue-link-arrow:active { text-decoration-thickness: var(--ue-line-emphasis); }

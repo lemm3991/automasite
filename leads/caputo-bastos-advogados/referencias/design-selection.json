@@ -1,0 +1,37 @@
+{
+  "slug": "caputo-bastos-advogados",
+  "selectedDesignSystems": [
+    {
+      "name": "architecture-studio.aura.build",
+      "path": "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/design-system.html",
+      "sourceSha256": "8eed37ef6f2d3150a46a0d666d99a3a732aa81b18e3a91bdb3d0716b378e642e",
+      "selectionReason": "Linhas arquitetônicas de contenção que organizam os reconhecimentos e as credenciais sem caixas pesadas.",
+      "observations": [
+        {
+          "excerpt": "border-x border-[#C4CFC0]/60",
+          "benefit": "Linhas arquitetônicas de contenção que organizam os reconhecimentos e as credenciais sem caixas pesadas.",
+          "factIds": [
+            "company-name",
+            "tagline-hero"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ai-saas-landing-27.aura.build",
+      "path": "Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/design-system.html",
+      "sourceSha256": "5e62c4967033e3e792f586b5a1021b22060a273ce0d6d27deb27815abb608206",
+      "selectionReason": "Tipografia serifada de alta distinção para conferir nobreza e autoridade jurídica aos títulos principais.",
+      "observations": [
+        {
+          "excerpt": "font-family: 'Playfair Display', serif;",
+          "benefit": "Tipografia serifada de alta distinção para conferir nobreza e autoridade jurídica aos títulos principais.",
+          "factIds": [
+            "company-name",
+            "foundation-history"
+          ]
+        }
+      ]
+    }
+  ]
+}

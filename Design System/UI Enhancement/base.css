@@ -1,0 +1,43 @@
+/* Every rule is opt-in and inside the scope. No reset, html or body selectors. */
+.ue-scope .ue-focus:focus-visible,
+.ue-scope .ue-button:focus-visible,
+.ue-scope .ue-link:focus-visible,
+.ue-scope .ue-summary:focus-visible,
+.ue-scope .ue-media:focus-visible,
+.ue-scope .ue-nav-link:focus-visible {
+  outline: var(--ue-focus-width) solid var(--ue-focus);
+  outline-offset: var(--ue-focus-offset);
+}
+.ue-scope .ue-button {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: var(--ue-space-sm); min-block-size: var(--ue-target-min);
+  padding: var(--ue-space-sm) var(--ue-space-md);
+  border: var(--ue-line-width) solid var(--ue-accent);
+  border-radius: var(--ue-radius-md);
+  background: var(--ue-accent); color: var(--ue-on-accent);
+  font: inherit; text-decoration: none; cursor: pointer;
+}
+.ue-scope .ue-button:disabled {
+  opacity: .6; cursor: not-allowed; box-shadow: none; transform: none;
+}
+.ue-scope .ue-link { color: inherit; text-underline-offset: .22em; }
+.ue-scope .ue-frame {
+  margin: 0; overflow: hidden; border-radius: var(--ue-radius-md);
+  background: var(--ue-tint);
+}
+.ue-scope .ue-frame img { display: block; inline-size: 100%; block-size: auto; }
+.ue-scope .ue-panel {
+  padding: var(--ue-space-lg); background: var(--ue-surface);
+  border: var(--ue-line-width) solid var(--ue-rule); border-radius: var(--ue-radius-md);
+}
+.ue-scope .ue-muted { opacity: .8; }
+@media (forced-colors: active) {
+  .ue-scope .ue-button { border: 1px solid ButtonText; }
+  .ue-scope .ue-focus:focus-visible,
+  .ue-scope :is(.ue-button,.ue-link,.ue-summary,.ue-media,.ue-nav-link):focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+.ue-scope .ue-button { max-inline-size: 100%; min-inline-size: 0; overflow-wrap: anywhere; }
+.ue-scope :is(.ue-link,.ue-nav-link):active { text-decoration-thickness: var(--ue-line-emphasis); }

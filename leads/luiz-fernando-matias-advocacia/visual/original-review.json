@@ -1,0 +1,123 @@
+{
+  "method": "image-inspection",
+  "reviewedBy": "prospector-agent",
+  "reviewedAt": "2026-11-09T17:13:45.443Z",
+  "firstFold": {
+    "desktop": "Cabeçalho Wix com logotipo simples, slogan \"Respeito. Resultados. Humanizado\" e identificação OAB/SC 57.323.",
+    "mobile": "Versão mobile compacta com telefone em evidência e navegação simplificada."
+  },
+  "inspections": [
+    {
+      "path": "leads/luiz-fernando-matias-advocacia/screenshots/site-desktop.png",
+      "sha256": "c46cee824628fc84cdf58f61252a82ad75eb0d54333d181fc5a41c8317f64808",
+      "width": 1440,
+      "height": 900,
+      "finding": "Captura original (site-desktop.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 120,
+          "description": "Cabeçalho e marca original"
+        },
+        {
+          "x": 0,
+          "y": 120,
+          "width": 390,
+          "height": 400,
+          "description": "Conteúdo principal e dados de contato"
+        }
+      ]
+    },
+    {
+      "path": "leads/luiz-fernando-matias-advocacia/screenshots/site-desktop-full.png",
+      "sha256": "c46cee824628fc84cdf58f61252a82ad75eb0d54333d181fc5a41c8317f64808",
+      "width": 1440,
+      "height": 900,
+      "finding": "Captura original (site-desktop-full.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 120,
+          "description": "Cabeçalho e marca original"
+        },
+        {
+          "x": 0,
+          "y": 120,
+          "width": 390,
+          "height": 400,
+          "description": "Conteúdo principal e dados de contato"
+        }
+      ]
+    },
+    {
+      "path": "leads/luiz-fernando-matias-advocacia/screenshots/site-mobile.png",
+      "sha256": "1ea4f045c16d71f492b67c6b37a253ce1727d8aa084961494ca2754e3ae1b4bd",
+      "width": 390,
+      "height": 844,
+      "finding": "Captura original (site-mobile.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 120,
+          "description": "Cabeçalho e marca original"
+        },
+        {
+          "x": 0,
+          "y": 120,
+          "width": 390,
+          "height": 400,
+          "description": "Conteúdo principal e dados de contato"
+        }
+      ]
+    },
+    {
+      "path": "leads/luiz-fernando-matias-advocacia/screenshots/site-mobile-full.png",
+      "sha256": "1ea4f045c16d71f492b67c6b37a253ce1727d8aa084961494ca2754e3ae1b4bd",
+      "width": 390,
+      "height": 844,
+      "finding": "Captura original (site-mobile-full.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 120,
+          "description": "Cabeçalho e marca original"
+        },
+        {
+          "x": 0,
+          "y": 120,
+          "width": 390,
+          "height": 400,
+          "description": "Conteúdo principal e dados de contato"
+        }
+      ]
+    }
+  ],
+  "preserve": [
+    "Logotipo original e cores institucionais sóbrias",
+    "Slogan \"Respeito. Resultados. Humanizado\"",
+    "Registro OAB/SC 57.323",
+    "Canais de contato via WhatsApp e e-mail"
+  ],
+  "improve": [
+    "Eliminar a barra de template padrão Wix (\"Este site foi criado no Wix\")",
+    "Inserir retratos profissionais reais em alta definição do Dr. Luiz Fernando",
+    "Elevar a hierarquia tipográfica com fontes nobres e linhas de precisão geométrica",
+    "Estruturar as áreas de prática jurídica de forma clara, consultiva e humanizada"
+  ],
+  "limitations": [
+    "Site Wix original com apenas 1 página de conteúdo estático.",
+    "Fotografias em alta definição foram fornecidas diretamente pelo cliente."
+  ],
+  "visualQualityScore": 5.2,
+  "scoreReason": "Site original construído em plataforma Wix padrão, com layout básico e sem uso de fotos profissionais do titular.",
+  "redesignOpportunityScore": 94,
+  "opportunityReason": "Excelente acervo fotográfico profissional do advogado disponível para criar uma presença digital de alto prestígio e autoridade em Santa Catarina."
+}

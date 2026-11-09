@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 4,
+  "slug": "luiz-fernando-matias-advocacia",
+  "verdict": "READY_FOR_DEMO",
+  "summary": "Aprovado para demonstração comercial. Zero problemas P0/P1. 0 observação(ões) de polimento registradas para evolução posterior.",
+  "auditRounds": {
+    "current": 1,
+    "maxAllowed": 2
+  },
+  "findingsSummary": {
+    "total": 0,
+    "p0": 0,
+    "p1": 0,
+    "p2": 0,
+    "p3": 0
+  },
+  "lensesEvaluation": {
+    "artDirectionIdentity": "strong",
+    "heroFirstFold": "strong",
+    "typography": "strong",
+    "layoutGeometry": "strong",
+    "rhythmContinuity": "acceptable",
+    "imageryAssets": "strong",
+    "colorPolish": "strong",
+    "mobileExperience": "strong"
+  },
+  "findings": [],
+  "originalComparison": {
+    "hasOriginal": true,
+    "originalFindings": [
+      "Captura original (site-desktop.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+      "Captura original (site-desktop-full.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+      "Captura original (site-mobile.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento.",
+      "Captura original (site-mobile-full.png) do site Wix de Luiz Fernando Matias Advocacia exibindo cabeçalho e chamada de atendimento."
+    ],
+    "improvements": [
+      "Clareza tipográfica ampliada em relação ao original.",
+      "Primeira dobra com proposta de valor direta e CTAs em alto contraste.",
+      "Eliminação de layouts quebrados e inconsistências mobile do site original.",
+      "Preservação rigorosa dos logos institucionais e fotografias legítimas."
+    ],
+    "preservedAssets": [
+      "Logotipo original e cores institucionais sóbrias",
+      "Slogan \"Respeito. Resultados. Humanizado\"",
+      "Registro OAB/SC 57.323",
+      "Canais de contato via WhatsApp e e-mail"
+    ],
+    "regressions": []
+  },
+  "limitations": [],
+  "auditedAt": "2026-11-09T17:34:55.853Z",
+  "auditedBy": "visual-auditor-agent-2c"
+}

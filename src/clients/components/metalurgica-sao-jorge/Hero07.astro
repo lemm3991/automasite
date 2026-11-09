@@ -5,7 +5,7 @@ const {content} = Astro.props;
   <div class="sj-wrap sj-hero-grid">
     <div class="sj-hero-copy">
       <p class="sj-kicker"><span></span>{content.eyebrow}</p>
-      <h1 class="sj-hero-title">{content.lines.map((line:string,i:number)=><span class={i===2?'sj-outline-line':''}>{line}</span>)}</h1>
+      <h1 class="sj-hero-title">{content.lines.map((line:string,i:number)=><span class={i===2?'sj-outline-line':''}>{line} </span>)}</h1>
       <p class="sj-hero-description">{content.description}</p>
     </div>
     <figure class="sj-machine-frame">

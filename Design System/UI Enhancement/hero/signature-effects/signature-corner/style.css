@@ -1,0 +1,4 @@
+.ue-scope .ue-signature-corner { position: relative; padding: var(--ue-space-lg); background: var(--ue-surface); border: var(--ue-line-width) solid var(--ue-rule); }
+.ue-scope .ue-signature-corner::before { content: ""; position: absolute; inset-block-start: -1px; inset-inline-end: -1px; inline-size: var(--ue-space-lg); block-size: var(--ue-space-lg); border-block-start: var(--ue-line-emphasis) solid var(--ue-accent); border-inline-end: var(--ue-line-emphasis) solid var(--ue-accent); pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) { .ue-scope .ue-signature-corner::before { animation: ue-corner-in var(--ue-duration-reveal) var(--ue-ease-out); } }
+@keyframes ue-corner-in { from { opacity: .3; } to { opacity: 1; } }

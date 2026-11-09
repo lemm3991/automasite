@@ -1,0 +1,52 @@
+---
+import './caputo.css';
+const { content } = Astro.props;
+
+const lawyers = [
+  {
+    name: 'Carlos Eduardo Caputo Bastos',
+    role: 'Sócio-Fundador',
+    photo: '/assets/clients/caputo-bastos-advogados/05-advogado-01.webp'
+  },
+  {
+    name: 'Cláudio Bonato Fruet',
+    role: 'Sócio-Fundador',
+    photo: '/assets/clients/caputo-bastos-advogados/06-advogado-02.webp'
+  },
+  {
+    name: 'Alexandre Müller Buarque Viveiros',
+    role: 'Sócio',
+    photo: '/assets/clients/caputo-bastos-advogados/07-advogado-03.webp'
+  },
+  {
+    name: 'Alexandre Pacheco Bastos',
+    role: 'Sócio',
+    photo: '/assets/clients/caputo-bastos-advogados/08-advogado-04.webp'
+  }
+];
+---
+<section id="equipe" class="cbf-section" data-visual-signature="reappearance-2">
+  <div class="cbf-wrap">
+    <div class="cbf-section-heading">
+      <div class="cbf-signature-line">
+        <span>Corpo Jurídico</span>
+      </div>
+      <h2>Advogados &amp; Liderança Societária</h2>
+      <p class="cbf-section-subtitle">
+        Equipe de juristas altamente qualificada para condução de disputas de alto impacto nos tribunais do país.
+      </p>
+    </div>
+
+    <div class="cbf-team-grid">
+      {lawyers.map((l) => (
+        <article class="cbf-team-card">
+          <img src={l.photo} alt={`Retrato de ${l.name}`} width="422" height="633" loading="lazy" />
+          <div class="cbf-team-info">
+            <h4>{l.name}</h4>
+            <p>{l.role}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

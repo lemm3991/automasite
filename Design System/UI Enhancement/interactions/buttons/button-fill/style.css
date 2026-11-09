@@ -1,0 +1,3 @@
+.ue-scope .ue-button-fill { background: var(--ue-surface); color: var(--ue-text); }
+.ue-scope .ue-button-fill:is(:hover,:focus-visible) { background: var(--ue-accent); color: var(--ue-on-accent); }
+.ue-scope .ue-button-fill:active { outline: var(--ue-line-width) solid var(--ue-text); }

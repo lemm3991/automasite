@@ -1,0 +1,2 @@
+.ue-scope .ue-grain-surface { position: relative; isolation: isolate; background: var(--ue-bg); padding: var(--ue-space-lg); }
+.ue-scope .ue-grain-surface::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url("grain.svg"); opacity: .08; pointer-events: none; }

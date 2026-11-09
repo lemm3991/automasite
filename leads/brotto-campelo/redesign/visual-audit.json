@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 4,
+  "slug": "brotto-campelo",
+  "verdict": "READY_FOR_DEMO",
+  "summary": "Aprovado para demonstração comercial. Zero problemas P0/P1. 0 observação(ões) de polimento registradas para evolução posterior.",
+  "auditRounds": {
+    "current": 1,
+    "maxAllowed": 2
+  },
+  "findingsSummary": {
+    "total": 0,
+    "p0": 0,
+    "p1": 0,
+    "p2": 0,
+    "p3": 0
+  },
+  "lensesEvaluation": {
+    "artDirectionIdentity": "strong",
+    "heroFirstFold": "strong",
+    "typography": "strong",
+    "layoutGeometry": "strong",
+    "rhythmContinuity": "acceptable",
+    "imageryAssets": "strong",
+    "colorPolish": "strong",
+    "mobileExperience": "strong"
+  },
+  "findings": [],
+  "originalComparison": {
+    "hasOriginal": true,
+    "originalFindings": [
+      "Cabeçalho institucional com logo horizontal Brotto Campelo Advogados, menu de navegação, chamada principal \"Soluções jurídicas inovadoras\" e imagem executiva dos sócios-fundadores.",
+      "Página longa em Elementor com galeria de selos Análise Advocacia, lista de áreas de atuação empresarial, corpo societário, artigos recentes e rodapé com endereço no Bigorrilho.",
+      "Primeira dobra mobile com logo BCA, menu hambúrguer, chamada de abertura e botão de ação; tipografia um pouco dispersa e margens apertadas.",
+      "Extensa rolagem mobile verticalizada (9.405px) resultante da estrutura do Elementor, empilhando todos os selos e artigos em coluna única."
+    ],
+    "improvements": [
+      "Clareza tipográfica ampliada em relação ao original.",
+      "Primeira dobra com proposta de valor direta e CTAs em alto contraste.",
+      "Eliminação de layouts quebrados e inconsistências mobile do site original.",
+      "Preservação rigorosa dos logos institucionais e fotografias legítimas."
+    ],
+    "preservedAssets": [
+      "Marca corporativa e paleta sóbria em azul profundo/petróleo e cinzas refinados",
+      "Chancelas e selos oficiais do Análise Advocacia (Escritório Mais Admirado)",
+      "Identidade dos sócios-fundadores Natália Brotto e Ricardo Campelo e endereço no Bigorrilho"
+    ],
+    "regressions": []
+  },
+  "limitations": [],
+  "auditedAt": "2026-10-30T19:42:17.130Z",
+  "auditedBy": "visual-auditor-agent-2c"
+}

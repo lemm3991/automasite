@@ -1,0 +1,4 @@
+.ue-scope .ue-hero-sequence { display: grid; gap: var(--ue-space-sm); }
+.ue-scope .ue-hero-sequence h3 { font: normal var(--ue-type-title)/var(--ue-leading-heading) var(--ue-font-heading); margin: 0; }
+.ue-scope .ue-hero-sequence p { max-inline-size: var(--ue-measure); }
+.ue-scope .ue-hero-sequence .ue-button { justify-self: start; }

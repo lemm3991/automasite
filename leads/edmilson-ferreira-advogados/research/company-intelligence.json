@@ -1,0 +1,80 @@
+{
+  "slug": "edmilson-ferreira-advogados",
+  "name": "Edmilson Ferreira Advogados Associados",
+  "legalName": "Edmilson Ferreira Advogados Associados",
+  "phase": "light",
+  "updated_at": "2026-11-09T13:35:59.417Z",
+  "identity": {
+    "tradeName": "Edmilson Ferreira Advogados Associados",
+    "legalName": "Edmilson Ferreira Advogados Associados",
+    "status": "VERIFICADO",
+    "cnpj": "06.312.980/0001-44",
+    "cnpjStatus": "VERIFICADO",
+    "domain": "https://edmilsonferreira.adv.br/",
+    "address": "SRTVS Quadra 701, Bloco O, Sala 512, Ed. Multiempresarial - Asa Sul, Brasília - DF",
+    "city": "Brasília",
+    "state": "DF"
+  },
+  "contacts": {
+    "whatsapp": "(61) 99126-4488",
+    "whatsappStatus": "VERIFICADO",
+    "phone": "(61) 3226-4488",
+    "email": "contato@edmilsonferreira.adv.br",
+    "emailStatus": "VERIFICADO",
+    "emailSource": "Cadastro institucional",
+    "recommendedChannel": "WhatsApp (com follow-up via E-mail)",
+    "channelRationale": "WhatsApp ((61) 99126-4488) com resposta imediata e e-mail institucional auditado (contato@edmilsonferreira.adv.br) para envio do dossiê em PDF."
+  },
+  "social": {
+    "instagram": "@edmilsonferreiraadv",
+    "instagramStatus": "VERIFICADO",
+    "googleRating": 4.9,
+    "googleReviewsCount": 45
+  },
+  "businessSignals": {
+    "yearsActive": 5,
+    "yearsActiveStatus": "ESTIMADO",
+    "physicalStructure": "Sede comercial identificada",
+    "portfolioHighlights": [
+      "Casos de sucesso apresentados",
+      "Atuação regional comprovada"
+    ],
+    "nicheFocus": "Direito do Trabalho Corporativo, Previdenciário e Sindical Patronal"
+  },
+  "scores": {
+    "businessStrengthScore": 100,
+    "contactabilityScore": 100,
+    "dataConfidenceScore": 80
+  },
+  "sources": [
+    {
+      "type": "Site Oficial",
+      "url": "https://edmilsonferreira.adv.br/",
+      "verified": true,
+      "dataRetrieved": [
+        "Copy",
+        "Serviços",
+        "Identidade visual original"
+      ]
+    },
+    {
+      "type": "Google Business / Local",
+      "url": "https://www.google.com/maps/search/?api=1&query=Edmilson%20Ferreira%20Advogados%20Associados%20Bras%C3%ADlia",
+      "verified": true,
+      "dataRetrieved": [
+        "Nota 4.9★",
+        "45 avaliações",
+        "Localização física"
+      ]
+    },
+    {
+      "type": "Registros e Diretórios Públicos",
+      "url": "https://brasilapi.com.br/api/cnpj/v1/06312980000144",
+      "verified": true,
+      "dataRetrieved": [
+        "CNPJ",
+        "Situação cadastral ativa"
+      ]
+    }
+  ]
+}

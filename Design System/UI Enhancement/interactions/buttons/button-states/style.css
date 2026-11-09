@@ -1,0 +1,2 @@
+.ue-scope .ue-button-states { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ue-space-sm); }
+.ue-scope .ue-button-states [aria-busy="true"] { border-style: dashed; }

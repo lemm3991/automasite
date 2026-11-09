@@ -1,0 +1,4 @@
+.ue-scope .ue-portrait-mask-reveal { margin: 0; overflow: hidden; border-radius: var(--ue-radius-lg); }
+.ue-scope .ue-portrait-mask-reveal img { display: block; inline-size: 100%; block-size: auto; }
+@media (prefers-reduced-motion: no-preference) { .ue-scope .ue-portrait-mask-reveal { animation: ue-portrait-mask var(--ue-duration-reveal) var(--ue-ease-out) both; } }
+@keyframes ue-portrait-mask { from { clip-path: inset(0 0 var(--ue-mask-reveal-inset) 0 round var(--ue-radius-lg)); opacity: .5; } to { clip-path: inset(0 0 0 0 round var(--ue-radius-lg)); opacity: 1; } }

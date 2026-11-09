@@ -1,0 +1,36 @@
+{
+  "slug": "luiz-fernando-matias-advocacia",
+  "client": "Luiz Fernando Matias Advocacia",
+  "domain": "luizfermatias.wixsite.com",
+  "auditTimestamp": "2026-11-09T17:13:43.976Z",
+  "sitemapsInspected": [
+    "/robots.txt"
+  ],
+  "realPages": [
+    {
+      "url": "https://luizfermatias.wixsite.com/advocacia",
+      "type": "ROTA_REAL_PRINCIPAL",
+      "category": "home",
+      "localPath": "referencias/site-baixado/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 562509
+    }
+  ],
+  "homeAnchors": [
+    {
+      "anchor": "#inicio",
+      "label": "Início",
+      "targetUrl": "https://luizfermatias.wixsite.com/advocacia"
+    },
+    {
+      "anchor": "#servicos",
+      "label": "Serviços",
+      "targetUrl": "https://luizfermatias.wixsite.com/advocacia"
+    },
+    {
+      "anchor": "#contato",
+      "label": "Contato",
+      "targetUrl": "https://luizfermatias.wixsite.com/advocacia"
+    }
+  ]
+}

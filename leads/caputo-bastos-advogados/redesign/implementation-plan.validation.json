@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "slug": "caputo-bastos-advogados",
+  "phase": "plan",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "O Diretor de Arte selecionou recursos de UI Enhancement, mas uiEnhancements não foi estruturado no plano."
+  ],
+  "planHash": "fc2e757598c22651d981c99de80ada2c4bf108b2f9a2c0abe95595a2f15aef30",
+  "inputHashes": {
+    "leads/caputo-bastos-advogados/referencias/creative-brief.md": "d872320aeb973cb9cd1d41358476774caca78cf8838829c3b3129792888475f7",
+    "leads/caputo-bastos-advogados/referencias/art-direction.json": "fc86f14bd5536bdc183ca7eaa23e387ff647ba08eeb6513f2eba9a81739243d8",
+    "leads/caputo-bastos-advogados/referencias/design-selection.json": "be768f3f535d6c6ed2e98a0206d977e2ae21e30ebe85c37b2d684b73e383e21b",
+    "leads/caputo-bastos-advogados/visual/visual-handoff.json": "d739556476e1ddb06cea76f619ea3064a71a25425617ea645291dac1aa04b3bb",
+    "leads/caputo-bastos-advogados/referencias/site-atual.md": "0829e73bde3916bfed9427f3227c29c054247a154ff43ed83874c5b20faaf74d",
+    "leads/caputo-bastos-advogados/lead.json": "ad9423400cfabaeb1979c6f7bb6e1e1e06e7e114edf7d5c6712708fa3686bbec",
+    "leads/caputo-bastos-advogados/referencias/assets-manifest.json": "96ea5b79cec4938d054bc46ba196f229a0c5009af055cdf1c09829670666d3ab",
+    "leads/caputo-bastos-advogados/referencias/source-evidence.json": "22676fbb39e4d355a0e41a2d02c5cd815b6b9c244096afa95287802f6f24f9fc",
+    "leads/caputo-bastos-advogados/referencias/source-review.json": "3635a0544a200bda3a86c3f40183a38344f15aaaefd052f2db293b725141f509",
+    "leads/caputo-bastos-advogados/referencias/asset-review.json": "d4105e3309acea99a47207f5dd4612408d9a6cb5b465441217a1d1247c02692b",
+    "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/design-system.html": "8eed37ef6f2d3150a46a0d666d99a3a732aa81b18e3a91bdb3d0716b378e642e",
+    "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/STACK.md": "3ab2be6362f25e43e60ccb85b2e806a22b7915452f7debec593f9d22b9bd63ee",
+    "Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/design-system.html": "5e62c4967033e3e792f586b5a1021b22060a273ce0d6d27deb27815abb608206",
+    "Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/STACK.md": "704c08773236203c99724b893949416686ee08110c31e6c47c04f5d43d963156"
+  },
+  "checkedAt": "2026-11-09T14:29:44.973Z",
+  "fingerprint": null,
+  "comparisons": [],
+  "limitations": [
+    "Trechos existentes não comprovam interpretação factual; revisar sentido e imagens.",
+    "Similaridade estrutural não mede qualidade visual."
+  ],
+  "previousFingerprint": {
+    "heroType": "unknown",
+    "sectionOrder": [
+      "hero",
+      "about",
+      "services",
+      "team",
+      "contact",
+      "footer"
+    ],
+    "imageStrategy": [],
+    "gridStrategy": [
+      "1",
+      "2",
+      "3"
+    ],
+    "backgroundTreatment": [
+      "light",
+      "none",
+      "continuous"
+    ],
+    "cardTreatment": "unknown",
+    "typography": [
+      "Playfair Display",
+      "Plus Jakarta Sans"
+    ],
+    "motion": "local-reduced-motion",
+    "rhythm": "unknown",
+    "ctaStyle": "unknown",
+    "selectedVariants": [
+      {
+        "variant": "executive-hero",
+        "file": "src/clients/components/caputo-bastos-advogados/executive-hero.astro",
+        "sha256": "22aef11987788a5d16bd16ebb5543e8e32c9bebc457b0517e4163d7158392d0d"
+      },
+      {
+        "variant": "history-section",
+        "file": "src/clients/components/caputo-bastos-advogados/history-section.astro",
+        "sha256": "ac7d2e335df57db42afcae8940c81e1eace223402cd70ea37eec6185c8754207"
+      },
+      {
+        "variant": "sectors-section",
+        "file": "src/clients/components/caputo-bastos-advogados/sectors-section.astro",
+        "sha256": "3a5513a56e69995efaa404b1e3a3685169e9b3284ba0943b1d1c2bdc4701b218"
+      },
+      {
+        "variant": "team-section",
+        "file": "src/clients/components/caputo-bastos-advogados/team-section.astro",
+        "sha256": "54541203d224dc6903328665580a2785f0f6f6685f439ec27313fb45d25a5d23"
+      },
+      {
+        "variant": "offices-section",
+        "file": "src/clients/components/caputo-bastos-advogados/offices-section.astro",
+        "sha256": "a6cce8a60144127838ae4415f4990c5f725d437ce187d5a25ac9db7f4e090520"
+      },
+      {
+        "variant": "footer-section",
+        "file": "src/clients/components/caputo-bastos-advogados/footer-section.astro",
+        "sha256": "02595261a392b2b2df11a110b9877efbb9e08b99a0489f0be08c00dec739922d"
+      }
+    ]
+  }
+}

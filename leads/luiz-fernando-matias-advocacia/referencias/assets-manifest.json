@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "slug": "luiz-fernando-matias-advocacia",
+  "discoveredAt": "2026-11-09T17:13:44.017Z",
+  "assets": [
+    {
+      "originalUrl": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "localPublicPath": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+      "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+      "category": "logo",
+      "provenance": "client-source",
+      "classification": {
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg",
+        "sha256": "e5af150c12c2c6c13162b979918de2103b1414bdf2135075614d73a444e7ed96",
+        "category": "logo",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T17:13:44.014Z",
+        "description": "Marca original Luiz Fernando Matias Advocacia presente no site Wix.",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (00-logo-original.jpg)",
+          "Hash sha256 validado: e5af150c12c2c6c1..."
+        ],
+        "allowedCaptions": [
+          "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+          "Atendimento Jurídico Humanizado",
+          "Luiz Fernando Matias Advocacia"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      }
+    },
+    {
+      "originalUrl": "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp",
+      "localPublicPath": "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp",
+      "sha256": "5d775aa73ee5a9831d795a9ad85101a466778697cbc215f5aa42276d346f8cd7",
+      "category": "team",
+      "provenance": "client-source",
+      "classification": {
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp",
+        "sha256": "5d775aa73ee5a9831d795a9ad85101a466778697cbc215f5aa42276d346f8cd7",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T17:13:44.014Z",
+        "description": "Fotografia profissional de Dr. Luiz Fernando Matias em sua mesa de atendimento com livros jurídicos ao fundo.",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (01-luiz-fernando-hero.webp)",
+          "Hash sha256 validado: 5d775aa73ee5a983..."
+        ],
+        "allowedCaptions": [
+          "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+          "Atendimento Jurídico Humanizado",
+          "Luiz Fernando Matias Advocacia"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      }
+    },
+    {
+      "originalUrl": "/assets/clients/luiz-fernando-matias-advocacia/02-luiz-fernando-perfil.webp",
+      "localPublicPath": "/assets/clients/luiz-fernando-matias-advocacia/02-luiz-fernando-perfil.webp",
+      "sha256": "527e576965cf40984b9f856d4228b3b381da30a4b83b69893bb2576dc56c177d",
+      "category": "team",
+      "provenance": "client-source",
+      "classification": {
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/02-luiz-fernando-perfil.webp",
+        "sha256": "527e576965cf40984b9f856d4228b3b381da30a4b83b69893bb2576dc56c177d",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T17:13:44.015Z",
+        "description": "Retrato executivo formal de Dr. Luiz Fernando Matias, advogado OAB/SC 57.323.",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (02-luiz-fernando-perfil.webp)",
+          "Hash sha256 validado: 527e576965cf4098..."
+        ],
+        "allowedCaptions": [
+          "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+          "Atendimento Jurídico Humanizado",
+          "Luiz Fernando Matias Advocacia"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      }
+    },
+    {
+      "originalUrl": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "localPublicPath": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+      "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+      "category": "environment",
+      "provenance": "client-source",
+      "classification": {
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp",
+        "sha256": "184a13addd59c36a960b0cceadcc4790d4e52f79b1a303c729421a8f440bede3",
+        "category": "environment",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T17:13:44.016Z",
+        "description": "Retrato institucional de Dr. Luiz Fernando Matias de braços cruzados na biblioteca do escritório.",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (03-luiz-fernando-escritorio.webp)",
+          "Hash sha256 validado: 184a13addd59c36a..."
+        ],
+        "allowedCaptions": [
+          "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+          "Atendimento Jurídico Humanizado",
+          "Luiz Fernando Matias Advocacia"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      }
+    },
+    {
+      "originalUrl": "/assets/clients/luiz-fernando-matias-advocacia/04-luiz-fernando-avatar.webp",
+      "localPublicPath": "/assets/clients/luiz-fernando-matias-advocacia/04-luiz-fernando-avatar.webp",
+      "sha256": "301e25369ae0b4086b14749eb6d1200f07caaa1500cd5909b8923076827ba5d0",
+      "category": "team",
+      "provenance": "client-source",
+      "classification": {
+        "path": "/assets/clients/luiz-fernando-matias-advocacia/04-luiz-fernando-avatar.webp",
+        "sha256": "301e25369ae0b4086b14749eb6d1200f07caaa1500cd5909b8923076827ba5d0",
+        "category": "team",
+        "method": "image-view",
+        "reviewedBy": "prospector-agent",
+        "reviewedAt": "2026-11-09T17:13:44.017Z",
+        "description": "Retrato aproximado de Dr. Luiz Fernando Matias com enquadramento quadrado para identificação e selo profissional.",
+        "observableDetails": [
+          "Arquivo de imagem verificado em disco (04-luiz-fernando-avatar.webp)",
+          "Hash sha256 validado: 301e25369ae0b408..."
+        ],
+        "allowedCaptions": [
+          "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+          "Atendimento Jurídico Humanizado",
+          "Luiz Fernando Matias Advocacia"
+        ],
+        "provenance": "client-source",
+        "status": "verified"
+      }
+    }
+  ]
+}

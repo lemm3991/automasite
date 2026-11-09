@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 4,
+  "slug": "salete-cabeleireira",
+  "verdict": "READY_FOR_DEMO",
+  "summary": "Aprovado para demonstração comercial. Zero problemas P0/P1. 0 observação(ões) de polimento registradas para evolução posterior.",
+  "auditRounds": {
+    "current": 1,
+    "maxAllowed": 2
+  },
+  "findingsSummary": {
+    "total": 0,
+    "p0": 0,
+    "p1": 0,
+    "p2": 0,
+    "p3": 0
+  },
+  "lensesEvaluation": {
+    "artDirectionIdentity": "strong",
+    "heroFirstFold": "strong",
+    "typography": "strong",
+    "layoutGeometry": "strong",
+    "rhythmContinuity": "acceptable",
+    "imageryAssets": "strong",
+    "colorPolish": "strong",
+    "mobileExperience": "strong"
+  },
+  "findings": [],
+  "originalComparison": {
+    "hasOriginal": true,
+    "originalFindings": [
+      "Hero fold fotográfico com imagem de modelo e cabelos escuros espelhados em alta definição, logotipo Salete Cabeleireira em branco e barra horizontal de navegação escura translúcida.",
+      "Página única vertical com blocos de texto sobre a fundadora Salete (desde 1966), grade de ícones de serviços com listas simples, fotos de produtos em prateleira e rodapé com contatos das duas unidades.",
+      "Primeira dobra mobile com fundo de mechas castanhas, logotipo Salete Cabeleireira central e menu hambúrguer no topo; ausência de proposta de valor imediata ou botão de ação direto.",
+      "Página mobile completa vertical longa com disposição em coluna única, exigindo rolagem extensa para localizar contatos, serviços e telefones."
+    ],
+    "improvements": [
+      "Clareza tipográfica ampliada em relação ao original.",
+      "Primeira dobra com proposta de valor direta e CTAs em alto contraste.",
+      "Eliminação de layouts quebrados e inconsistências mobile do site original.",
+      "Preservação rigorosa dos logos institucionais e fotografias legítimas."
+    ],
+    "preservedAssets": [
+      "Logotipo oficial cursivo Salete Cabeleireira com estética refinada",
+      "Acervo fotográfico real das instalações (lavatórios, bancadas e fachada)",
+      "Autoridade histórica inestimável: Salete na beleza desde 1966 com formação Vidal Sassoon e TONI&GUY",
+      "Presença consolidada nas duas cidades: matriz Criciúma e filial Balneário Rincão",
+      "Associação com marcas globais de prestígio: Kérastase, Wella Professionals e L'Oréal"
+    ],
+    "regressions": []
+  },
+  "limitations": [],
+  "auditedAt": "2026-10-30T19:42:24.229Z",
+  "auditedBy": "visual-auditor-agent-2c"
+}

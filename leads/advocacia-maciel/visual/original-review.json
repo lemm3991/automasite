@@ -1,0 +1,15 @@
+{
+  "slug": "advocacia-maciel",
+  "clientName": "Advocacia Maciel",
+  "originalUrl": "https://advocaciamaciel.adv.br/",
+  "redesignOpportunityScore": 87,
+  "aspects": {
+    "firstFoldImpact": 58,
+    "typographyHierarchy": 60,
+    "mobileExperience": 31,
+    "visualProofAwards": 65,
+    "frictionPoints": 82
+  },
+  "verdict": "READY_FOR_REDESIGN",
+  "auditDate": "2026-11-09T13:35:53.374Z"
+}

@@ -226,5 +226,34 @@ if (valProc.status !== 0) {
   console.log('\n⚠️ Alguns requisitos de handoff necessitam de atenção nos leads selecionados.');
   process.exitCode = 1;
 } else {
-  console.log('\n🎉 Pipeline executado com sucesso e todos os critérios cumpridos!');
+  console.log('\n🎉 Pipeline pré-redesign executado com sucesso e todos os critérios cumpridos!');
+}
+
+// 4. QUALITY GATE — VISUAL AUDITOR (AGENTE 2C) PÓS-BUILDER
+console.log('\n[ETAPA 4 - VISUAL AUDITOR 2C] Auditando qualidade visual independente e quality gates...');
+const { auditRedesign, AUDIT_STATUSES } = require('./lib/visual-auditor-engine.cjs');
+let allAuditsApproved = true;
+
+for (const s of topSlugs) {
+  const redesignPlan = path.join(leadsDir, s, 'redesign', 'implementation-plan.json');
+  if (fs.existsSync(redesignPlan)) {
+    console.log(`\n-> Auditando redesign independente de: ${s}`);
+    const auditResult = auditRedesign(rootDir, s, { currentRound: 1, maxRefinementRounds: 2 });
+    console.log(`   Veredito: ${auditResult.verdict} | Findings: Total=${auditResult.findingsSummary.total} (P0=${auditResult.findingsSummary.p0}, P1=${auditResult.findingsSummary.p1}, P2=${auditResult.findingsSummary.p2}, P3=${auditResult.findingsSummary.p3})`);
+    
+    if (auditResult.verdict !== AUDIT_STATUSES.READY_FOR_DEMO) {
+      allAuditsApproved = false;
+      console.log(`   ⚠️ Lead retido no quality gate visual: ${auditResult.summary}`);
+    } else {
+      console.log(`   ✓ Aprovado pelo Visual Auditor para demonstração comercial.`);
+    }
+  } else {
+    console.log(`   [INFO] Redesign ainda não implementado para ${s}; aguardando etapa do Builder.`);
+  }
+}
+
+if (!allAuditsApproved) {
+  console.log('\n⚠️ Alguns leads possuem pendências visuais e necessitam de refinamento pelo Builder antes do avanço comercial.');
+} else {
+  console.log('\n🎉 Quality Gate do Visual Auditor finalizado com sucesso!');
 }

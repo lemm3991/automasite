@@ -145,6 +145,28 @@ async function validate(root, slug, phase = 'plan', { stamp = false } = {}) {
     const reference=refs.find(r=>r.id===evidence.referenceId);
     for(const p of evidence.compositionalEvidence||[])assert(p.sourceExcerpt?.length>=12&&reference&&source(reference.sourcePath).includes(p.sourceExcerpt)&&p.reinterpretation,'Padrão composicional sem origem: '+evidence.referenceId);
   }
+  try {
+    const { validateUIEnhancementPlan } = require('./builder-ui-enhancement.cjs');
+    let artDirection = null;
+    try {
+      const artFile = local(root, `${base}/referencias/art-direction.json`);
+      if (fs.existsSync(artFile)) artDirection = readJson(artFile);
+    } catch {}
+    const uePlan = validateUIEnhancementPlan(root, slug, plan, artDirection);
+    errors.push(...uePlan.errors);
+    warnings.push(...uePlan.warnings);
+  } catch(e) { warnings.push(`Validação de UI Enhancement no plano: ${e.message}`); }
+  try {
+    const { validateCreativePlan } = require('./builder-creative-execution.cjs');
+    let artDirection = null;
+    try {
+      const artFile = local(root, `${base}/referencias/art-direction.json`);
+      if (fs.existsSync(artFile)) artDirection = readJson(artFile);
+    } catch {}
+    const creativePlan = validateCreativePlan(root, slug, plan, artDirection);
+    errors.push(...creativePlan.errors);
+    warnings.push(...creativePlan.warnings);
+  } catch(e) { warnings.push(`Validação criativa v4 no plano: ${e.message}`); }
   const inputHashes = {};
   for (const f of new Set([...required, ...refs.flatMap(r=>[r.sourcePath,r.stackPath].filter(Boolean))])) {
     try { inputHashes[f] = fileHash(root, f); } catch { assert(false, `Não foi possível registrar entrada: ${f}`); }
@@ -182,6 +204,28 @@ async function validate(root, slug, phase = 'plan', { stamp = false } = {}) {
         if (result.structuralSimilarity >= 65) warnings.push(`Revisão visual de composição solicitada com ${other}; ${result.structuralSimilarity}% é heurística, não reprovação`);
       } catch(e) { warnings.push(`Comparação indisponível com ${other}: ${e.message}`); }
     }
+    try {
+      const { validateUIEnhancementImplementation } = require('./builder-ui-enhancement.cjs');
+      let artDirection = null;
+      try {
+        const artFile = local(root, `${base}/referencias/art-direction.json`);
+        if (fs.existsSync(artFile)) artDirection = readJson(artFile);
+      } catch {}
+      const ueImpl = validateUIEnhancementImplementation(root, slug, plan, config, artDirection);
+      errors.push(...ueImpl.errors);
+      warnings.push(...ueImpl.warnings);
+    } catch(e) { warnings.push(`Validação de UI Enhancement na implementação: ${e.message}`); }
+    try {
+      const { validateCreativeImplementation } = require('./builder-creative-execution.cjs');
+      let artDirection = null;
+      try {
+        const artFile = local(root, `${base}/referencias/art-direction.json`);
+        if (fs.existsSync(artFile)) artDirection = readJson(artFile);
+      } catch {}
+      const creativeImpl = validateCreativeImplementation(root, slug, plan, config, artDirection);
+      errors.push(...creativeImpl.errors);
+      warnings.push(...creativeImpl.warnings);
+    } catch(e) { warnings.push(`Validação criativa v4 na implementação: ${e.message}`); }
   }
   const report = {schemaVersion:1,slug,phase,passed:errors.length===0,errors,warnings,planHash:hash(JSON.stringify(core(plan))),inputHashes,checkedAt:new Date().toISOString(),fingerprint:currentFingerprint,comparisons,limitations:['Trechos existentes não comprovam interpretação factual; revisar sentido e imagens.','Similaridade estrutural não mede qualidade visual.']};
   if (stamp && report.passed) {
@@ -193,4 +237,5 @@ async function validate(root, slug, phase = 'plan', { stamp = false } = {}) {
   }
   return report;
 }
-module.exports = {validate, fingerprint, similarity, configFor, resolveComponent, fileHash, hash, local};
+const { normalizeMotionScales, validateCreativePlan, validateCreativeImplementation } = require('./builder-creative-execution.cjs');
+module.exports = {validate, fingerprint, similarity, configFor, resolveComponent, fileHash, hash, local, normalizeMotionScales, validateCreativePlan, validateCreativeImplementation};

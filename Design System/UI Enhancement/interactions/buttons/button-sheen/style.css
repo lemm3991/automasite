@@ -1,0 +1,4 @@
+.ue-scope .ue-button-sheen { position: relative; overflow: hidden; isolation: isolate; }
+.ue-scope .ue-button-sheen::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 25%, var(--ue-sheen-highlight) 50%, transparent 75%); pointer-events: none; opacity: 0; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { .ue-scope .ue-button-sheen:not(:disabled):hover::after { animation: ue-button-sheen var(--ue-duration-reveal) var(--ue-ease-out); } }
+@keyframes ue-button-sheen { from { opacity: 0; transform: translateX(-100%); } 40% { opacity: 1; } to { opacity: 0; transform: translateX(100%); } }

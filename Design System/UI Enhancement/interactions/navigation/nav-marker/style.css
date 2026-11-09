@@ -1,0 +1,4 @@
+.ue-scope .ue-nav-marker { display: flex; flex-wrap: wrap; gap: var(--ue-space-sm); }
+.ue-scope .ue-nav-marker .ue-nav-link { display: inline-flex; align-items: center; min-block-size: var(--ue-target-min); padding-inline: var(--ue-space-sm); color: inherit; text-underline-offset: .35em; }
+.ue-scope .ue-nav-marker [aria-current="page"] { font-weight: 700; text-decoration-thickness: var(--ue-line-emphasis); }
+.ue-scope .ue-nav-marker .ue-nav-link:hover { text-decoration-thickness: var(--ue-line-emphasis); }

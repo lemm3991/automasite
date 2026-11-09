@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "slug": "luiz-fernando-matias-advocacia",
+  "phase": "implemented",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "Revisão visual de composição solicitada com caputo-bastos-advogados; 88% é heurística, não reprovação"
+  ],
+  "planHash": "a14bc832092d19ecc7d2450c6755f25a520cc3475ac672626351c600d2d2d549",
+  "inputHashes": {
+    "leads/luiz-fernando-matias-advocacia/referencias/creative-brief.md": "fe7c7c5d69f15daeaf0704291d6f8f0b97edd7c35269d2eff94aade5ece06c73",
+    "leads/luiz-fernando-matias-advocacia/referencias/art-direction.json": "be2b4aa74a1d155634cbdcdd9778b5ff2e390f992c5aed03af069832f20e7084",
+    "leads/luiz-fernando-matias-advocacia/referencias/design-selection.json": "eae0b0bfee453e2d0a3ba43e11ca07b4ed0417e2dd15c35c03aa79ec5433081e",
+    "leads/luiz-fernando-matias-advocacia/visual/visual-handoff.json": "09c8b718616a2ba66e1a4b397beb726b48b581d7c17800a81eb02dd02fcdf958",
+    "leads/luiz-fernando-matias-advocacia/referencias/site-atual.md": "7d91c08c16152a98ee63ce21f6c8fbb1e0ab209cff7868580fc453e5da3323f7",
+    "leads/luiz-fernando-matias-advocacia/lead.json": "d6b4e598a31b3cbfd09a08368c1d12c6b72f2e35c18031bbdd58e52e8592ff3e",
+    "leads/luiz-fernando-matias-advocacia/referencias/assets-manifest.json": "a4ec82f89e6d42c69420132755a6099eb3eab7557c49549b25804defc2be555c",
+    "leads/luiz-fernando-matias-advocacia/referencias/source-evidence.json": "dcdae688ed0ab5941b451a6bc5c2916fbc9f6b438ac67d330cecf206ad227a9f",
+    "leads/luiz-fernando-matias-advocacia/referencias/source-review.json": "808e049472bf20b8abedf1e658864151f33448721fe24afe8995dbd730032cd5",
+    "leads/luiz-fernando-matias-advocacia/referencias/asset-review.json": "ed58d035b8a397dfc29bac271de41be4f075bef0b8c35ac82da3547ae41b1c6e",
+    "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/design-system.html": "8eed37ef6f2d3150a46a0d666d99a3a732aa81b18e3a91bdb3d0716b378e642e",
+    "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/STACK.md": "3ab2be6362f25e43e60ccb85b2e806a22b7915452f7debec593f9d22b9bd63ee",
+    "Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/design-system.html": "5e62c4967033e3e792f586b5a1021b22060a273ce0d6d27deb27815abb608206",
+    "Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/STACK.md": "704c08773236203c99724b893949416686ee08110c31e6c47c04f5d43d963156"
+  },
+  "checkedAt": "2026-11-09T17:25:46.210Z",
+  "fingerprint": {
+    "heroType": "unknown",
+    "sectionOrder": [
+      "hero",
+      "benefits",
+      "services",
+      "about",
+      "process",
+      "faq",
+      "contact",
+      "footer"
+    ],
+    "imageStrategy": [],
+    "gridStrategy": [
+      "1",
+      "2",
+      "3"
+    ],
+    "backgroundTreatment": [
+      "light",
+      "none",
+      "continuous"
+    ],
+    "cardTreatment": "unknown",
+    "typography": [
+      "Playfair Display",
+      "Plus Jakarta Sans"
+    ],
+    "motion": "shared-parallax",
+    "rhythm": "unknown",
+    "ctaStyle": "unknown",
+    "selectedVariants": [
+      {
+        "variant": "hero-impression",
+        "file": "src/clients/components/luiz-fernando-matias-advocacia/hero-impression.astro",
+        "sha256": "394c96d20780ab9fca327b4b015e22c7f8feeb9557b6610c6be609be08b259d6"
+      },
+      {
+        "variant": "situations-identification",
+        "file": "src/clients/components/luiz-fernando-matias-advocacia/situations-identification.astro",
+        "sha256": "675361d6a98e92c56a8804eb512306dad7f718c062bc775951a47bdb8bb0b31f"
+      },
+      {
+        "variant": "practice-solutions",
+        "file": "src/clients/components/luiz-fernando-matias-advocacia/practice-solutions.astro",
+        "sha256": "3e44e70b626107bc9c56e098d34a1654b8693ebec112996abca51cc91830df8d"
+      },
+      {
+        "variant": "lawyer-credibility",
+        "file": "src/clients/components/luiz-fernando-matias-advocacia/lawyer-credibility.astro",
+        "sha256": "c991511d64f46d01a88fbd3a00d6befa34a30dc6227f0df4858f9f86848c3ca8"
+      },
+      {
+        "variant": "process-security",
+        "file": "src/clients/components/luiz-fernando-matias-advocacia/process-security.astro",
+        "sha256": "edb57a468f86fa29999810bd11852f6a8c49bc62886be7179729c5b49de12703"
+      },
+      {
+        "variant": "faq-clarification",
+        "file": "src/clients/components/luiz-fernando-matias-advocacia/faq-clarification.astro",
+        "sha256": "33f73456eef82a01d4076438a40430c8f4a9ca3a687891322721f73e22cd9204"
+      },
+      {
+        "variant": "contact-channels",
+        "file": "src/clients/components/luiz-fernando-matias-advocacia/contact-channels.astro",
+        "sha256": "c702d10a0784a44b54e4beae3a20fcc5b15ae9f0e51aaa7f4e113e6205accaf2"
+      },
+      {
+        "variant": "footer-legal",
+        "file": "src/clients/components/luiz-fernando-matias-advocacia/footer-legal.astro",
+        "sha256": "a83f7b783f99c176ba067fac4f4f1261d9cf77e568c882185a4710c807354dad"
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "slug": "brotto-campelo",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 44,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.25,
+        "imageStrategy": null,
+        "gridStrategy": 0.6666666666666666,
+        "backgroundTreatment": 0.5,
+        "cardTreatment": null,
+        "typography": 0.3333333333333333,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "cadas-arquitetura",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 60,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.4444444444444444,
+        "imageStrategy": null,
+        "gridStrategy": 0.75,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 1,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "caputo-bastos-advogados",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 88,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.5,
+        "imageStrategy": null,
+        "gridStrategy": 1,
+        "backgroundTreatment": 1,
+        "cardTreatment": null,
+        "typography": 1,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "delta-pan",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 40,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.5555555555555556,
+        "imageStrategy": null,
+        "gridStrategy": 0.5,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 0.3333333333333333,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "dl-cabeleireiros",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 50,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.5,
+        "imageStrategy": null,
+        "gridStrategy": 0.6666666666666666,
+        "backgroundTreatment": 0.5,
+        "cardTreatment": null,
+        "typography": 0.3333333333333333,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "iorc-odontologia",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 42,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.5,
+        "imageStrategy": null,
+        "gridStrategy": 0.6666666666666666,
+        "backgroundTreatment": 0.5,
+        "cardTreatment": null,
+        "typography": 0,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "juliana-pippi-arquitetura",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 37,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.4444444444444444,
+        "imageStrategy": null,
+        "gridStrategy": 0.5,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 0.3333333333333333,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "metalurgica-sao-jorge",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 39,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.625,
+        "imageStrategy": null,
+        "gridStrategy": 0.75,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 0,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "salete-cabeleireira",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 54,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.375,
+        "imageStrategy": null,
+        "gridStrategy": 0.6,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 1,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    }
+  ],
+  "limitations": [
+    "Trechos existentes não comprovam interpretação factual; revisar sentido e imagens.",
+    "Similaridade estrutural não mede qualidade visual."
+  ]
+}

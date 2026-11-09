@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 4,
+  "slug": "caputo-bastos-advogados",
+  "verdict": "READY_FOR_DEMO",
+  "summary": "Aprovado para demonstração comercial. Zero problemas P0/P1. 0 observação(ões) de polimento registradas para evolução posterior.",
+  "auditRounds": {
+    "current": 1,
+    "maxAllowed": 2
+  },
+  "findingsSummary": {
+    "total": 0,
+    "p0": 0,
+    "p1": 0,
+    "p2": 0,
+    "p3": 0
+  },
+  "lensesEvaluation": {
+    "artDirectionIdentity": "strong",
+    "heroFirstFold": "strong",
+    "typography": "strong",
+    "layoutGeometry": "strong",
+    "rhythmContinuity": "acceptable",
+    "imageryAssets": "strong",
+    "colorPolish": "strong",
+    "mobileExperience": "strong"
+  },
+  "findings": [],
+  "originalComparison": {
+    "hasOriginal": true,
+    "originalFindings": [
+      "Primeira dobra desktop do site oficial com cabeçalho institucional, logotipo CB&F e chamada \"Especializado na condução global de demandas judiciais com elevado nível de complexidade.\"",
+      "Página completa desktop com seção Quem Somos detalhando mais de 30 anos de fundação e atuação no STF/STJ, grade de advogados e rodapé com endereços de Brasília e RJ.",
+      "Primeira dobra móvel em viewport 390x844 com menu recolhido e mensagem de abertura.",
+      "Página móvel completa com empilhamento vertical das seções e fotos da equipe."
+    ],
+    "improvements": [
+      "Clareza tipográfica ampliada em relação ao original.",
+      "Primeira dobra com proposta de valor direta e CTAs em alto contraste.",
+      "Eliminação de layouts quebrados e inconsistências mobile do site original.",
+      "Preservação rigorosa dos logos institucionais e fotografias legítimas."
+    ],
+    "preservedAssets": [
+      "Logotipo oficial Caputo Bastos & Fruet e monograma CB&F Advogados",
+      "Acervo autêntico de fotos em alta resolução da sede no Lago Sul (_MG_7404, _MG_7292, _MG_7384)",
+      "Retratos reais dos sócios Carlos Eduardo Caputo Bastos, Cláudio Bonato Fruet e equipe",
+      "Endereços oficiais da sede em Brasília (Lago Sul) e filial no Rio de Janeiro (Leblon)"
+    ],
+    "regressions": []
+  },
+  "limitations": [],
+  "auditedAt": "2026-11-09T14:39:01.370Z",
+  "auditedBy": "visual-auditor-agent-2c"
+}

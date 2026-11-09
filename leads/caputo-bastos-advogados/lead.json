@@ -1,0 +1,195 @@
+{
+  "slug": "caputo-bastos-advogados",
+  "name": "Caputo Bastos & Fruet Advogados",
+  "url": "https://caputobastos.adv.br/",
+  "niche": "Direito Empresarial e Tribunais Superiores",
+  "searchContext": {
+    "city": "Brasília",
+    "state": "DF"
+  },
+  "city": "",
+  "state": "",
+  "scores": {
+    "opportunity": 9.1
+  },
+  "main_gap": "Banca fundada em 1988 com atuação de alta complexidade em STF, STJ, TSE, TRF-1 e categoria Band 1 no Chambers Latin America. Presença com sede ampla no Lago Sul em Brasília e filial corporativa no Leblon no Rio de Janeiro. Mensagem de abertura focada na condução global de demandas judiciais com elevado nível de complexidade.",
+  "business": {
+    "name": "Caputo Bastos & Fruet Advogados",
+    "niche": "Direito Empresarial e Tribunais Superiores",
+    "city": "",
+    "state": "",
+    "phone": "+55 (61) 2105-7000",
+    "whatsapp": "+55 (61) 2105-7000",
+    "address": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul",
+    "website": "https://caputobastos.adv.br/"
+  },
+  "facts": [
+    {
+      "id": "company-name",
+      "kind": "name",
+      "entityId": "company",
+      "value": "Caputo Bastos & Fruet Advogados",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Desenvolvido por neexu &middot; &copy; Caputo Bastos & Fruet Advogados"
+        }
+      ]
+    },
+    {
+      "id": "tagline-hero",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Especializado na condução global de demandas judiciais com elevado nível de complexidade.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Especializado na condução global de demandas judiciais com elevado nível de complexidade."
+        }
+      ]
+    },
+    {
+      "id": "foundation-history",
+      "kind": "identity",
+      "entityId": "company",
+      "value": "Fundado em 1988 em Brasília, o escritório carrega em sua história a atuação precípua no contencioso estratégico no âmbito dos tribunais superiores, em especial o Supremo Tribunal Federal (STF) , o Superior Tribunal de Justiça (STJ) e o Tribunal Superior Eleitoral (TSE) . A banca representa, ainda, clientes perante o Tribunal Regional Federal da 1ª Região (TRF-1) .",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(2)",
+          "quote": "Fundado em 1988 em Brasília, o escritório carrega em sua história a atuação precípua no contencioso estratégico no âmbito dos tribunais superiores, em especial o Supremo Tribunal Federal (STF) , o Superior Tribunal de Justiça (STJ) e o Tribunal Superior Eleitoral (TSE) . A banca representa, ainda, clientes perante o Tribunal Regional Federal da 1ª Região (TRF-1) ."
+        }
+      ]
+    },
+    {
+      "id": "address-sede",
+      "kind": "address",
+      "entityId": "sede-brasilia",
+      "value": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > address:nth-of-type(1)",
+          "quote": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul"
+        }
+      ]
+    },
+    {
+      "id": "address-rj",
+      "kind": "address",
+      "entityId": "filial-rj",
+      "value": "Av. Ataulfo de Paiva 1351, 301 22440-034 Leblon",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > address:nth-of-type(2)",
+          "quote": "Av. Ataulfo de Paiva 1351, 301 22440-034 Leblon"
+        }
+      ]
+    },
+    {
+      "id": "phone-sede",
+      "kind": "phone",
+      "entityId": "sede-brasilia",
+      "value": "+55 (61) 2105-7000",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "+55 (61) 2105-7000"
+        }
+      ]
+    },
+    {
+      "id": "email-contact",
+      "kind": "email",
+      "entityId": "sede-brasilia",
+      "value": "advocacia.cbef@caputobastos.adv.br",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(2)",
+          "quote": "advocacia.cbef@caputobastos.adv.br"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "sede-brasilia",
+      "facts": [
+        {
+          "id": "address-sede",
+          "kind": "address",
+          "entityId": "sede-brasilia",
+          "value": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul",
+          "status": "verified",
+          "evidence": [
+            {
+              "pageId": "page-1",
+              "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > address:nth-of-type(1)",
+              "quote": "SHIS QL 12 Conjunto 11 Casa 11 71630-315 Lago Sul"
+            }
+          ]
+        },
+        {
+          "id": "phone-sede",
+          "kind": "phone",
+          "entityId": "sede-brasilia",
+          "value": "+55 (61) 2105-7000",
+          "status": "verified",
+          "evidence": [
+            {
+              "pageId": "page-1",
+              "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+              "quote": "+55 (61) 2105-7000"
+            }
+          ]
+        },
+        {
+          "id": "email-contact",
+          "kind": "email",
+          "entityId": "sede-brasilia",
+          "value": "advocacia.cbef@caputobastos.adv.br",
+          "status": "verified",
+          "evidence": [
+            {
+              "pageId": "page-1",
+              "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(2)",
+              "quote": "advocacia.cbef@caputobastos.adv.br"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filial-rj",
+      "facts": [
+        {
+          "id": "address-rj",
+          "kind": "address",
+          "entityId": "filial-rj",
+          "value": "Av. Ataulfo de Paiva 1351, 301 22440-034 Leblon",
+          "status": "verified",
+          "evidence": [
+            {
+              "pageId": "page-1",
+              "selector": "html:nth-of-type(1) > body:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > address:nth-of-type(2)",
+              "quote": "Av. Ataulfo de Paiva 1351, 301 22440-034 Leblon"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "factualStatus": "REVIEWED"
+}

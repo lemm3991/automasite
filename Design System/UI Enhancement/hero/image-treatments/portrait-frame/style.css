@@ -1,0 +1,3 @@
+.ue-scope .ue-portrait-frame { margin: 0; padding: var(--ue-space-xs); border: var(--ue-line-width) solid var(--ue-rule); border-radius: var(--ue-radius-lg); }
+.ue-scope .ue-portrait-frame img { inline-size: 100%; block-size: auto; display: block; border-radius: var(--ue-radius-md); }
+.ue-scope .ue-portrait-frame figcaption { padding: var(--ue-space-sm); font-size: var(--ue-type-label); }

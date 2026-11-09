@@ -1,0 +1,2 @@
+.ue-scope .ue-anchor-offset { scroll-margin-block-start: var(--ue-space-section); }
+.ue-scope .ue-anchor-offset:target { outline: var(--ue-line-width) solid var(--ue-accent); outline-offset: var(--ue-focus-offset); }

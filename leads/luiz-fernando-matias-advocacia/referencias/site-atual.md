@@ -1,0 +1,31 @@
+# SITE ATUAL — Luiz Fernando Matias Advocacia
+
+Fonte: site oficial; transcrições vinculadas ao HTML em source-evidence.json.
+
+## Fatos liberados
+- [company-name] name (company): Luiz Fernando Matias Advocacia [verified]
+- [lawyer-name] identity (company): Luiz Fernando Iladi Matias [verified]
+- [tagline-hero] identity (company): Respeito. Resultados. Humanizado [verified]
+- [oab-registration] identity (company): OAB&#x2F;SC 57.323 [verified]
+- [phone-contact] phone (company): 48 98809-4141 [verified]
+- [email-contact] email (company): luiz.fermatias@hotmail.com [verified]
+- [consulting-promise] service (company): Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo. [verified]
+- [practice-areas] service (company): - Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis [verified]
+
+## Fontes e arquitetura
+
+### https://luizfermatias.wixsite.com/advocacia
+- Luiz Fernando Iladi Matias Advocacia — html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)
+- Serviços — html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)
+- Áreas de atuação — html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h3:nth-of-type(1)
+- Entre em contato — html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)
+- Entre em contato com Luiz Fernando Iladi Matias Advogado — html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > h2:nth-of-type(1)
+
+Início | Luiz Fernando Matias Advocacia top of page Este site foi criado no Wix. Crie o seu hoje. Começar Luiz Fernando Matias Advocacia Contato Início Entre em contato Mais Use tab to navigate through the menu items. 48 98809-4141 Luiz Fernando Iladi Matias Advocacia Respeito. Resultados. Humanizado OAB&#x2F;SC 57.323 Início: Bem-vindo Serviços Sua parceria estratégica Áreas de atuação Consultoria especializada Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo. Áreas de atuação: - Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis Entre em contato Início: Serviços Entre em contato ​ luiz.fermatias@hotmail.com 48 98809-4141 Nome Email Assunto Mensagem Telefone Enviar Obrigado(a)! Início: Entre em contato Entre em contato com Luiz Fernando Iladi Matias Advogado Visite nossas redes sociais Início: Depoimento ©2022 por Luiz Fernando Matias Advocacia. Orgulhosamente criado com Wix.com bottom of page
+
+## Avaliação operacional
+- Acessibilidade e Atendimento Humanizado: 9.5/10; peso 0.35. Proposta clara de suporte contínuo em todas as etapas do processo com canal direto via WhatsApp e e-mail. Motivo: Clientes de causas familiares, previdenciárias e cíveis demandam atenção próxima, comunicação compreensível e empatia.
+- Autoridade e Regularidade Profissional: 9/10; peso 0.35. Inscrição regular OAB/SC 57.323, histórico acadêmico pela UNESC (2014-2019) e experiência parlamentar na ALESC. Motivo: Garante respaldo ético e segurança jurídica indispensável para clientes em disputas contratuais e patrimoniais.
+- Especialização e Amplitude em Demandas Relevantes: 8.8/10; peso 0.3. Atuação consolidada em Direito Cível, Trabalhista, Previdenciário, Extrajudicial (Divórcios e Inventários) e Regularização de Imóveis. Motivo: Cobre o espectro essencial de necessidades jurídicas da comunidade local e regional.
+
+Oportunidade: 9.1/10.

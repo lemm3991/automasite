@@ -1,0 +1,3 @@
+.ue-scope .ue-line-arrival { block-size: var(--ue-line-width); inline-size: 100%; background: var(--ue-accent); transform-origin: left; }
+@media (prefers-reduced-motion: no-preference) { .ue-scope .ue-line-arrival { animation: ue-line-arrival var(--ue-duration-reveal) var(--ue-ease-out) both; } }
+@keyframes ue-line-arrival { from { transform: scaleX(.15); } to { transform: scaleX(1); } }
