@@ -1371,6 +1371,244 @@ const whatsappUrl =
       }
 
       /* ==========================================================================
+         SOLUÇÕES — SCROLL-PINNED SHOWCASE (.lfm-areas-section)
+         ========================================================================== */
+      .lfm-areas-section {
+        position: relative;
+        padding-top: clamp(8px, 1.8vh, 18px);
+        padding-bottom: clamp(20px, 3vh, 36px);
+        min-height: calc(100vh - 68px);
+        min-height: calc(100svh - 68px);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        overflow: hidden;
+      }
+      .lfm-areas-section .ds-section-head {
+        margin-bottom: clamp(12px, 2vh, 22px);
+      }
+      .lfm-areas-grid {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+        gap: clamp(28px, 4vw, 56px);
+        align-items: center;
+      }
+      .lfm-area-media-box {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        border-radius: 14px;
+        overflow: hidden;
+        background: #161513;
+        border: 1px solid var(--hair-ink);
+        box-shadow: 0 24px 48px rgba(22, 21, 19, 0.12);
+      }
+      .lfm-area-slide-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        opacity: 0;
+        transform: scale(1.06);
+        transition:
+          opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+          transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        pointer-events: none;
+        z-index: 1;
+      }
+      .lfm-area-slide-img.is-active {
+        opacity: 1;
+        transform: scale(1);
+        z-index: 2;
+      }
+      .lfm-area-slide-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+        display: block;
+      }
+      .lfm-area-slide-img::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          transparent 55%,
+          rgba(22, 21, 19, 0.65) 100%
+        );
+        pointer-events: none;
+      }
+      .lfm-area-stage {
+        display: grid;
+        gap: 16px;
+      }
+      .lfm-area-panels {
+        display: grid;
+        position: relative;
+      }
+      .lfm-area-panel {
+        grid-area: 1 / 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 14px;
+        opacity: 0;
+        transform: translateY(22px);
+        transition:
+          opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+          transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+        pointer-events: none;
+        visibility: hidden;
+      }
+      .lfm-area-panel.is-prev {
+        transform: translateY(-22px);
+      }
+      .lfm-area-panel.is-active {
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+        visibility: visible;
+      }
+      .lfm-area-panel h3 {
+        font-family: var(--arch);
+        font-weight: 800;
+        font-size: clamp(26px, 2.8vw, 36px);
+        line-height: 1.15;
+        letter-spacing: -0.025em;
+        color: var(--ink);
+        margin: 0;
+      }
+      .lfm-area-panel p {
+        font-family: var(--lfm-sans);
+        font-size: 17px;
+        color: var(--lfm-muted);
+        line-height: 1.62;
+        margin: 0;
+        max-width: 58ch;
+      }
+      .lfm-area-panel .lfm-solucao-items {
+        list-style: none;
+        display: grid;
+        gap: 8px;
+        margin: 4px 0 8px;
+        padding: 0;
+      }
+      .lfm-area-panel .lfm-solucao-items li {
+        font-family: var(--lfm-sans);
+        font-size: 15.5px;
+        color: var(--ink);
+        padding-left: 20px;
+        position: relative;
+        line-height: 1.45;
+      }
+      .lfm-area-panel .lfm-solucao-items li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.55em;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--verm);
+      }
+
+      @media (max-width: 960px) {
+        .lfm-areas-section {
+          padding: 24px 0 0;
+          min-height: auto;
+          overflow: visible;
+        }
+        .lfm-areas-section .lfm-wrap {
+          width: 100%;
+          max-width: 100%;
+        }
+        .lfm-areas-section .ds-section-head {
+          padding-inline: clamp(16px, 4.5vw, 24px);
+          margin-bottom: 16px;
+          gap: 4px;
+        }
+        .lfm-areas-section .ds-section-head h2 {
+          font-size: clamp(19px, 4.8vw, 24px);
+          line-height: 1.15;
+        }
+        .lfm-areas-section .ds-section-head p {
+          display: none;
+        }
+        .lfm-areas-grid {
+          grid-template-columns: 1fr;
+          gap: 12px;
+          width: 100%;
+          background: var(--ds-paper);
+          min-height: calc(100svh - 60px);
+          display: flex;
+          flex-direction: column;
+        }
+        .lfm-area-media-box {
+          width: 100%;
+          max-width: 100%;
+          aspect-ratio: 18 / 10;
+          margin: 0;
+          border-radius: 0;
+          border: none;
+          box-shadow: 0 10px 24px rgba(22, 21, 19, 0.08);
+          flex-shrink: 0;
+        }
+        .lfm-area-stage {
+          gap: 4px;
+          padding-inline: clamp(16px, 4.5vw, 24px);
+          padding-top: 4px;
+          padding-bottom: 20px;
+          flex: 1;
+        }
+        .lfm-area-panel {
+          justify-content: flex-start;
+          padding-top: 0;
+          gap: 6px;
+        }
+        .lfm-area-panel h3 {
+          font-size: clamp(16.5px, 4.2vw, 20px);
+          line-height: 1.15;
+          margin: 0;
+        }
+        .lfm-area-panel p {
+          font-size: 13px;
+          line-height: 1.38;
+          margin: 0;
+        }
+        .lfm-area-panel .lfm-solucao-items {
+          gap: 4px;
+          margin: 2px 0 0;
+        }
+        .lfm-area-panel .lfm-solucao-items li {
+          font-size: 12.2px;
+          line-height: 1.3;
+          padding-left: 14px;
+        }
+        .lfm-area-panel .lfm-solucao-items li::before {
+          width: 5px;
+          height: 5px;
+          top: 0.45em;
+        }
+      }
+        .lfm-area-panel .lfm-solucao-items li::before {
+          width: 5px;
+          height: 5px;
+          top: 0.45em;
+        }
+        .lfm-area-panel-footer {
+          padding-top: 2px;
+        }
+        .lfm-area-go {
+          font-size: 10.5px;
+          padding: 7px 14px;
+        }
+      }
+
+      /* ==========================================================================
          SOLUÇÕES (.lic-row + .frame)
          ========================================================================== */
       .lfm-solucoes-layout {
@@ -2284,7 +2522,7 @@ const whatsappUrl =
     </aside>
 
     <!-- 03. SOLUÇÕES -->
-    <section id="solucoes" class="ds-section is-paper">
+    <section id="solucoes" class="ds-section is-paper lfm-areas-section">
       <div
         class="ds-bg-red-beam"
         style="right:-140px; top:40px;"
@@ -2303,29 +2541,48 @@ const whatsappUrl =
           </p>
         </div>
 
-        <div class="lfm-solucoes-layout">
-          <figure class="frame lfm-animate-card" style="height:460px;">
-            <img
-              src="/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg"
-              alt="Estratégia jurídica moderna para decisões seguras"
-              width="1600"
-              height="1067"
-              loading="lazy"
-            />
-            <span class="num">OAB/SC 57.323</span>
-            <figcaption class="cap">
-              <strong style="display:block;font-size:15px;margin-bottom:4px;">
-                Advocacia Cível, Trabalhista e Extrajudicial
-              </strong>
-              Atendimento técnico, moderno e transparente para resolver
-              conflitos ou estruturar decisões patrimoniais com segurança.
-            </figcaption>
-          </figure>
+        <div class="lfm-areas-grid">
+          <div class="lfm-area-media-box">
+            <figure class="lfm-area-slide-img is-active">
+              <img
+                src="/assets/clients/luiz-fernando-matias/area-5-imoveis-publico.jpg"
+                alt="Direito Civil, Contratos e Consumidor"
+                loading="eager"
+              />
+            </figure>
+            <figure class="lfm-area-slide-img">
+              <img
+                src="/assets/clients/luiz-fernando-matias/area-2-trabalhista.jpg"
+                alt="Direito Trabalhista"
+                loading="eager"
+              />
+            </figure>
+            <figure class="lfm-area-slide-img">
+              <img
+                src="/assets/clients/luiz-fernando-matias/area-3-previdenciario.jpg"
+                alt="Direito Previdenciário"
+                loading="eager"
+              />
+            </figure>
+            <figure class="lfm-area-slide-img">
+              <img
+                src="/assets/clients/luiz-fernando-matias/area-4-extrajudicial.jpg"
+                alt="Extrajudicial: Divórcios e Inventários"
+                loading="eager"
+              />
+            </figure>
+            <figure class="lfm-area-slide-img">
+              <img
+                src="/assets/clients/luiz-fernando-matias/area-1-civil.jpg"
+                alt="Regularização de Imóveis e Direito Público"
+                loading="eager"
+              />
+            </figure>
+          </div>
 
-          <div>
-            <article class="lic-row lfm-animate-card">
-              <span class="idx">01</span>
-              <div>
+          <div class="lfm-area-stage">
+            <div class="lfm-area-panels">
+              <article class="lfm-area-panel is-active">
                 <h3>Direito Civil, Contratos e Consumidor</h3>
                 <p>
                   Atuação em conflitos contratuais, indenizações, relações de
@@ -2341,16 +2598,16 @@ const whatsappUrl =
                   <li>
                     Defesa em demandas do consumidor e disputas patrimoniais
                   </li>
+                  <li>
+                    Ações de cobrança, execução de dívidas e recuperação de créditos
+                  </li>
+                  <li>
+                    Defesa em casos de negativação indevida, cobranças abusivas e descumprimento contratual
+                  </li>
                 </ul>
-              </div>
-              <a href="#contato" class="go">
-                Consultar <i>→</i>
-              </a>
-            </article>
+              </article>
 
-            <article class="lic-row lfm-animate-card">
-              <span class="idx">02</span>
-              <div>
+              <article class="lfm-area-panel">
                 <h3>Direito Trabalhista</h3>
                 <p>
                   Orientação técnica para garantir o cumprimento integral dos
@@ -2362,16 +2619,16 @@ const whatsappUrl =
                   </li>
                   <li>Reconhecimento de vínculo e adicionais devidos</li>
                   <li>Acompanhamento completo em audiências e negociações</li>
+                  <li>
+                    Defesa em ações trabalhistas e orientação preventiva para empregadores
+                  </li>
+                  <li>
+                    Ações relacionadas a assédio moral, acidentes de trabalho e estabilidade no emprego
+                  </li>
                 </ul>
-              </div>
-              <a href="#contato" class="go">
-                Consultar <i>→</i>
-              </a>
-            </article>
+              </article>
 
-            <article class="lic-row lfm-animate-card">
-              <span class="idx">03</span>
-              <div>
+              <article class="lfm-area-panel">
                 <h3>Direito Previdenciário</h3>
                 <p>
                   Análise de histórico contributivo e planejamento ou recurso
@@ -2385,16 +2642,16 @@ const whatsappUrl =
                   <li>
                     Recursos administrativos e ações contra indeferimentos
                   </li>
+                  <li>
+                    Planejamento previdenciário e revisão de benefícios concedidos pelo INSS
+                  </li>
+                  <li>
+                    Reconhecimento e averbação de tempo de contribuição e períodos especiais
+                  </li>
                 </ul>
-              </div>
-              <a href="#contato" class="go">
-                Consultar <i>→</i>
-              </a>
-            </article>
+              </article>
 
-            <article class="lic-row lfm-animate-card">
-              <span class="idx">04</span>
-              <div>
+              <article class="lfm-area-panel">
                 <h3>Extrajudicial: Divórcios e Inventários</h3>
                 <p>
                   Soluções consensuais e céleres em cartório sempre que
@@ -2409,16 +2666,16 @@ const whatsappUrl =
                     Inventário e partilha extrajudicial ou judicial de bens
                   </li>
                   <li>Mediação jurídica para redução de desgaste familiar</li>
+                  <li>
+                    Elaboração de acordos sobre guarda, pensão alimentícia e convivência familiar
+                  </li>
+                  <li>
+                    Planejamento sucessório, testamentos e formalização de partilhas amigáveis
+                  </li>
                 </ul>
-              </div>
-              <a href="#contato" class="go">
-                Consultar <i>→</i>
-              </a>
-            </article>
+              </article>
 
-            <article class="lic-row lfm-animate-card">
-              <span class="idx">05</span>
-              <div>
+              <article class="lfm-area-panel">
                 <h3>
                   Regularização de Imóveis &amp; Direito Público / Eleitoral
                 </h3>
@@ -2440,12 +2697,15 @@ const whatsappUrl =
                     Atuação contenciosa registrada em demandas de Direito
                     Público (TJSC) e Direito Eleitoral (TRE-SC)
                   </li>
+                  <li>
+                    Regularização de propriedades rurais e urbanas, desmembramentos e unificação de terrenos
+                  </li>
+                  <li>
+                    Assessoria jurídica em processos administrativos, questões eleitorais e demandas envolvendo órgãos públicos
+                  </li>
                 </ul>
-              </div>
-              <a href="#contato" class="go">
-                Consultar <i>→</i>
-              </a>
-            </article>
+              </article>
+            </div>
           </div>
         </div>
       </div>
@@ -3260,6 +3520,103 @@ const whatsappUrl =
               if (e2) e2.style.transform = `translate3d(${r2}%,0,0)`;
             });
           }
+        }
+
+        /* 6.5. Áreas de Atuação — Scroll Pin + Troca das 5 Áreas (Desktop & Mobile) */
+        const areasSection = document.getElementById("solucoes");
+        if (areasSection && window.gsap && window.ScrollTrigger) {
+          gsap.registerPlugin(ScrollTrigger);
+
+          const areasGrid = areasSection.querySelector(".lfm-areas-grid");
+          const areaImgs = Array.from(
+            areasSection.querySelectorAll(".lfm-area-slide-img"),
+          );
+          const areaPanels = Array.from(
+            areasSection.querySelectorAll(".lfm-area-panel"),
+          );
+
+          let currentAreaIdx = 0;
+
+          const setActiveArea = (nextIdx) => {
+            if (nextIdx === currentAreaIdx) return;
+            const goingForward = nextIdx > currentAreaIdx;
+
+            areaImgs.forEach((img, i) => {
+              img.classList.toggle("is-active", i === nextIdx);
+            });
+
+            areaPanels.forEach((panel, i) => {
+              panel.classList.remove("is-active", "is-prev");
+              if (i === nextIdx) {
+                panel.classList.add("is-active");
+              } else if (
+                i < nextIdx ||
+                (goingForward && i === currentAreaIdx)
+              ) {
+                panel.classList.add("is-prev");
+              }
+            });
+
+            currentAreaIdx = nextIdx;
+          };
+
+          if (typeof ScrollTrigger.matchMedia === "function") {
+            ScrollTrigger.matchMedia({
+              // Desktop (> 960px): dobra para quando '02 / Áreas de Atuação' chega próximo ao header
+              "(min-width: 961px)": function () {
+                const trigger = ScrollTrigger.create({
+                  trigger: areasSection,
+                  pin: areasSection,
+                  start: () => `top ${header ? header.offsetHeight : 68}px`,
+                  end: () => `+=${Math.round(window.innerHeight * 3.4)}`,
+                  pinSpacing: true,
+                  anticipatePin: 1,
+                  invalidateOnRefresh: true,
+                  onUpdate: (self) => {
+                    const idx = Math.min(4, Math.floor(self.progress * 5));
+                    setActiveArea(idx);
+                  },
+                });
+                return () => trigger.kill();
+              },
+              // Mobile (<= 960px): dobra para quando a imagem (lfm-areas-grid) chega ao topo/header
+              "(max-width: 960px)": function () {
+                const targetEl = areasGrid || areasSection;
+                const trigger = ScrollTrigger.create({
+                  trigger: targetEl,
+                  pin: targetEl,
+                  start: () => `top ${header ? header.offsetHeight : 56}px`,
+                  end: () => `+=${Math.round(window.innerHeight * 3.2)}`,
+                  pinSpacing: true,
+                  anticipatePin: 1,
+                  invalidateOnRefresh: true,
+                  onUpdate: (self) => {
+                    const idx = Math.min(4, Math.floor(self.progress * 5));
+                    setActiveArea(idx);
+                  },
+                });
+                return () => trigger.kill();
+              },
+            });
+          } else {
+            const isMobile = window.innerWidth <= 960;
+            const targetEl = isMobile && areasGrid ? areasGrid : areasSection;
+            ScrollTrigger.create({
+              trigger: targetEl,
+              pin: targetEl,
+              start: () => `top ${header ? header.offsetHeight : isMobile ? 56 : 68}px`,
+              end: () => `+=${Math.round(window.innerHeight * 3.2)}`,
+              pinSpacing: true,
+              anticipatePin: 1,
+              invalidateOnRefresh: true,
+              onUpdate: (self) => {
+                const idx = Math.min(4, Math.floor(self.progress * 5));
+                setActiveArea(idx);
+              },
+            });
+          }
+
+          window.addEventListener("load", () => ScrollTrigger.refresh());
         }
 
         /* 7. FAQ Accordion (Single-expand) */
