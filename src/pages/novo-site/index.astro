@@ -954,21 +954,15 @@ const whatsappUrl =
         display: flex;
         align-items: center;
         gap: 10px;
-        font-size: 0.78rem;
         color: var(--lfm-navy-deep);
         white-space: nowrap;
         animation: lfmFloatBadge 3.8s ease-in-out infinite;
       }
-      .lfm-hero-float-badge strong {
-        display: block;
-        font-size: 0.84rem;
-        color: var(--lfm-burgundy);
-        font-family: var(--arch);
-      }
       .lfm-hero-float-badge span {
         display: block;
-        font-size: 0.76rem;
-        color: var(--lfm-muted);
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--lfm-navy-deep);
         font-family: var(--lfm-sans);
       }
       @keyframes lfmFloatBadge {
@@ -1287,58 +1281,93 @@ const whatsappUrl =
       }
 
       /* ==========================================================================
-         PARALLAX INTERLUDE (.lfm-parallax-band)
+         PARALLAX INTERLUDE (.lfm-parallax-band) - Imagem Fixa & Imóvel
          ========================================================================== */
       .lfm-parallax-band {
         position: relative;
         min-height: 440px;
         display: flex;
         align-items: center;
-        overflow: hidden;
-        background: var(--ink);
+        clip-path: inset(0);
+        -webkit-clip-path: inset(0);
+        background: #0f0e0d;
         color: var(--bone);
+        border-top: 1px solid var(--hair-ink);
         border-bottom: 1px solid var(--hair-ink);
+        overflow: hidden;
       }
       .lfm-parallax-media {
-        position: absolute;
-        inset: -14% 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
         z-index: 0;
-        transform: translate3d(0, var(--band-parallax, 0px), 0);
-        will-change: transform;
+        pointer-events: none;
       }
       .lfm-parallax-media img {
         width: 100%;
         height: 100%;
         object-fit: cover;
-        filter: grayscale(0.75) contrast(1.08) brightness(0.45);
+        object-position: center center;
+        filter: grayscale(0.55) contrast(1.1) brightness(0.4);
       }
       .lfm-parallax-overlay {
-        position: absolute;
-        inset: 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
         z-index: 1;
+        pointer-events: none;
         background: linear-gradient(
           90deg,
-          rgba(22, 21, 19, 0.88) 0%,
-          rgba(22, 21, 19, 0.58) 65%,
-          rgba(142, 33, 36, 0.38) 100%
+          rgba(15, 14, 13, 0.92) 0%,
+          rgba(15, 14, 13, 0.72) 55%,
+          rgba(142, 33, 36, 0.35) 100%
         );
       }
       .lfm-parallax-content {
         position: relative;
         z-index: 2;
+        width: min(1240px, calc(100% - 48px));
+        margin-inline: auto;
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
-        gap: 28px;
-        padding: 64px 0;
+        gap: 32px;
+        padding: 72px 0;
+      }
+      .lfm-parallax-quote {
+        flex: 1 1 540px;
+        max-width: 680px;
+        text-align: left;
       }
       .lfm-parallax-quote blockquote {
         font-family: var(--lfm-serif);
-        font-size: clamp(22px, 3vw, 36px);
-        line-height: 1.25;
-        max-width: 28ch;
-        margin-top: 14px;
+        font-size: clamp(24px, 2.8vw, 38px);
+        line-height: 1.28;
+        color: #ffffff;
+        margin: 0;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.5);
+      }
+      .lfm-parallax-action {
+        flex-shrink: 0;
+      }
+      .lfm-desktop-br {
+        display: inline;
+      }
+      @media (max-width: 768px) {
+        .lfm-parallax-content {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 28px;
+          padding: 56px 0;
+        }
+        .lfm-desktop-br {
+          display: none;
+        }
       }
 
       /* ==========================================================================
@@ -2079,7 +2108,6 @@ const whatsappUrl =
 
       <div class="lfm-hero-float-badge" aria-hidden="true">
         <div>
-          <strong>OAB/SC 57.323</strong>
           <span>Atendimento direto com o advogado titular</span>
         </div>
       </div>
@@ -2240,20 +2268,18 @@ const whatsappUrl =
       <div class="lfm-parallax-overlay" aria-hidden="true"></div>
       <div class="lfm-wrap lfm-parallax-content">
         <div class="lfm-parallax-quote lfm-animate-card">
-          <span
-            class="ds-badge red"
-            style="background:rgba(212,61,23,0.22);color:#fff;border-color:rgba(255,122,89,0.5);"
-          >
-            Compromisso Jurídico · OAB/SC 57.323
-          </span>
           <blockquote>
-            “Decisões jurídicas exigem informações corretas e acompanhamento em
-            todas as etapas do processo.”
+            “Decisões jurídicas exigem<br class="lfm-desktop-br" />
+            informações corretas e<br class="lfm-desktop-br" />
+            acompanhamento em todas<br class="lfm-desktop-br" />
+            as etapas do processo.”
           </blockquote>
         </div>
-        <a class="shiny-cta" href="#contato">
-          <span>Solicitar orientação →</span>
-        </a>
+        <div class="lfm-parallax-action lfm-animate-card">
+          <a class="shiny-cta" href="#contato">
+            <span>Solicitar orientação →</span>
+          </a>
+        </div>
       </div>
     </aside>
 
@@ -2451,10 +2477,8 @@ const whatsappUrl =
                 height="819"
                 loading="lazy"
               />
-              <span class="num">TITULAR</span>
               <figcaption class="cap">
-                Dr. Luiz Fernando Iladi Matias — Advogado titular (OAB/SC
-                57.323) com atuação em Forquilhinha e Sul de Santa Catarina.
+                Dr. Luiz Fernando Iladi Matias — Advogado titular com atuação em Forquilhinha e Sul de Santa Catarina.
               </figcaption>
             </figure>
 
@@ -2791,9 +2815,7 @@ const whatsappUrl =
             </h2>
           </div>
           <p>
-            Escolha o canal mais prático para conversar diretamente com o Dr.
-            Luiz Fernando Iladi Matias (OAB/SC 57.323): atendimento imediato via
-            WhatsApp ou envio de resumo pelo formulário.
+            Escolha o canal mais prático para conversar diretamente com o Dr. Luiz Fernando Iladi Matias: atendimento imediato via WhatsApp ou envio de resumo pelo formulário.
           </p>
         </div>
 
@@ -2954,12 +2976,6 @@ const whatsappUrl =
         §
       </span>
       <div class="lfm-wrap" style="position:relative;z-index:2;">
-        <span
-          class="mono"
-          style="color:var(--verm);display:block;margin-bottom:14px;"
-        >
-          LUIZ FERNANDO ILADI MATIAS · OAB/SC 57.323
-        </span>
         <div class="foot-mark" data-ds-footmark>
           <span class="fch">L</span>
           <span class="fch">U</span>
@@ -3029,7 +3045,7 @@ const whatsappUrl =
             gsap.to(veil, {
               yPercent: -100,
               duration: 0.85,
-              delay: 0.2,
+              delay: 1.5,
               ease: "power3.inOut",
               onComplete: () => {
                 veil.style.display = "none";
@@ -3246,14 +3262,28 @@ const whatsappUrl =
           }
         }
 
-        /* 7. FAQ Accordion */
-        document.querySelectorAll(".ds-faq-trigger").forEach((btn) => {
+        /* 7. FAQ Accordion (Single-expand) */
+        const faqTriggers = document.querySelectorAll(".ds-faq-trigger");
+        faqTriggers.forEach((btn) => {
           btn.addEventListener("click", () => {
             const content = btn.nextElementSibling;
             const icon = btn.querySelector(".accordion-icon");
-            const open = content.classList.toggle("open");
-            icon?.classList.toggle("open", open);
-            btn.setAttribute("aria-expanded", open ? "true" : "false");
+            const isCurrentlyOpen = content.classList.contains("open");
+
+            faqTriggers.forEach((otherBtn) => {
+              if (otherBtn !== btn) {
+                const otherContent = otherBtn.nextElementSibling;
+                const otherIcon = otherBtn.querySelector(".accordion-icon");
+                otherContent?.classList.remove("open");
+                otherIcon?.classList.remove("open");
+                otherBtn.setAttribute("aria-expanded", "false");
+              }
+            });
+
+            const nextState = !isCurrentlyOpen;
+            content.classList.toggle("open", nextState);
+            icon?.classList.toggle("open", nextState);
+            btn.setAttribute("aria-expanded", nextState ? "true" : "false");
           });
         });
 
