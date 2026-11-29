@@ -1,0 +1,20 @@
+{
+  "mobile": {
+    "hasHorizontalOverflow": false,
+    "scrollWidth": 320,
+    "clientWidth": 320
+  },
+  "form": {
+    "exists": true,
+    "id": "comp-kz2nwtlm",
+    "isVisible": true,
+    "reason": "FORM_VISIBLE",
+    "rect": {
+      "top": 2473.453125,
+      "left": 86.25,
+      "width": 460,
+      "height": 599
+    }
+  },
+  "capturedAt": "2026-11-25T15:55:57.263Z"
+}

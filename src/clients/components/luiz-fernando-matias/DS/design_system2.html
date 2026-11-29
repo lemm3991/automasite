@@ -1,0 +1,2342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Design System 2.0 — AuraGen × Grotesk Zero × Luiz Fernando Matias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<style>
+/* ==========================================================================
+   DESIGN SYSTEM 2.0 — WHITE-FIRST EDITORIAL KINETIC + RED SIGNATURE
+   Combines:
+   - AuraGen: .gradient-blur, .shiny-cta, .card-glow, .glow-bg, .nav-link,
+              .animate-fade-in-up, .accordion-item/.accordion-content,
+              .mobile-menu, .ds-group/.ds-type/.ds-sw/.ds-spec/.ds-icons
+   - Grotesk Zero: --bone, --ink, --verm, --hair-ink, --ease, .cursor,
+                   body::after grain, .reg-cross, .reg-v, .reg-h, .hero-title,
+                   .ribbons/.ribbon, .tester/#testerLine/.presets, .glyphs/.glyph,
+                   .lic-row, .foot-mark/.fch, .reveal
+   - Luiz Fernando Matias: --lfm-burgundy, --lfm-navy, --lfm-paper, .lfm-header,
+                   .lfm-scroll-progress, .lfm-hero, .lfm-hero-ambient-grid,
+                   .lfm-signature-bar, .lfm-pillar-chip, .lfm-hero-figure,
+                   .lfm-marquee-band, .lfm-situacao-card, .lfm-animate-card
+   ========================================================================== */
+
+@property --gradient-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+@property --gradient-angle-offset { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+@property --gradient-percent { syntax: "<percentage>"; initial-value: 20%; inherits: false; }
+@property --gradient-shine { syntax: "<color>"; initial-value: #ff5c39; inherits: false; }
+
+:root {
+  /* Core Surfaces (White-First Editorial) */
+  --ds-white: #ffffff;
+  --lfm-paper: #faf8f6;
+  --bone: #f4f1ea;
+  --lfm-surface: #ffffff;
+  --lfm-surface-warm: #f3efeb;
+  --ink: #161513;
+  --lfm-ink: #1b1918;
+  --lfm-navy: #1e2c44;
+  --lfm-navy-deep: #141e30;
+  --lfm-muted: #57514e;
+  --ds-slate: #64748b;
+
+  /* Signature Red Spectrum (Vermilion + Crimson + Burgundy) */
+  --verm: #d43d17;
+  --ds-red: #dc2626;
+  --ds-red-bright: #ef4444;
+  --lfm-burgundy: #8e2124;
+  --lfm-burgundy-deep: #500010;
+  --lfm-burgundy-soft: rgba(142, 33, 36, 0.08);
+  --ds-red-glow: rgba(212, 61, 23, 0.16);
+  --ds-crimson-glow: rgba(220, 38, 38, 0.22);
+
+  /* Semantic Feedback */
+  --ds-success: #15803d;
+  --ds-success-bg: rgba(21, 128, 61, 0.10);
+  --ds-warning: #b45309;
+  --ds-warning-bg: rgba(180, 83, 9, 0.10);
+  --ds-info: #1d4ed8;
+  --ds-info-bg: rgba(29, 78, 216, 0.08);
+
+  /* Hairlines & Rules */
+  --hair-ink: rgba(22, 21, 19, 0.12);
+  --hair-ink-strong: rgba(22, 21, 19, 0.24);
+  --hair-bone: rgba(244, 241, 234, 0.18);
+  --lfm-rule: #e4ddd6;
+
+  /* Typography */
+  --arch: 'Archivo', 'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif;
+  --lfm-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --lfm-serif: 'Playfair Display', Georgia, serif;
+  --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+
+  /* Motion & Scroll */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-lfm: cubic-bezier(0.22, 1, 0.36, 1);
+  --lfm-scroll-y: 0px;
+  --lfm-scroll-ratio: 0;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 86px; overflow-x: clip; }
+body {
+  background: var(--ds-white);
+  color: var(--ink);
+  font-family: var(--lfm-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  line-height: 1.55;
+}
+::selection { background: var(--verm); color: #ffffff; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; background: none; border: 0; cursor: pointer; color: inherit; }
+
+/* ==========================================================================
+   GLOBAL OVERLAYS: GRAIN + PROGRESSIVE BLUR + CUSTOM CURSOR
+   ========================================================================== */
+body::after {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  animation: grain 7s steps(10) infinite;
+}
+@keyframes grain {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-3%, 2%); }
+  40% { transform: translate(2%, -3%); }
+  60% { transform: translate(-2%, -2%); }
+  80% { transform: translate(3%, 3%); }
+}
+
+/* AuraGen: .gradient-blur progressive top blur */
+.gradient-blur {
+  position: fixed;
+  z-index: 35;
+  inset: 0 0 auto 0;
+  height: 92px;
+  pointer-events: none;
+}
+.gradient-blur > div, .gradient-blur::before, .gradient-blur::after { position: absolute; inset: 0; }
+.gradient-blur::before {
+  content: ""; z-index: 1; backdrop-filter: blur(0.5px);
+  mask: linear-gradient(to top, rgba(0,0,0,0) 0%, #000 12.5%, #000 25%, rgba(0,0,0,0) 37.5%);
+  -webkit-mask: linear-gradient(to top, rgba(0,0,0,0) 0%, #000 12.5%, #000 25%, rgba(0,0,0,0) 37.5%);
+}
+.gradient-blur > div:nth-of-type(1) {
+  z-index: 2; backdrop-filter: blur(2px);
+  mask: linear-gradient(to top, rgba(0,0,0,0) 25%, #000 37.5%, #000 50%, rgba(0,0,0,0) 62.5%);
+  -webkit-mask: linear-gradient(to top, rgba(0,0,0,0) 25%, #000 37.5%, #000 50%, rgba(0,0,0,0) 62.5%);
+}
+.gradient-blur > div:nth-of-type(2) {
+  z-index: 3; backdrop-filter: blur(6px);
+  mask: linear-gradient(to top, rgba(0,0,0,0) 50%, #000 62.5%, #000 75%, rgba(0,0,0,0) 87.5%);
+  -webkit-mask: linear-gradient(to top, rgba(0,0,0,0) 50%, #000 62.5%, #000 75%, rgba(0,0,0,0) 87.5%);
+}
+.gradient-blur::after {
+  content: ""; z-index: 4; backdrop-filter: blur(14px);
+  mask: linear-gradient(to top, rgba(0,0,0,0) 75%, #000 100%);
+  -webkit-mask: linear-gradient(to top, rgba(0,0,0,0) 75%, #000 100%);
+}
+
+/* Grotesk Zero: .cursor */
+.cursor {
+  position: fixed;
+  z-index: 140;
+  top: 0; left: 0;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: var(--verm);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: width .3s var(--ease), height .3s var(--ease), background-color .3s var(--ease), opacity .3s;
+  box-shadow: 0 0 12px rgba(212, 61, 23, 0.45);
+}
+.cursor.is-link {
+  width: 44px; height: 44px;
+  background: rgba(212, 61, 23, 0.08);
+  border: 1px solid var(--verm);
+  box-shadow: 0 0 24px rgba(212, 61, 23, 0.25);
+}
+@media (pointer: coarse) { .cursor { display: none; } }
+
+/* ==========================================================================
+   HEADER & NAVIGATION (.lfm-header + .nav-link + .lfm-scroll-progress)
+   ========================================================================== */
+.lfm-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(18px) saturate(1.25);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+  border-bottom: 1px solid var(--hair-ink);
+  transition: box-shadow 260ms var(--ease), background-color 260ms var(--ease);
+}
+.lfm-header.is-scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 32px rgba(20, 30, 48, 0.07);
+}
+.lfm-header-inner {
+  width: min(1280px, calc(100% - 48px));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 13px 0;
+}
+.lfm-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+}
+.lfm-brand-mark {
+  width: 40px; height: 40px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--verm) 0%, var(--lfm-burgundy) 100%);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 18px rgba(212, 61, 23, 0.26);
+  transition: transform 280ms var(--ease), box-shadow 280ms var(--ease);
+}
+.lfm-brand:hover .lfm-brand-mark {
+  transform: translateY(-2px) rotate(-3deg);
+  box-shadow: 0 10px 24px rgba(212, 61, 23, 0.34);
+}
+.lfm-brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.lfm-brand-name {
+  font-family: var(--arch);
+  font-size: 0.96rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.lfm-brand-oab {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--verm);
+}
+.lfm-nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.nav-link {
+  position: relative;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lfm-muted);
+  transition: color 0.25s var(--ease);
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: calc(100% + 4px);
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--verm), var(--lfm-burgundy));
+  transition: width 0.32s var(--ease);
+}
+.nav-link:hover, .nav-link.is-active { color: var(--ink); }
+.nav-link:hover::after, .nav-link.is-active::after { width: 100%; }
+
+.lfm-nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink);
+  color: #ffffff;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: background-color 220ms var(--ease), transform 220ms var(--ease), box-shadow 220ms var(--ease);
+}
+.lfm-nav-cta:hover {
+  background: var(--verm);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(212, 61, 23, 0.28);
+}
+.lfm-scroll-progress {
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 100%;
+  height: 2.5px;
+  background: linear-gradient(90deg, var(--verm) 0%, var(--lfm-burgundy) 55%, var(--lfm-navy) 100%);
+  transform-origin: left center;
+  transform: scaleX(var(--lfm-scroll-ratio, 0));
+  pointer-events: none;
+}
+
+/* Mobile Menu Button & Drawer (.mobile-menu) */
+.ds-menu-btn {
+  display: none;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--hair-ink);
+  color: var(--ink);
+}
+.mobile-menu {
+  position: fixed;
+  top: 0; right: 0; bottom: 0;
+  width: min(340px, 84vw);
+  z-index: 80;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(22px);
+  border-left: 1px solid var(--hair-ink);
+  padding: 24px;
+  transform: translateX(100%);
+  transition: transform 0.35s var(--ease);
+  box-shadow: -20px 0 60px rgba(20, 30, 48, 0.12);
+}
+.mobile-menu.open { transform: translateX(0); }
+@media (max-width: 960px) {
+  .lfm-nav { display: none; }
+  .ds-menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+}
+
+/* ==========================================================================
+   ANIMATED SECTION BACKGROUNDS (USED REPEATEDLY ACROSS ALL FOLDS)
+   ========================================================================== */
+.ds-section {
+  position: relative;
+  padding: 88px 0;
+  border-bottom: 1px solid var(--hair-ink);
+  overflow: hidden;
+  background: var(--ds-white);
+}
+.ds-section.is-paper { background: var(--lfm-paper); }
+.ds-section.is-bone { background: var(--bone); }
+.ds-section.is-ink { background: var(--ink); color: var(--bone); border-bottom-color: var(--hair-bone); }
+
+.ds-wrap {
+  position: relative;
+  z-index: 2;
+  width: min(1240px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+/* Ambient Animated Grid (.lfm-hero-ambient-grid) */
+.lfm-hero-ambient-grid {
+  position: absolute;
+  inset: -60px 0;
+  background-image:
+    linear-gradient(to right, rgba(22, 21, 19, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 21, 19, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%);
+  transform: translate3d(0, calc(var(--lfm-scroll-y, 0px) * -0.09), 0);
+  will-change: transform;
+}
+.ds-section.is-ink .lfm-hero-ambient-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 241, 234, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 241, 234, 0.06) 1px, transparent 1px);
+}
+
+/* Animated Floating Crimson/Vermilion Ambient Glow Orbs */
+.ds-ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(72px);
+  will-change: transform, opacity;
+  animation: orbFloat 14s ease-in-out infinite alternate;
+}
+.ds-ambient-orb.orb-red {
+  width: 460px; height: 460px;
+  background: radial-gradient(circle, rgba(212, 61, 23, 0.16) 0%, rgba(142, 33, 36, 0.06) 50%, transparent 75%);
+}
+.ds-ambient-orb.orb-navy {
+  width: 420px; height: 420px;
+  background: radial-gradient(circle, rgba(30, 44, 68, 0.10) 0%, transparent 72%);
+  animation-delay: -5s;
+  animation-duration: 18s;
+}
+.ds-ambient-orb.orb-crimson {
+  width: 360px; height: 360px;
+  background: radial-gradient(circle, rgba(220, 38, 38, 0.14) 0%, transparent 72%);
+  animation-delay: -9s;
+}
+@keyframes orbFloat {
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.78; }
+  50% { transform: translate3d(32px, -24px, 0) scale(1.08); opacity: 1; }
+  100% { transform: translate3d(-24px, 28px, 0) scale(0.96); opacity: 0.82; }
+}
+
+/* Subtle Animated Scanning Beam */
+.ds-bg-beam {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 38%, rgba(212, 61, 23, 0.045) 50%, transparent 62%);
+  background-size: 220% 220%;
+  animation: beamSweep 11s ease-in-out infinite;
+}
+@keyframes beamSweep {
+  0% { background-position: 140% 0%; }
+  50% { background-position: -40% 100%; }
+  100% { background-position: 140% 0%; }
+}
+
+/* Registration Crosshairs (.reg-cross, .reg-v, .reg-h) */
+.reg-v, .reg-h { position: absolute; background: var(--hair-ink); z-index: 1; pointer-events: none; }
+.reg-v { top: 0; bottom: 0; width: 1px; left: 50%; }
+.reg-h { left: 0; right: 0; height: 1px; top: 50%; }
+.reg-cross { position: absolute; width: 24px; height: 24px; opacity: 0.45; pointer-events: none; z-index: 2; }
+.reg-cross::before, .reg-cross::after { content: ""; position: absolute; background: var(--verm); }
+.reg-cross::before { left: 50%; top: 0; bottom: 0; width: 1px; }
+.reg-cross::after { top: 50%; left: 0; right: 0; height: 1px; }
+
+/* ==========================================================================
+   AURAGEN SHINY CTA (WHITE-FIRST + RED/VERMILION CONIC BORDER & SHIMMER)
+   ========================================================================== */
+.shiny-cta {
+  --gradient-angle: 0deg;
+  --gradient-angle-offset: 0deg;
+  --gradient-percent: 20%;
+  --gradient-shine: #ff6b4a;
+  position: relative;
+  overflow: hidden;
+  border-radius: 9999px;
+  padding: 1rem 2.1rem;
+  font-family: var(--lfm-sans);
+  font-size: 0.98rem;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #ffffff;
+  background:
+    linear-gradient(135deg, #161513 0%, #261614 100%) padding-box,
+    conic-gradient(
+      from calc(var(--gradient-angle) - var(--gradient-angle-offset)),
+      transparent 0%,
+      #8e2124 8%,
+      var(--verm) 18%,
+      var(--gradient-shine) 26%,
+      #8e2124 38%,
+      transparent 48%,
+      transparent 100%
+    ) border-box;
+  border: 2px solid transparent;
+  box-shadow: 0 12px 30px rgba(212, 61, 23, 0.24), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  isolation: isolate;
+  z-index: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  animation: border-spin 2.8s linear infinite;
+  transition: transform 0.25s var(--ease), box-shadow 0.3s var(--ease);
+}
+.shiny-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 38px rgba(212, 61, 23, 0.34), inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+.shiny-cta:active { transform: translateY(1px); }
+@keyframes border-spin { to { --gradient-angle: 360deg; } }
+.shiny-cta::before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+  background: radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.45) 0.6px, transparent 0) padding-box;
+  background-size: 5px 5px;
+  mask-image: conic-gradient(from calc(var(--gradient-angle) + 45deg), black, transparent 12% 88%, black);
+  -webkit-mask-image: conic-gradient(from calc(var(--gradient-angle) + 45deg), black, transparent 12% 88%, black);
+  border-radius: inherit;
+  opacity: 0.45;
+}
+.shiny-cta::after {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  width: 110%;
+  aspect-ratio: 1;
+  background: linear-gradient(-50deg, transparent, rgba(212, 61, 23, 0.75), transparent);
+  mask-image: radial-gradient(circle at bottom, transparent 38%, black);
+  -webkit-mask-image: radial-gradient(circle at bottom, transparent 38%, black);
+  opacity: 0.65;
+  animation: shimmer 4s linear infinite;
+}
+.shiny-cta span { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 8px; }
+@keyframes shimmer { to { transform: translate(-50%, -50%) rotate(360deg); } }
+
+/* White/Red Variant of .shiny-cta */
+.shiny-cta.is-red {
+  background:
+    linear-gradient(135deg, #d43d17 0%, #8e2124 100%) padding-box,
+    conic-gradient(
+      from calc(var(--gradient-angle) - var(--gradient-angle-offset)),
+      transparent 0%,
+      #ffffff 12%,
+      #ffd0c4 22%,
+      transparent 40%,
+      transparent 100%
+    ) border-box;
+}
+
+/* ==========================================================================
+   01. HERO SHOWCASE (PRIMEIRA DOBRA)
+   ========================================================================== */
+.lfm-hero {
+  position: relative;
+  min-height: calc(100svh - 68px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 56px 0 44px;
+  background:
+    radial-gradient(circle at 84% 16%, rgba(212, 61, 23, 0.11) 0%, transparent 46%),
+    radial-gradient(circle at 12% 86%, rgba(142, 33, 36, 0.07) 0%, transparent 42%),
+    linear-gradient(180deg, #ffffff 0%, #faf8f6 100%);
+  border-bottom: 1px solid var(--hair-ink);
+  overflow: hidden;
+}
+
+.lfm-hero-grid {
+  position: relative;
+  z-index: 3;
+  width: min(1240px, calc(100% - 48px));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 52px;
+  align-items: center;
+}
+
+.lfm-signature-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--verm);
+  padding: 6px 14px 6px 12px;
+  border-left: 3px solid var(--verm);
+  background: rgba(212, 61, 23, 0.06);
+  border-radius: 0 999px 999px 0;
+  width: max-content;
+}
+
+.hero-title {
+  margin-top: 20px;
+  line-height: 0.92;
+  user-select: none;
+}
+.hero-title .row { display: block; overflow: hidden; padding-bottom: 4px; }
+.hero-title .row > span { display: inline-block; }
+.hero-title .ch {
+  display: inline-block;
+  font-family: var(--arch);
+  font-weight: 900;
+  font-size: clamp(46px, 6.2vw, 94px);
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  font-variation-settings: 'wght' 900, 'wdth' 100;
+  transition: font-variation-settings 0.35s var(--ease), color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.hero-title .ch:hover {
+  color: var(--verm);
+  font-variation-settings: 'wght' 200, 'wdth' 115;
+  transform: translateY(-3px);
+}
+.hero-title .row.thin .ch {
+  font-variation-settings: 'wght' 250, 'wdth' 100;
+  color: var(--lfm-burgundy);
+}
+.hero-title .row.thin .ch:hover {
+  font-variation-settings: 'wght' 900, 'wdth' 100;
+  color: var(--verm);
+}
+
+.lfm-hero-sub {
+  margin-top: 20px;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: var(--lfm-muted);
+  max-width: 56ch;
+}
+
+.lfm-pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+.lfm-pillar-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--hair-ink);
+  padding: 7px 14px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(22, 21, 19, 0.04);
+  transition: border-color 0.25s var(--ease), color 0.25s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+.lfm-pillar-chip::before {
+  content: "";
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--verm);
+}
+.lfm-pillar-chip:hover {
+  border-color: var(--verm);
+  color: var(--verm);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(212, 61, 23, 0.12);
+}
+
+.ds-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.ds-btn-glass {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.95rem 1.65rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--hair-ink-strong);
+  backdrop-filter: blur(12px);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--ink);
+  transition: all 0.28s var(--ease);
+}
+.ds-btn-glass:hover {
+  border-color: var(--verm);
+  color: var(--verm);
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(212, 61, 23, 0.12);
+}
+
+/* Hero Visual Stage with Real Client Photos & Glow */
+.lfm-hero-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.lfm-hero-backdrop-frame {
+  position: absolute;
+  inset: -14px -14px 14px 14px;
+  border: 1px solid rgba(212, 61, 23, 0.28);
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(212, 61, 23, 0.05), rgba(30, 44, 68, 0.03));
+  pointer-events: none;
+  z-index: 0;
+  transition: transform 0.5s var(--ease);
+}
+.lfm-hero-visual:hover .lfm-hero-backdrop-frame {
+  transform: translate(-4px, 4px);
+}
+.lfm-hero-figure {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--hair-ink);
+  background: #ffffff;
+  box-shadow: 0 28px 70px rgba(20, 30, 48, 0.14), 0 0 0 1px rgba(255, 255, 255, 0.8);
+}
+.lfm-hero-figure img {
+  width: 100%;
+  aspect-ratio: 4 / 4.2;
+  object-fit: cover;
+  object-position: 50% 18%;
+  transition: transform 0.8s var(--ease);
+}
+.lfm-hero-visual:hover .lfm-hero-figure img {
+  transform: scale(1.035);
+}
+.lfm-hero-figure::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 58%, rgba(22, 21, 19, 0.72) 100%);
+  pointer-events: none;
+}
+.ds-hero-fig-caption {
+  position: absolute;
+  left: 20px; right: 20px; bottom: 18px;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  color: #ffffff;
+}
+.ds-hero-fig-caption strong {
+  display: block;
+  font-family: var(--lfm-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.ds-hero-fig-caption span {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+}
+.lfm-hero-float-badge {
+  position: absolute;
+  left: -26px;
+  bottom: 84px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 61, 23, 0.25);
+  box-shadow: 0 18px 40px rgba(22, 21, 19, 0.14);
+  animation: floatBadge 5.5s ease-in-out infinite;
+}
+@keyframes floatBadge {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+.ds-pulse-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--verm);
+  box-shadow: 0 0 0 0 rgba(212, 61, 23, 0.55);
+  animation: pulseDot 2s infinite;
+  flex-shrink: 0;
+}
+@keyframes pulseDot {
+  0% { box-shadow: 0 0 0 0 rgba(212, 61, 23, 0.55); }
+  70% { box-shadow: 0 0 0 10px rgba(212, 61, 23, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(212, 61, 23, 0); }
+}
+.lfm-hero-float-badge strong { display: block; font-size: 0.84rem; font-weight: 700; color: var(--ink); }
+.lfm-hero-float-badge span { display: block; font-family: var(--mono); font-size: 10px; color: var(--lfm-muted); letter-spacing: 0.06em; }
+
+/* Secondary Thumbnail Strip in Hero */
+.ds-hero-thumbs {
+  position: absolute;
+  right: -18px;
+  top: 24px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--hair-ink);
+  box-shadow: 0 14px 32px rgba(22, 21, 19, 0.10);
+}
+.ds-hero-thumbs img {
+  width: 54px; height: 54px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--hair-ink);
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+.ds-hero-thumbs img:hover {
+  transform: scale(1.08);
+  border-color: var(--verm);
+}
+
+@media (max-width: 960px) {
+  .lfm-hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .lfm-hero-float-badge { left: 12px; bottom: 74px; }
+  .ds-hero-thumbs { right: 12px; top: 12px; flex-direction: row; }
+}
+
+/* ==========================================================================
+   DUAL KINETIC MARQUEE + GROTESK RIBBONS
+   ========================================================================== */
+.lfm-marquee-band {
+  width: 100%;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--bone);
+  border-bottom: 2px solid var(--verm);
+  padding: 13px 0;
+  user-select: none;
+}
+.lfm-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: lfmMarquee 28s linear infinite;
+}
+.lfm-marquee-band:hover .lfm-marquee-track { animation-play-state: paused; }
+.lfm-marquee-content { display: flex; align-items: center; white-space: nowrap; }
+.lfm-marquee-content span {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding-right: 14px;
+}
+@keyframes lfmMarquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.ribbons {
+  border-bottom: 1px solid var(--hair-ink);
+  padding: 12px 0;
+  background: var(--ds-white);
+  overflow: clip;
+}
+.ribbon { white-space: nowrap; will-change: transform; }
+.ribbon span {
+  display: inline-block;
+  font-family: var(--arch);
+  font-size: clamp(24px, 3.6vw, 46px);
+  letter-spacing: 0.01em;
+  padding-right: 2.5vw;
+  line-height: 1.2;
+}
+.ribbon.r1 span { font-variation-settings: 'wght' 900, 'wdth' 100; color: var(--ink); }
+.ribbon.r2 span {
+  font-variation-settings: 'wght' 200, 'wdth' 100;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(212, 61, 23, 0.55);
+}
+
+/* ==========================================================================
+   AURAGEN CATALOG HEADINGS & SECTION SCAFFOLDING
+   ========================================================================== */
+.ds-head { margin-bottom: 40px; }
+.ds-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--verm);
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--hair-ink);
+}
+.ds-section.is-ink .ds-eyebrow { border-bottom-color: var(--hair-bone); color: #ff7b59; }
+.ds-head h2 {
+  font-family: var(--arch);
+  font-weight: 800;
+  font-size: clamp(28px, 4vw, 48px);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-top: 16px;
+}
+.ds-head p {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: var(--lfm-muted);
+  max-width: 68ch;
+}
+.ds-section.is-ink .ds-head p { color: rgba(244, 241, 234, 0.72); }
+
+.ds-sub {
+  margin: 44px 0 18px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lfm-muted);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ds-sub::before {
+  content: "";
+  width: 18px;
+  height: 2px;
+  background: var(--verm);
+}
+
+.ds-meta {
+  display: block;
+  margin-top: 12px;
+  font: 11.5px/1.6 var(--mono);
+  color: var(--lfm-muted);
+  overflow-wrap: anywhere;
+}
+.ds-meta b { color: var(--ink); font-weight: 600; }
+
+/* ==========================================================================
+   02. TYPOGRAPHY SPECIMEN (.ds-type) & INTERACTIVE TESTER
+   ========================================================================== */
+.ds-types { border-bottom: 1px solid var(--hair-ink); }
+.ds-type {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr) 210px;
+  gap: 28px;
+  align-items: center;
+  padding: 24px 0;
+  border-top: 1px solid var(--hair-ink);
+  transition: background-color 0.25s var(--ease);
+}
+.ds-type:hover { background: rgba(212, 61, 23, 0.02); }
+.ds-type .role { font-size: 14px; font-weight: 700; color: var(--ink); }
+.ds-type .face { margin-top: 4px; font-size: 12px; color: var(--lfm-muted); }
+.ds-type .face code {
+  display: block;
+  margin-top: 6px;
+  font: 11px/1.5 var(--mono);
+  color: var(--verm);
+}
+.ds-type .sample { min-width: 0; overflow-wrap: break-word; }
+.ds-type .sizes {
+  text-align: right;
+  font: 11.5px/1.65 var(--mono);
+  color: var(--ink);
+}
+.ds-type .sizes i { display: block; font-style: normal; color: var(--lfm-muted); font-size: 10.5px; }
+@media (max-width: 960px) {
+  .ds-type { grid-template-columns: 1fr; gap: 12px; }
+  .ds-type .sizes { text-align: left; }
+}
+
+/* Grotesk Zero Interactive Type Tester */
+.tester {
+  margin-top: 48px;
+  padding: 36px;
+  border-radius: 20px;
+  background: var(--lfm-paper);
+  border: 1px solid var(--hair-ink);
+  box-shadow: 0 18px 46px rgba(22, 21, 19, 0.05);
+}
+.tester .head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 1px solid var(--hair-ink);
+  padding-bottom: 14px;
+  margin-bottom: 24px;
+}
+.tester .head h3 { font-family: var(--arch); font-weight: 800; font-size: 1.25rem; }
+#testerLine {
+  display: block;
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--arch);
+  font-size: 54px;
+  font-variation-settings: 'wght' 700, 'wdth' 100;
+  line-height: 1.06;
+  min-height: 1.2em;
+  white-space: pre-wrap;
+  word-break: break-word;
+  caret-color: var(--verm);
+}
+.tester-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(160px, 1fr)) auto;
+  gap: 24px;
+  margin-top: 28px;
+  border-top: 1px solid var(--hair-ink);
+  padding-top: 22px;
+  align-items: center;
+}
+.ctl label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lfm-muted);
+}
+.ctl label b { color: var(--ink); font-weight: 600; }
+input[type=range] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: var(--hair-ink-strong);
+  outline: none;
+  border-radius: 2px;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: var(--verm);
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(212, 61, 23, 0.4);
+  transition: transform 0.2s var(--ease);
+}
+input[type=range]::-webkit-slider-thumb:hover { transform: scale(1.2); }
+.presets { display: flex; flex-wrap: wrap; gap: 8px; }
+.presets button {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--hair-ink-strong);
+  transition: all 0.25s var(--ease);
+}
+.presets button:hover, .presets button.on {
+  background: var(--verm);
+  color: #ffffff;
+  border-color: var(--verm);
+}
+@media (max-width: 900px) { .tester-controls { grid-template-columns: 1fr; } }
+
+/* ==========================================================================
+   03. COLOR SYSTEM (.ds-colors, .ds-sw, .ds-chip)
+   ========================================================================== */
+.ds-colors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.ds-sw {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid var(--hair-ink);
+  transition: transform 0.28s var(--ease), border-color 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+.ds-sw:hover {
+  transform: translateY(-3px);
+  border-color: rgba(212, 61, 23, 0.35);
+  box-shadow: 0 14px 32px rgba(22, 21, 19, 0.07);
+}
+.ds-chip {
+  position: relative;
+  height: 80px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  box-shadow: inset 0 0 0 1px rgba(22, 21, 19, 0.1);
+}
+.ds-chip .aa { position: relative; font-family: var(--arch); font-weight: 800; font-size: 24px; }
+.ds-sw strong { display: block; font-size: 13.5px; font-weight: 700; color: var(--ink); }
+.ds-sw code { display: block; margin-top: 3px; font: 10.5px/1.45 var(--mono); color: var(--lfm-muted); }
+.ds-sw code.tok { color: var(--verm); font-weight: 500; }
+.ds-sw p { margin-top: 6px; font-size: 12px; line-height: 1.45; color: var(--lfm-muted); }
+.ds-aa-badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font: 600 10px/1.3 var(--mono);
+  background: var(--lfm-paper);
+  border: 1px solid var(--hair-ink);
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   04. UI COMPONENTS WITH ANIMATIONS (8 FULL SPECS)
+   ========================================================================== */
+.ds-spec {
+  margin-bottom: 44px;
+  padding: 28px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--hair-ink);
+  box-shadow: 0 12px 36px rgba(22, 21, 19, 0.04);
+}
+.ds-spec:last-child { margin-bottom: 0; }
+.ds-spec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--hair-ink);
+}
+.ds-spec-head h3 {
+  font-family: var(--arch);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.ds-spec-tag {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(212, 61, 23, 0.08);
+  color: var(--verm);
+}
+.ds-row { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 24px; }
+
+/* Buttons */
+.foot-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border: 1px solid var(--hair-ink-strong);
+  padding: 13px 22px;
+  border-radius: 6px;
+  transition: all 0.3s var(--ease);
+}
+.foot-cta:hover {
+  background: var(--verm);
+  border-color: var(--verm);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+.ds-btn-disabled {
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: #f1efec;
+  color: #a19c98;
+  border: 1px solid var(--hair-ink);
+  font-size: 0.9rem;
+  cursor: not-allowed;
+}
+
+/* Inputs */
+.ds-input-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+.ds-field { display: flex; flex-direction: column; gap: 6px; }
+.ds-field label {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lfm-muted);
+}
+.ds-input {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--hair-ink-strong);
+  background: #ffffff;
+  font-family: var(--lfm-sans);
+  font-size: 0.94rem;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+.ds-input:focus {
+  border-color: var(--verm);
+  box-shadow: 0 0 0 3px rgba(212, 61, 23, 0.14);
+}
+.ds-input.is-error {
+  border-color: var(--ds-red);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+
+/* Cards: AuraGen .card-glow + LFM .lfm-situacao-card + Grotesk .frame */
+.ds-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+.card-glow {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid var(--hair-ink);
+  transition: transform 0.32s var(--ease), border-color 0.32s var(--ease), box-shadow 0.32s var(--ease);
+}
+.card-glow:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212, 61, 23, 0.35);
+  box-shadow: 0 20px 44px rgba(22, 21, 19, 0.08);
+}
+.glow-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(circle at top, rgba(212, 61, 23, 0.14), transparent 65%);
+  transition: opacity 0.35s var(--ease);
+  pointer-events: none;
+}
+.card-glow:hover .glow-bg { opacity: 1; }
+
+.lfm-situacao-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  padding: 24px;
+  background: var(--lfm-paper);
+  border: 1px solid var(--lfm-rule);
+  transition: transform 0.3s var(--ease-lfm), border-color 0.3s var(--ease-lfm);
+}
+.lfm-situacao-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(212, 61, 23, 0.14), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.lfm-situacao-card:hover::before { opacity: 1; }
+.lfm-situacao-card:hover { transform: translateY(-3px); border-color: rgba(142, 33, 36, 0.35); }
+
+.frame {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #dedacf;
+  aspect-ratio: 4 / 3;
+}
+.frame img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+  transition: transform 0.6s var(--ease), filter 0.6s var(--ease);
+}
+.frame:hover img { transform: scale(1.06); }
+.frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 48%, rgba(22, 21, 19, 0.65));
+  pointer-events: none;
+}
+.frame .num {
+  position: absolute;
+  right: 12px; top: 10px;
+  z-index: 2;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--verm);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+.frame .cap {
+  position: absolute;
+  left: 14px; bottom: 12px;
+  z-index: 2;
+  color: #ffffff;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Accordion (.accordion-item, .accordion-trigger, .accordion-content, .accordion-icon) */
+.accordion-item {
+  border-top: 1px solid var(--hair-ink);
+  transition: background-color 0.25s var(--ease);
+}
+.accordion-item:last-child { border-bottom: 1px solid var(--hair-ink); }
+.accordion-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 8px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--ink);
+}
+.accordion-icon { transition: transform 0.3s var(--ease); color: var(--verm); }
+.accordion-icon.open { transform: rotate(90deg); }
+.accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.35s var(--ease); }
+.accordion-content.open { max-height: 260px; }
+.accordion-content p { padding: 0 8px 18px; color: var(--lfm-muted); font-size: 0.94rem; }
+
+/* Grotesk Zero .lic-row */
+.lic-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 24px;
+  align-items: center;
+  border-top: 1px solid var(--hair-ink);
+  padding: 22px 0;
+  position: relative;
+  cursor: pointer;
+  transition: padding-left 0.4s var(--ease);
+}
+.lic-row:last-of-type { border-bottom: 1px solid var(--hair-ink); }
+.lic-row:hover { padding-left: 14px; }
+.lic-row::before {
+  content: "";
+  position: absolute;
+  left: 0; top: -1px;
+  height: 2px;
+  width: 0;
+  background: var(--verm);
+  transition: width 0.5s var(--ease);
+}
+.lic-row:hover::before { width: 100%; }
+.lic-row .go {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--verm);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lic-row .go i { font-style: normal; transition: transform 0.35s var(--ease); }
+.lic-row:hover .go i { transform: translateX(6px); }
+
+/* Tooltips */
+.ds-tooltip-wrap { position: relative; display: inline-flex; }
+.ds-tooltip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  padding: 7px 12px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: #ffffff;
+  font-family: var(--mono);
+  font-size: 11px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 10px 24px rgba(22, 21, 19, 0.18);
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+  z-index: 20;
+}
+.ds-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%; left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--ink);
+}
+.ds-tooltip-wrap:hover .ds-tooltip,
+.ds-tooltip-wrap:focus-within .ds-tooltip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Modal */
+.ds-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  background: rgba(22, 21, 19, 0.48);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s var(--ease);
+}
+.ds-modal-backdrop.open { opacity: 1; pointer-events: auto; }
+.ds-modal {
+  width: min(520px, 100%);
+  background: #ffffff;
+  border: 1px solid var(--hair-ink);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 32px 80px rgba(20, 30, 48, 0.22);
+  transform: translateY(18px) scale(0.97);
+  transition: transform 0.35s var(--ease);
+}
+.ds-modal-backdrop.open .ds-modal { transform: translateY(0) scale(1); }
+
+/* ==========================================================================
+   05. ICONS GRID (.ds-icons)
+   ========================================================================== */
+.ds-icons {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 16px;
+}
+.ds-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--hair-ink);
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+.ds-icon:hover {
+  transform: translateY(-3px);
+  border-color: var(--verm);
+}
+.ds-icon .stage-i {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  color: var(--ink);
+  transition: color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.ds-icon:hover .stage-i { color: var(--verm); transform: scale(1.08); transform-origin: left center; }
+.ds-icon code { font: 11px/1.4 var(--mono); color: var(--ink); }
+.ds-icon code i { display: block; font-style: normal; color: var(--lfm-muted); font-size: 10px; }
+
+/* ==========================================================================
+   06. ANIMATIONS, GLYPH GRID & CURSOR-WEIGHT FOOTER
+   ========================================================================== */
+.reveal, .lfm-animate-card {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+  transition-delay: var(--lfm-delay, 0ms);
+}
+.reveal.is-in, .lfm-animate-card.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.glyphs {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  border: 1px solid var(--hair-bone);
+  border-radius: 14px;
+  overflow: hidden;
+}
+@media (max-width: 760px) { .glyphs { grid-template-columns: repeat(4, 1fr); } }
+.glyph {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-right: 1px solid var(--hair-bone);
+  border-bottom: 1px solid var(--hair-bone);
+  font-family: var(--arch);
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-variation-settings: 'wght' 400;
+  transition: background 0.25s var(--ease), color 0.25s var(--ease), font-variation-settings 0.35s var(--ease);
+  cursor: default;
+}
+.glyph:hover {
+  background: var(--verm);
+  color: #ffffff;
+  font-variation-settings: 'wght' 900;
+}
+
+.ds-footer {
+  position: relative;
+  background: #0c0b0a;
+  color: var(--bone);
+  padding: 76px 0 42px;
+  overflow: hidden;
+}
+.foot-mark {
+  font-family: var(--arch);
+  font-weight: 900;
+  font-size: clamp(40px, 8.5vw, 128px);
+  letter-spacing: -0.035em;
+  line-height: 0.9;
+  user-select: none;
+  white-space: nowrap;
+}
+.foot-mark .fch {
+  display: inline-block;
+  font-variation-settings: 'wght' 900;
+  transition: color 0.2s ease;
+}
+.foot-cols {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 38px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hair-bone);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(244, 241, 234, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .reveal, .lfm-animate-card { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- Custom Cursor (Grotesk Zero) -->
+<div class="cursor" id="dsCursor" aria-hidden="true"></div>
+
+<!-- Progressive Top Blur (AuraGen) -->
+<div class="gradient-blur" aria-hidden="true"><div></div><div></div></div>
+
+<!-- Sticky Navbar (.lfm-header + .nav-link + .lfm-scroll-progress) -->
+<header class="lfm-header" id="lfm-site-header">
+  <div class="lfm-header-inner">
+    <a href="#hero" class="lfm-brand" aria-label="Design System 2.0">
+      <span class="lfm-brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 32 32" fill="none">
+          <path d="M8 22L13 8L18 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 22L19 8L24 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M6 23.5C9.5 25.5 22.5 25.5 26 23.5" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="lfm-brand-text">
+        <span class="lfm-brand-name">DS 2.0 · LFM × AuraGen × Grotesk</span>
+        <span class="lfm-brand-oab">WHITE-FIRST KINETIC · RED EDITION</span>
+      </span>
+    </a>
+
+    <nav class="lfm-nav" aria-label="Seções do Design System">
+      <a href="#hero" class="nav-link is-active">01 Hero</a>
+      <a href="#typography" class="nav-link">02 Tipografia</a>
+      <a href="#colors" class="nav-link">03 Cores</a>
+      <a href="#components" class="nav-link">04 Componentes</a>
+      <a href="#icons" class="nav-link">05 Ícones</a>
+      <a href="#animations" class="nav-link">06 Animações</a>
+      <a href="#components-modal" class="lfm-nav-cta" id="openModalNavBtn">Testar Modal</a>
+    </nav>
+
+    <button class="ds-menu-btn" id="menuBtn" aria-label="Abrir menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <div class="lfm-scroll-progress" aria-hidden="true"></div>
+</header>
+
+<!-- Mobile Drawer (.mobile-menu from AuraGen) -->
+<aside class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;">
+    <strong style="font-family:var(--arch);font-weight:800;">DS 2.0 Navigation</strong>
+    <button id="closeMenuBtn" aria-label="Fechar menu" style="padding:6px;border:1px solid var(--hair-ink);border-radius:8px;">✕</button>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:14px;">
+    <a href="#hero" class="nav-link mobile-link">01. Hero Showcase</a>
+    <a href="#typography" class="nav-link mobile-link">02. Tipografia</a>
+    <a href="#colors" class="nav-link mobile-link">03. Sistema de Cores</a>
+    <a href="#components" class="nav-link mobile-link">04. UI Components</a>
+    <a href="#icons" class="nav-link mobile-link">05. Ícones</a>
+    <a href="#animations" class="nav-link mobile-link">06. Animações</a>
+  </div>
+</aside>
+
+<!-- ==========================================================================
+     01. PRIMEIRA DOBRA — HERO SHOWCASE
+     ========================================================================== -->
+<section id="hero" class="lfm-hero" data-visual-signature="hero">
+  <div class="lfm-hero-ambient-grid" aria-hidden="true"></div>
+  <div class="ds-bg-beam" aria-hidden="true"></div>
+  <div class="ds-ambient-orb orb-red" style="top:-90px;right:8%;" aria-hidden="true"></div>
+  <div class="ds-ambient-orb orb-navy" style="bottom:-110px;left:4%;" aria-hidden="true"></div>
+  <span class="reg-cross" style="top:28px;right:3.2vw;" aria-hidden="true"></span>
+  <span class="reg-cross" style="bottom:28px;left:3.2vw;" aria-hidden="true"></span>
+
+  <div class="lfm-hero-grid">
+    <div class="lfm-hero-copy">
+      <div class="lfm-signature-bar">
+        Design System 2.0 · White-First &amp; Red Kinetic
+      </div>
+
+      <h1 class="hero-title" aria-label="Precisão Editorial e Cinética">
+        <span class="row"><span><span class="ch">P</span><span class="ch">r</span><span class="ch">e</span><span class="ch">c</span><span class="ch">i</span><span class="ch">s</span><span class="ch">ã</span><span class="ch">o</span></span></span>
+        <span class="row thin"><span><span class="ch">E</span><span class="ch">d</span><span class="ch">i</span><span class="ch">t</span><span class="ch">o</span><span class="ch">r</span><span class="ch">i</span><span class="ch">a</span><span class="ch">l</span><span class="ch">.</span></span></span>
+      </h1>
+
+      <p class="lfm-hero-sub">
+        Arquitetura visual clara inspirada na organização modular do <strong>AuraGen</strong>, na tipografia variável e micro-interações do <strong>Grotesk Zero</strong> e na solidez jurídica de <strong>Luiz Fernando Matias</strong> — agora com energia vermelha e fundo branco vivo.
+      </p>
+
+      <div class="lfm-pillars" aria-label="Pilares do sistema">
+        <span class="lfm-pillar-chip">AuraGen Structure</span>
+        <span class="lfm-pillar-chip">Grotesk Kinetic</span>
+        <span class="lfm-pillar-chip">LFM Authority</span>
+      </div>
+
+      <div class="ds-hero-actions">
+        <button class="shiny-cta is-red" id="heroModalTrigger">
+          <span>Explorar Demonstração <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </button>
+        <a href="#typography" class="ds-btn-glass">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+          Ver Especificações
+        </a>
+      </div>
+    </div>
+
+    <div class="lfm-hero-visual" data-parallax-box data-parallax-speed="24">
+      <div class="lfm-hero-backdrop-frame" aria-hidden="true"></div>
+      <figure class="lfm-hero-figure">
+        <img src="11-retrato-escritorio-em-pe.jpg" alt="Luiz Fernando Iladi Matias — Retrato Editorial" loading="eager">
+        <figcaption class="ds-hero-fig-caption">
+          <div>
+            <strong>Luiz Fernando Iladi Matias</strong>
+            <span>OAB/SC 57.323 · Atendimento Titular</span>
+          </div>
+          <span>FIG. 01</span>
+        </figcaption>
+      </figure>
+
+      <div class="ds-hero-thumbs" aria-label="Acervo visual do cliente">
+        <img src="08-retrato-formal-mesa.jpg" alt="Retrato formal" title="08-retrato-formal-mesa.jpg">
+        <img src="12-unsplash-biblioteca-juridica.jpg" alt="Biblioteca jurídica" title="12-unsplash-biblioteca-juridica.jpg">
+        <img src="13-unsplash-arquitetura-corporativa.jpg" alt="Arquitetura corporativa" title="13-unsplash-arquitetura-corporativa.jpg">
+      </div>
+
+      <div class="lfm-hero-float-badge">
+        <span class="ds-pulse-dot" aria-hidden="true"></span>
+        <div>
+          <strong>Sistema Vivo · 60fps</strong>
+          <span>Parallax · Glow · Variable Type</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Kinetic Marquee + Dual Ribbons -->
+<div class="lfm-marquee-band" aria-label="Faixa de capacidades">
+  <div class="lfm-marquee-track">
+    <div class="lfm-marquee-content">
+      <span>AuraGen .shiny-cta • Grotesk Zero Variable Axis • LFM Scroll Progress • Red Vermilion Glow • White-First Editorial •&nbsp;</span>
+      <span>AuraGen .shiny-cta • Grotesk Zero Variable Axis • LFM Scroll Progress • Red Vermilion Glow • White-First Editorial •&nbsp;</span>
+    </div>
+    <div class="lfm-marquee-content" aria-hidden="true">
+      <span>AuraGen .shiny-cta • Grotesk Zero Variable Axis • LFM Scroll Progress • Red Vermilion Glow • White-First Editorial •&nbsp;</span>
+      <span>AuraGen .shiny-cta • Grotesk Zero Variable Axis • LFM Scroll Progress • Red Vermilion Glow • White-First Editorial •&nbsp;</span>
+    </div>
+  </div>
+</div>
+
+<div class="ribbons" aria-hidden="true">
+  <div class="ribbon r1" id="ribbon1"><span>Aa Bb Gg Kk Qq Rr Ss &amp; ? 0 4 7 # @ Aa Bb Gg Kk Qq Rr Ss &amp; ? 0 4 7 # @ </span></div>
+  <div class="ribbon r2" id="ribbon2"><span>ORIENTAÇÃO JURÍDICA • PRECISÃO • VERMILION • DESIGN SYSTEM 2.0 • </span></div>
+</div>
+
+<!-- ==========================================================================
+     02. TIPOGRAFIA
+     ========================================================================== -->
+<section id="typography" class="ds-section">
+  <div class="lfm-hero-ambient-grid" aria-hidden="true"></div>
+  <div class="ds-bg-beam" aria-hidden="true"></div>
+  <div class="ds-ambient-orb orb-crimson" style="top:12%;right:-120px;" aria-hidden="true"></div>
+
+  <div class="ds-wrap">
+    <div class="ds-head reveal">
+      <div class="ds-eyebrow"><span>Foundations · Tipografia &amp; Escala</span><span>(02)</span></div>
+      <h2>Tipografia</h2>
+      <p><strong>Font loading strategy:</strong> Google Fonts CDN com <code>display=swap</code>, <code>preconnect</code> e eixos variáveis completos (<code>Archivo</code> wght 100–900 / wdth 62–125, <code>Playfair Display</code> 500–700, <code>Plus Jakarta Sans</code> 300–700, <code>IBM Plex Mono</code> 400–600), com fallback nativo de sistema.</p>
+    </div>
+
+    <div class="ds-types">
+      <div class="ds-type reveal">
+        <div><div class="role">H1 · Display Kinetic</div><div class="face">Archivo Variable · 900<code>.hero-title .ch</code></div></div>
+        <div class="sample" style="font-family:var(--arch);font-weight:900;font-size:clamp(34px,4.5vw,60px);line-height:0.92;letter-spacing:-0.04em;text-transform:none;">Design System 2.0</div>
+        <div class="sizes">94px → 46px<i>lh 0.92 · ls -0.04em</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">H2 · Section Heading</div><div class="face">Archivo · 800<code>.ds-head h2</code></div></div>
+        <div class="sample" style="font-family:var(--arch);font-weight:800;font-size:clamp(26px,3.2vw,44px);line-height:1.05;letter-spacing:-0.03em;text-transform:none;">Arquitetura Clara</div>
+        <div class="sizes">48px → 28px<i>lh 1.05 · ls -0.03em</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">H3 · Editorial Serif</div><div class="face">Playfair Display · 700<code>.lfm-section-head h2</code></div></div>
+        <div class="sample" style="font-family:var(--lfm-serif);font-weight:700;font-size:32px;line-height:1.16;letter-spacing:-0.015em;text-transform:none;color:var(--lfm-navy-deep);">Autoridade &amp; Rigor</div>
+        <div class="sizes">32px<i>lh 1.16 · ls -0.015em</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">H4 · Card Title</div><div class="face">Archivo · 700<code>.card-glow h4</code></div></div>
+        <div class="sample" style="font-family:var(--arch);font-weight:700;font-size:22px;line-height:1.25;letter-spacing:-0.02em;text-transform:none;">Componente Modular</div>
+        <div class="sizes">22px<i>lh 1.25 · ls -0.02em</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">H5 · Subheading</div><div class="face">Plus Jakarta Sans · 600<code>h5.ds-subhead</code></div></div>
+        <div class="sample" style="font-family:var(--lfm-sans);font-weight:600;font-size:18px;line-height:1.35;letter-spacing:-0.01em;text-transform:none;">Diretriz de Interface</div>
+        <div class="sizes">18px<i>lh 1.35 · ls -0.01em</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">H6 · Eyebrow / Kicker</div><div class="face">IBM Plex Mono · 600<code>.ds-eyebrow · .mono</code></div></div>
+        <div class="sample" style="font-family:var(--mono);font-weight:600;font-size:12px;line-height:1.4;letter-spacing:0.16em;text-transform:uppercase;color:var(--verm);">ESPECIFICAÇÃO TÉCNICA</div>
+        <div class="sizes">12px<i>lh 1.4 · ls 0.16em · UPPER</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">body-lg · Lead Copy</div><div class="face">Plus Jakarta Sans · 400<code>.lfm-hero-sub</code></div></div>
+        <div class="sample" style="font-family:var(--lfm-sans);font-weight:400;font-size:18px;line-height:1.7;letter-spacing:0em;text-transform:none;color:var(--lfm-muted);">Texto introdutório com respiro editorial e contraste elevado sobre papel branco.</div>
+        <div class="sizes">18px<i>lh 1.70 · ls 0</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">body · Standard</div><div class="face">Plus Jakarta Sans · 400<code>body · p</code></div></div>
+        <div class="sample" style="font-family:var(--lfm-sans);font-weight:400;font-size:16px;line-height:1.6;letter-spacing:0em;text-transform:none;">Parágrafo padrão para leitura confortável em desktop e mobile.</div>
+        <div class="sizes">16px<i>lh 1.60 · ls 0</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">body-sm · Compact</div><div class="face">Plus Jakarta Sans · 400<code>.card-glow p</code></div></div>
+        <div class="sample" style="font-family:var(--lfm-sans);font-weight:400;font-size:14px;line-height:1.55;letter-spacing:0.005em;text-transform:none;color:var(--lfm-muted);">Descrições de cards, itens de lista e respostas de FAQ.</div>
+        <div class="sizes">14px<i>lh 1.55 · ls 0.005em</i></div>
+      </div>
+
+      <div class="ds-type reveal">
+        <div><div class="role">Captions / Labels / Helper</div><div class="face">IBM Plex Mono · 500<code>.ds-meta · .ds-field label</code></div></div>
+        <div class="sample" style="font-family:var(--mono);font-weight:500;font-size:11px;line-height:1.5;letter-spacing:0.12em;text-transform:uppercase;color:var(--lfm-muted);">CAPTION · OAB/SC 57.323 · HELPER TEXT 11PX</div>
+        <div class="sizes">11px<i>lh 1.50 · ls 0.12em · UPPER</i></div>
+      </div>
+    </div>
+
+    <!-- Interactive Type Tester (Grotesk Zero) -->
+    <div class="tester reveal">
+      <div class="head">
+        <h3>Interactive Variable Type Tester</h3>
+        <span class="mono" id="testerRead" style="font-family:var(--mono);font-size:11px;color:var(--verm);">wght 700 · wdth 100 · 54px</span>
+      </div>
+      <div id="testerLine" contenteditable="true" spellcheck="false">Orientação jurídica sólida</div>
+      <div class="tester-controls">
+        <div class="ctl"><label>Weight <b id="rWght">700</b></label><input type="range" id="cWght" min="100" max="900" value="700"></div>
+        <div class="ctl"><label>Width <b id="rWdth">100</b></label><input type="range" id="cWdth" min="62" max="125" value="100"></div>
+        <div class="ctl"><label>Size <b id="rSize">54</b></label><input type="range" id="cSize" min="24" max="96" value="54"></div>
+        <div class="presets" id="presets">
+          <button data-w="200" data-d="100">Thin 200</button>
+          <button class="on" data-w="700" data-d="100">Bold 700</button>
+          <button data-w="900" data-d="75">Condensed 900</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     03. SISTEMA DE CORES
+     ========================================================================== -->
+<section id="colors" class="ds-section is-paper">
+  <div class="lfm-hero-ambient-grid" aria-hidden="true"></div>
+  <div class="ds-ambient-orb orb-red" style="bottom:-80px;right:10%;" aria-hidden="true"></div>
+
+  <div class="ds-wrap">
+    <div class="ds-head reveal">
+      <div class="ds-eyebrow"><span>Foundations · Cromática &amp; Contraste</span><span>(03)</span></div>
+      <h2>Sistema de Cores</h2>
+      <p>Base branca luminosa com acentos em Vermelho Vermilion, Crimson e Bordô Institucional. Valores em Hex, RGB, HSL, variantes de opacidade, participação em gradientes e intenção de contraste WCAG.</p>
+    </div>
+
+    <p class="ds-sub">Primary &amp; Accent (Red Spectrum)</p>
+    <div class="ds-colors">
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:#d43d17;"><span class="aa" style="color:#fff;">Aa</span></div>
+        <div>
+          <strong>Vermilion Primary</strong>
+          <code class="tok">--verm · primary / accent</code>
+          <code>#d43d17 · rgb(212, 61, 23) · hsl(12, 80%, 46%)</code>
+          <p>Opacity: .08 bg, .16 glow, .35 border. Gradient: .shiny-cta &amp; .lfm-scroll-progress. Hover/Active CTA.</p>
+          <span class="ds-aa-badge">Contrast: 4.8:1 (AA Normal / AAA Large)</span>
+        </div>
+      </div>
+
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:#8e2124;"><span class="aa" style="color:#fff;">Aa</span></div>
+        <div>
+          <strong>LFM Burgundy</strong>
+          <code class="tok">--lfm-burgundy · secondary</code>
+          <code>#8e2124 · rgb(142, 33, 36) · hsl(358, 62%, 34%)</code>
+          <p>Opacity: .08 soft tint, .35 card border. Gradient: brand mark &amp; conic ring. Text/border institucional.</p>
+          <span class="ds-aa-badge">Contrast: 7.4:1 (AAA)</span>
+        </div>
+      </div>
+
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:linear-gradient(135deg,#d43d17,#8e2124);"><span class="aa" style="color:#fff;">★</span></div>
+        <div>
+          <strong>Crimson Glow Gradient</strong>
+          <code class="tok">--ds-red · decorative / glow</code>
+          <code>#dc2626 · rgb(220, 38, 38) · hsl(0, 72%, 51%)</code>
+          <p>Opacity: .14 orb, .22 shadow. Gradient: radial ambient orbs, .card-glow::hover e .shiny-cta::after.</p>
+          <span class="ds-aa-badge">Contrast: 4.6:1 (AA)</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="ds-sub">Neutrals &amp; Surfaces (White-First)</p>
+    <div class="ds-colors">
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:#ffffff;"><span class="aa" style="color:#161513;">Aa</span></div>
+        <div>
+          <strong>Pure White Canvas</strong>
+          <code class="tok">--ds-white · neutral surface</code>
+          <code>#ffffff · rgb(255, 255, 255) · hsl(0, 0%, 100%)</code>
+          <p>Opacity: .84/.95 header glass. Background principal das seções e cards elevados.</p>
+          <span class="ds-aa-badge">Base Canvas (AAA c/ --ink)</span>
+        </div>
+      </div>
+
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:#faf8f6;"><span class="aa" style="color:#1e2c44;">Aa</span></div>
+        <div>
+          <strong>LFM Warm Paper</strong>
+          <code class="tok">--lfm-paper · neutral surface</code>
+          <code>#faf8f6 · rgb(250, 248, 246) · hsl(30, 29%, 97%)</code>
+          <p>Alternância sutil entre dobras e fundo de cards .lfm-situacao-card.</p>
+          <span class="ds-aa-badge">Contrast: 16.5:1 c/ --ink (AAA)</span>
+        </div>
+      </div>
+
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:#161513;"><span class="aa" style="color:#f4f1ea;">Aa</span></div>
+        <div>
+          <strong>Editorial Ink</strong>
+          <code class="tok">--ink · neutral text</code>
+          <code>#161513 · rgb(22, 21, 19) · hsl(40, 7%, 8%)</code>
+          <p>Opacity: .12 hairline border, .24 strong border. Texto primário, botões escuros e seções de contraste.</p>
+          <span class="ds-aa-badge">Contrast: 18.1:1 on White (AAA)</span>
+        </div>
+      </div>
+
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:#1e2c44;"><span class="aa" style="color:#fff;">Aa</span></div>
+        <div>
+          <strong>LFM Navy</strong>
+          <code class="tok">--lfm-navy · secondary</code>
+          <code>#1e2c44 · rgb(30, 44, 68) · hsl(218, 39%, 19%)</code>
+          <p>Opacity: .10 orb glow. Títulos serifados e extremidade final da barra .lfm-scroll-progress.</p>
+          <span class="ds-aa-badge">Contrast: 13.4:1 on White (AAA)</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="ds-sub">Feedback &amp; Disabled States</p>
+    <div class="ds-colors">
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:rgba(21,128,61,0.12);"><span class="aa" style="color:#15803d;">✓</span></div>
+        <div>
+          <strong>Success</strong>
+          <code class="tok">--ds-success · feedback</code>
+          <code>#15803d · rgb(21, 128, 61) · hsl(142, 72%, 29%)</code>
+          <p>Opacity: .10 bg badge. Status positivo, validações e confirmações.</p>
+          <span class="ds-aa-badge">Contrast: 5.1:1 (AA)</span>
+        </div>
+      </div>
+
+      <div class="ds-sw lfm-animate-card">
+        <div class="ds-chip" style="background:#f1efec;"><span class="aa" style="color:#a19c98;">Aa</span></div>
+        <div>
+          <strong>Disabled</strong>
+          <code class="tok">disabled state · neutral</code>
+          <code>#a19c98 · rgb(161, 156, 152) · hsl(27, 5%, 61%)</code>
+          <p>Texto e borda de controles desabilitados (`cursor: not-allowed`).</p>
+          <span class="ds-aa-badge">Intentional Low Contrast (Disabled)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     04. UI COMPONENTS (COM ANIMAÇÕES)
+     ========================================================================== -->
+<section id="components" class="ds-section">
+  <div class="lfm-hero-ambient-grid" aria-hidden="true"></div>
+  <div class="ds-bg-beam" aria-hidden="true"></div>
+  <div class="ds-ambient-orb orb-red" style="top:30%;left:-120px;" aria-hidden="true"></div>
+
+  <div class="ds-wrap">
+    <div class="ds-head reveal">
+      <div class="ds-eyebrow"><span>Interface · Componentes &amp; Micro-interações</span><span>(04)</span></div>
+      <h2>UI Components</h2>
+      <p>Especificação completa dos 8 grupos de componentes com animações contínuas, transições <code>--ease</code> e classes fiéis aos sistemas de origem.</p>
+    </div>
+
+    <!-- 4.1 Buttons -->
+    <div class="ds-spec reveal">
+      <div class="ds-spec-head"><h3>1. Buttons</h3><span class="ds-spec-tag">.shiny-cta · .lfm-nav-cta · .foot-cta · .presets button</span></div>
+      <div class="ds-row">
+        <button class="shiny-cta is-red"><span>Primary Shiny CTA</span></button>
+        <button class="shiny-cta"><span>Ink Shiny CTA</span></button>
+        <a href="#components" class="lfm-nav-cta">Nav Pill CTA</a>
+        <a href="#components" class="foot-cta">Architectural Outline →</a>
+        <button class="ds-btn-disabled" disabled>Disabled State</button>
+      </div>
+      <code class="ds-meta"><b>Spec:</b> Conic border spin 2.8s + shimmer sweep 4s (.shiny-cta); hover translateY(-2px) + red glow shadow; active translateY(1px).</code>
+    </div>
+
+    <!-- 4.2 Inputs -->
+    <div class="ds-spec reveal">
+      <div class="ds-spec-head"><h3>2. Inputs &amp; Controls</h3><span class="ds-spec-tag">.ds-input · input[type=range] · :focus</span></div>
+      <div class="ds-input-grid">
+        <div class="ds-field">
+          <label for="in1">Nome Completo</label>
+          <input id="in1" class="ds-input" type="text" placeholder="Ex.: Luiz Fernando Matias">
+        </div>
+        <div class="ds-field">
+          <label for="in2">E-mail (Erro)</label>
+          <input id="in2" class="ds-input is-error" type="email" value="contato@invalido">
+        </div>
+        <div class="ds-field">
+          <label>Intensidade Glow <b id="rangeDemoVal" style="color:var(--verm);">65%</b></label>
+          <input type="range" min="0" max="100" value="65" oninput="document.getElementById('rangeDemoVal').textContent=this.value+'%'">
+        </div>
+      </div>
+      <code class="ds-meta"><b>Spec:</b> Border 1px --hair-ink-strong, focus ring 3px rgba(212,61,23,.14) + border --verm; range thumb 16px --verm com borda branca.</code>
+    </div>
+
+    <!-- 4.3 Cards -->
+    <div class="ds-spec reveal">
+      <div class="ds-spec-head"><h3>3. Cards (Glow, Spotlight &amp; Editorial Frame)</h3><span class="ds-spec-tag">.card-glow · .lfm-situacao-card · .frame</span></div>
+      <div class="ds-cards-grid">
+        <article class="card-glow">
+          <div class="glow-bg"></div>
+          <span class="ds-spec-tag" style="margin-bottom:12px;display:inline-block;">AuraGen .card-glow</span>
+          <h4 style="font-family:var(--arch);font-weight:700;font-size:1.2rem;margin-bottom:8px;">Radial Top Glow</h4>
+          <p style="font-size:0.9rem;color:var(--lfm-muted);">Elevação suave de -4px com halo superior vermelho no hover.</p>
+        </article>
+
+        <article class="lfm-situacao-card">
+          <span class="ds-spec-tag" style="margin-bottom:12px;display:inline-block;">LFM .lfm-situacao-card</span>
+          <h4 style="font-family:var(--lfm-serif);font-weight:700;font-size:1.2rem;margin-bottom:8px;">Pointer Spotlight</h4>
+          <p style="font-size:0.9rem;color:var(--lfm-muted);">Mova o cursor sobre este card para ativar o spotlight radial via <code>--mx</code> / <code>--my</code>.</p>
+        </article>
+
+        <figure class="frame">
+          <img src="09-retrato-sorriso-mesa.jpg" alt="Atendimento humanizado">
+          <span class="num">02</span>
+          <figcaption class="cap">Atendimento Direto</figcaption>
+        </figure>
+      </div>
+      <code class="ds-meta"><b>Spec:</b> .card-glow (.glow-bg opacity 0→1); .lfm-situacao-card (pointermove --mx/--my); .frame (img scale 1.06 + dark scrim ::after).</code>
+    </div>
+
+    <!-- 4.4 Navbars -->
+    <div class="ds-spec reveal">
+      <div class="ds-spec-head"><h3>4. Navbars</h3><span class="ds-spec-tag">.lfm-header · .nav-link · .lfm-scroll-progress</span></div>
+      <div style="border:1px solid var(--hair-ink);border-radius:14px;overflow:hidden;background:#fff;">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:2px solid var(--verm);">
+          <strong style="font-family:var(--arch);font-weight:800;font-size:0.9rem;">LFM · DS 2.0</strong>
+          <div style="display:flex;gap:18px;align-items:center;">
+            <a href="#components" class="nav-link is-active">Ativo</a>
+            <a href="#components" class="nav-link">Hover</a>
+            <span class="lfm-nav-cta" style="padding:6px 12px;font-size:10px;">Ação</span>
+          </div>
+        </div>
+      </div>
+      <code class="ds-meta"><b>Spec:</b> Sticky glass backdrop-blur(18px), .nav-link::after red underline 0→100% em 0.32s --ease, barra inferior .lfm-scroll-progress via --lfm-scroll-ratio.</code>
+    </div>
+
+    <!-- 4.5 Sections (Accordion + Lic-Row) -->
+    <div class="ds-spec reveal">
+      <div class="ds-spec-head"><h3>5. Sections (FAQ Accordion &amp; Sweeping Rows)</h3><span class="ds-spec-tag">.accordion-item · .lic-row</span></div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" type="button">
+          <span>Como o Design System combina os três projetos?</span>
+          <span class="accordion-icon">›</span>
+        </button>
+        <div class="accordion-content">
+          <p>Une a estrutura modular e efeitos de brilho do AuraGen, a tipografia cinética e cursor do Grotesk Zero e a identidade editorial do escritório Luiz Fernando Matias.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" type="button">
+          <span>As animações respeitam prefers-reduced-motion?</span>
+          <span class="accordion-icon">›</span>
+        </button>
+        <div class="accordion-content">
+          <p>Sim. Todo o CSS e o script GSAP/IntersectionObserver degradam graciosamente para o estado final visível quando o usuário prefere movimento reduzido.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:26px;">
+        <div class="lic-row">
+          <div><strong style="font-family:var(--arch);font-weight:800;">Direito Civil &amp; Contratos</strong></div>
+          <span style="font-family:var(--mono);font-size:11px;color:var(--lfm-muted);">.lic-row::before</span>
+          <span class="go">Explorar <i>→</i></span>
+        </div>
+        <div class="lic-row">
+          <div><strong style="font-family:var(--arch);font-weight:800;">Direito Trabalhista &amp; Previdenciário</strong></div>
+          <span style="font-family:var(--mono);font-size:11px;color:var(--lfm-muted);">padding-left 14px</span>
+          <span class="go">Explorar <i>→</i></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4.6 Modals & 4.7 Badges & 4.8 Tooltips -->
+    <div class="ds-spec reveal" id="components-modal">
+      <div class="ds-spec-head"><h3>6. Modals · 7. Badges · 8. Tooltips</h3><span class="ds-spec-tag">.ds-modal · .lfm-pillar-chip · .ds-tooltip</span></div>
+      <div class="ds-row">
+        <button class="shiny-cta is-red" id="openModalBtn"><span>Abrir Modal Animado</span></button>
+
+        <span class="lfm-pillar-chip">Badge Pilar</span>
+        <span class="ds-spec-tag" style="display:inline-flex;align-items:center;gap:6px;"><span class="ds-pulse-dot" style="width:7px;height:7px;"></span> Live Status</span>
+        <span style="padding:5px 11px;border-radius:999px;background:var(--ds-success-bg);color:var(--ds-success);font-family:var(--mono);font-size:10.5px;font-weight:600;">✓ Verificado</span>
+
+        <div class="ds-tooltip-wrap">
+          <button class="ds-btn-glass" type="button" style="padding:9px 16px;font-size:0.85rem;">Passe o mouse (Tooltip)</button>
+          <span class="ds-tooltip">Spring Tooltip · cubic-bezier(0.16, 1, 0.3, 1)</span>
+        </div>
+      </div>
+      <code class="ds-meta"><b>Spec:</b> Modal com backdrop-blur(8px) + scale(0.97→1) e fechamento via ESC; Tooltips com translateY(6px→0) e seta inferior.</code>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     05. ÍCONES
+     ========================================================================== -->
+<section id="icons" class="ds-section is-paper">
+  <div class="lfm-hero-ambient-grid" aria-hidden="true"></div>
+  <div class="ds-ambient-orb orb-navy" style="top:10%;right:5%;" aria-hidden="true"></div>
+
+  <div class="ds-wrap">
+    <div class="ds-head reveal">
+      <div class="ds-eyebrow"><span>Foundations · Iconografia &amp; Marcas</span><span>(05)</span></div>
+      <h2>Ícones</h2>
+      <p>Traço geométrico 1.8px–2.2px alinhado à identidade LFM, ícones funcionais e marcas de registro arquitetônico do Grotesk Zero.</p>
+    </div>
+
+    <div class="ds-icons">
+      <div class="ds-icon lfm-animate-card">
+        <div class="stage-i"><svg width="24" height="24" viewBox="0 0 32 32" fill="none"><path d="M8 22L13 8L18 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 22L19 8L24 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 23.5C9.5 25.5 22.5 25.5 26 23.5" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg></div>
+        <code>lfm-monogram<i>brand mark · 24px</i></code>
+      </div>
+      <div class="ds-icon lfm-animate-card">
+        <div class="stage-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+        <code>arrow-right<i>lucide · CTA motion</i></code>
+      </div>
+      <div class="ds-icon lfm-animate-card">
+        <div class="stage-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg></div>
+        <code>shield-authority<i>trust &amp; OAB</i></code>
+      </div>
+      <div class="ds-icon lfm-animate-card">
+        <div class="stage-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></div>
+        <code>scale<i>direito &amp; justiça</i></code>
+      </div>
+      <div class="ds-icon lfm-animate-card">
+        <div class="stage-i"><span class="reg-cross" style="position:relative;opacity:1;"></span></div>
+        <code>.reg-cross<i>24px · 1px --verm</i></code>
+      </div>
+      <div class="ds-icon lfm-animate-card">
+        <div class="stage-i"><span class="ds-pulse-dot"></span></div>
+        <code>.ds-pulse-dot<i>10px · live status</i></code>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     06. ANIMAÇÕES & GLYPH GRID
+     ========================================================================== -->
+<section id="animations" class="ds-section is-ink">
+  <div class="lfm-hero-ambient-grid" aria-hidden="true"></div>
+  <div class="ds-ambient-orb orb-red" style="top:-60px;left:15%;opacity:0.55;" aria-hidden="true"></div>
+
+  <div class="ds-wrap">
+    <div class="ds-head reveal">
+      <div class="ds-eyebrow"><span>Motion · Easing, Scroll &amp; Hover</span><span>(06)</span></div>
+      <h2>Animações &amp; Cinética</h2>
+      <p>Curvas <code>--ease: cubic-bezier(0.16, 1, 0.3, 1)</code>, GSAP ScrollTrigger, Parallax contínuo e grade interativa de glifos com variação de peso 400 → 900.</p>
+    </div>
+
+    <div class="glyphs" id="dsGlyphs">
+      <span class="glyph">A</span><span class="glyph">L</span><span class="glyph">F</span><span class="glyph">M</span>
+      <span class="glyph">§</span><span class="glyph">&amp;</span><span class="glyph">0</span><span class="glyph">7</span>
+      <span class="glyph">R</span><span class="glyph">E</span><span class="glyph">D</span><span class="glyph">→</span>
+      <span class="glyph">a</span><span class="glyph">g</span><span class="glyph">s</span><span class="glyph">!</span>
+    </div>
+
+    <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;">
+      <span style="font-family:var(--mono);font-size:11px;color:rgba(244,241,234,0.68);">Passe o cursor sobre os glifos acima ou clique ao lado para reexecutar as entradas:</span>
+      <button class="shiny-cta is-red" id="replayMotionBtn"><span>Replay .reveal Animations</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- Footer com .foot-mark .fch (peso reativo ao cursor) -->
+<footer class="ds-footer">
+  <div class="ds-wrap">
+    <div class="foot-mark" id="footMark" aria-label="DESIGN SYSTEM 2.0">
+      <span class="fch">D</span><span class="fch">E</span><span class="fch">S</span><span class="fch">I</span><span class="fch">G</span><span class="fch">N</span>&nbsp;<span class="fch" style="color:var(--verm);">2</span><span class="fch" style="color:var(--verm);">.</span><span class="fch" style="color:var(--verm);">0</span>
+    </div>
+    <div class="foot-cols">
+      <span>AuraGen × Grotesk Zero × Luiz Fernando Matias</span>
+      <span>White-First Editorial · Vermilion &amp; Burgundy System</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Live Modal Specimen -->
+<div class="ds-modal-backdrop" id="dsModal" role="dialog" aria-modal="true" aria-labelledby="dsModalTitle">
+  <div class="ds-modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+      <span class="ds-spec-tag">Modal Component · Animated</span>
+      <button id="closeModalBtn" aria-label="Fechar modal" style="padding:6px 10px;border:1px solid var(--hair-ink);border-radius:8px;">✕</button>
+    </div>
+    <h3 id="dsModalTitle" style="font-family:var(--arch);font-weight:800;font-size:1.45rem;margin-bottom:10px;">Demonstração Interativa</h3>
+    <p style="font-size:0.95rem;color:var(--lfm-muted);margin-bottom:22px;">Este modal combina desfoque de fundo, entrada em mola (<code>--ease</code>) e os tokens vermelhos do Design System 2.0.</p>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button id="cancelModalBtn" class="ds-btn-glass" style="padding:10px 18px;font-size:0.88rem;">Fechar</button>
+      <button id="confirmModalBtn" class="shiny-cta is-red" style="padding:10px 20px;font-size:0.88rem;"><span>Confirmar</span></button>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  const header = document.getElementById('lfm-site-header');
+
+  // 1. Custom Cursor (Grotesk Zero)
+  const cursor = document.getElementById('dsCursor');
+  if (cursor && !reduced && window.matchMedia('(pointer: fine)').matches) {
+    window.addEventListener('pointermove', (e) => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top = e.clientY + 'px';
+      const overInteractive = e.target.closest('a, button, .lic-row, .glyph, input');
+      cursor.classList.toggle('is-link', !!overInteractive);
+    }, { passive: true });
+  }
+
+  // 2. Scroll Progress & Parallax (Luiz Fernando Matias)
+  let ticking = false;
+  const navLinks = [...document.querySelectorAll('.lfm-nav .nav-link')];
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+  const onScroll = () => {
+    const y = window.scrollY || 0;
+    const docH = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+    root.style.setProperty('--lfm-scroll-y', `${Math.min(y, 1400)}px`);
+    root.style.setProperty('--lfm-scroll-ratio', (y / docH).toFixed(4));
+    if (header) header.classList.toggle('is-scrolled', y > 20);
+
+    // Active nav-link spy
+    const probe = y + 160;
+    let current = sections[0];
+    sections.forEach(sec => { if (sec.offsetTop <= probe) current = sec; });
+    navLinks.forEach(a => a.classList.toggle('is-active', current && a.getAttribute('href') === '#' + current.id));
+
+    if (!reduced) {
+      document.querySelectorAll('[data-parallax-box]').forEach(box => {
+        const r = box.getBoundingClientRect();
+        const vh = window.innerHeight || 900;
+        if (r.bottom > -100 && r.top < vh + 100) {
+          const progress = (r.top - vh / 2) / vh;
+          const speed = parseFloat(box.getAttribute('data-parallax-speed') || '24');
+          box.style.transform = `translate3d(0, ${Math.round(-progress * speed)}px, 0)`;
+        }
+      });
+    }
+    ticking = false;
+  };
+  window.addEventListener('scroll', () => {
+    if (!ticking) { requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive: true });
+  onScroll();
+
+  // 3. IntersectionObserver for .reveal & .lfm-animate-card
+  const animTargets = document.querySelectorAll('.reveal, .lfm-animate-card');
+  const observeAll = () => {
+    if (reduced || !('IntersectionObserver' in window)) {
+      animTargets.forEach(el => el.classList.add('is-in'));
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    animTargets.forEach((el, idx) => {
+      el.style.setProperty('--lfm-delay', `${(idx % 5) * 60}ms`);
+      io.observe(el);
+    });
+  };
+  observeAll();
+
+  document.getElementById('replayMotionBtn')?.addEventListener('click', () => {
+    animTargets.forEach(el => el.classList.remove('is-in'));
+    setTimeout(() => {
+      animTargets.forEach((el, idx) => {
+        el.style.setProperty('--lfm-delay', `${(idx % 5) * 60}ms`);
+        el.classList.add('is-in');
+      });
+    }, 90);
+  });
+
+  // 4. Pointer Spotlight on .lfm-situacao-card
+  document.querySelectorAll('.lfm-situacao-card').forEach(card => {
+    card.addEventListener('pointermove', (e) => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${Math.round(e.clientX - r.left)}px`);
+      card.style.setProperty('--my', `${Math.round(e.clientY - r.top)}px`);
+    });
+  });
+
+  // 5. GSAP Hero Entrance & Ribbon Drift
+  if (!reduced && window.gsap) {
+    gsap.from('.hero-title .row > span', {
+      yPercent: 110, duration: 1.0, ease: 'expo.out', stagger: 0.12, clearProps: 'transform'
+    });
+    gsap.from('.lfm-hero-visual', {
+      opacity: 0, y: 24, duration: 1.1, delay: 0.15, ease: 'expo.out', clearProps: 'transform,opacity'
+    });
+
+    const r1 = document.getElementById('ribbon1');
+    const r2 = document.getElementById('ribbon2');
+    let p1 = 0, p2 = -50;
+    gsap.ticker.add((_, dt) => {
+      p1 = (p1 - dt * 0.0022) % 50;
+      p2 = (p2 + dt * 0.0018) % 50;
+      if (r1) r1.style.transform = `translate3d(${p1}%,0,0)`;
+      if (r2) r2.style.transform = `translate3d(${p2 - 50}%,0,0)`;
+    });
+  }
+
+  // 6. Interactive Type Tester
+  const testerLine = document.getElementById('testerLine');
+  const cWght = document.getElementById('cWght');
+  const cWdth = document.getElementById('cWdth');
+  const cSize = document.getElementById('cSize');
+  const rWght = document.getElementById('rWght');
+  const rWdth = document.getElementById('rWdth');
+  const rSize = document.getElementById('rSize');
+  const testerRead = document.getElementById('testerRead');
+  const presetBtns = document.querySelectorAll('#presets button');
+
+  const updateTester = () => {
+    const w = cWght.value, d = cWdth.value, s = cSize.value;
+    testerLine.style.fontVariationSettings = `'wght' ${w}, 'wdth' ${d}`;
+    testerLine.style.fontSize = s + 'px';
+    rWght.textContent = w; rWdth.textContent = d; rSize.textContent = s;
+    testerRead.textContent = `wght ${w} · wdth ${d} · ${s}px`;
+  };
+  [cWght, cWdth, cSize].forEach(inp => inp?.addEventListener('input', () => {
+    presetBtns.forEach(b => b.classList.remove('on'));
+    updateTester();
+  }));
+  presetBtns.forEach(btn => btn.addEventListener('click', () => {
+    presetBtns.forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+    cWght.value = btn.dataset.w;
+    cWdth.value = btn.dataset.d;
+    updateTester();
+  }));
+
+  // 7. Accordion (.accordion-trigger / .accordion-content / .accordion-icon)
+  document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const item = trigger.closest('.accordion-item');
+      const content = item.querySelector('.accordion-content');
+      const icon = item.querySelector('.accordion-icon');
+      const isOpen = content.classList.toggle('open');
+      icon.classList.toggle('open', isOpen);
+    });
+  });
+
+  // 8. Mobile Drawer (.mobile-menu)
+  const mobileMenu = document.getElementById('mobileMenu');
+  document.getElementById('menuBtn')?.addEventListener('click', () => mobileMenu.classList.add('open'));
+  document.getElementById('closeMenuBtn')?.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  // 9. Modal
+  const modal = document.getElementById('dsModal');
+  const openModal = () => modal.classList.add('open');
+  const closeModal = () => modal.classList.remove('open');
+  ['openModalBtn', 'openModalNavBtn', 'heroModalTrigger'].forEach(id => {
+    document.getElementById(id)?.addEventListener('click', (e) => { e.preventDefault(); openModal(); });
+  });
+  ['closeModalBtn', 'cancelModalBtn', 'confirmModalBtn'].forEach(id => {
+    document.getElementById(id)?.addEventListener('click', closeModal);
+  });
+  modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+  // 10. Footer Cursor-Weight (.foot-mark .fch)
+  const footMark = document.getElementById('footMark');
+  if (footMark && !reduced) {
+    const chars = [...footMark.querySelectorAll('.fch')];
+    footMark.addEventListener('pointermove', (e) => {
+      chars.forEach(ch => {
+        const r = ch.getBoundingClientRect();
+        const dist = Math.abs(e.clientX - (r.left + r.width / 2));
+        const w = Math.max(150, Math.round(900 - Math.min(dist, 240) * 3.1));
+        ch.style.fontVariationSettings = `'wght' ${w}`;
+      });
+    });
+    footMark.addEventListener('pointerleave', () => {
+      chars.forEach(ch => { ch.style.fontVariationSettings = `'wght' 900`; });
+    });
+  }
+})();
+</script>
+</body>
+</html>

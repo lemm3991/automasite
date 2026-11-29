@@ -1,0 +1,529 @@
+{
+  "priority": [
+    "logo",
+    "observed-css-usage",
+    "asset",
+    "explicit-visual-inference"
+  ],
+  "colors": [
+    {
+      "value": "#ffffff",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "pixels": 1808,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#feffff",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "pixels": 32,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#fffeff",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "pixels": 23,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#500010",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "pixels": 5,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#f0d0e0",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "pixels": 4,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0a0a0",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "pixels": 4,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0a0b0",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "pixels": 3,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0b0b0",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "pixels": 3,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#8e2124",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "pixels": 42062,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#8c2224",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "pixels": 649,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#8f2124",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "pixels": 258,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#902020",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "pixels": 44849,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#802020",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "pixels": 651,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#902030",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "pixels": 244,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#903030",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "pixels": 232,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#702020",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "pixels": 168,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#131313",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "pixels": 231,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#131413",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "pixels": 62,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#141414",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "pixels": 51,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#203040",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "pixels": 83,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#504030",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "pixels": 63,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#605040",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "pixels": 59,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#706050",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "pixels": 41,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#304050",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "pixels": 39,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#000508",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "pixels": 62,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#000407",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "pixels": 53,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#e0edf6",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "pixels": 52,
+      "method": "exact-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#102030",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "pixels": 193,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#d0e0f0",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "pixels": 181,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#a0c0d0",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "pixels": 123,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#c0d0e0",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "pixels": 117,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#203040",
+      "source": "asset",
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "pixels": 103,
+      "method": "quantized-pixel-sample",
+      "status": "candidate"
+    },
+    {
+      "value": "#5f6360",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(2)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#000",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(4)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#080808",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(4)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#eff1f2",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#166aea",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#116dff",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#20303c",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#fff",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#7fccf7",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(12)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#3899ec",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(12)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#ff4040",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(14)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#ffffff",
+      "selector": "[id=\"css_masterPage\"]",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/index.html",
+      "sha256": "fd85d20082f310e7261ab2ab7c459375f5f0673f4eb32302e920726e8c98f583",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#5f6360",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(2)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#000",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(4)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#080808",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(4)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#eff1f2",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#166aea",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#116dff",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#20303c",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#fff",
+      "selector": "html:nth-of-type(1) > head:nth-of-type(1) > style:nth-of-type(5)",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    },
+    {
+      "value": "#ffffff",
+      "selector": "[id=\"css_masterPage\"]",
+      "source": "css",
+      "path": "leads/luiz-fernando-matias/referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "sha256": "92943138ccf6eb79438fed002c528008c7470b93b8d1fc0a9a17a51fdf167289",
+      "status": "candidate",
+      "origin": "css-declaration",
+      "usageVerified": false,
+      "usageMethod": "declaration-only"
+    }
+  ]
+}

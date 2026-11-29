@@ -1,0 +1,112 @@
+---
+import './luiz-matias.css';
+---
+<section id="situacoes" class="lfm-sec lfm-sec-alt">
+  <div class="lfm-wrap">
+    <div class="lfm-section-head">
+      <div class="lfm-signature-bar" aria-hidden="true" style="display:none;"></div>
+      <h2>Você está passando por alguma dessas situações?</h2>
+      <p class="lfm-section-lead">
+        Problemas jurídicos costumam gerar insegurança quando faltam explicações claras. Veja cenários comuns em que a análise técnica desde o início protege seus direitos e seu patrimônio.
+      </p>
+    </div>
+
+    <div class="lfm-situacoes-grid">
+      <article class="lfm-situacao-card lfm-animate-card">
+        <span class="lfm-situacao-tag">Questões Trabalhistas</span>
+        <h3>Saiu do emprego e suspeita que valores ficaram para trás?</h3>
+        <p>Verbas rescisórias, horas extras não pagas, trabalho sem registro em carteira, adicional de insalubridade ou demissão sem justa causa mal calculada.</p>
+      </article>
+
+      <article class="lfm-situacao-card lfm-animate-card">
+        <span class="lfm-situacao-tag">Previdenciário · INSS</span>
+        <h3>Teve aposentadoria ou auxílio negado pelo INSS?</h3>
+        <p>Indeferimentos injustos, dúvidas sobre tempo de contribuição rural ou urbano, pensão por morte ou necessidade de revisão do benefício concedido.</p>
+      </article>
+
+      <article class="lfm-situacao-card lfm-animate-card">
+        <span class="lfm-situacao-tag">Família · Divórcio</span>
+        <h3>Precisa formalizar um divórcio com segurança e calma?</h3>
+        <p>Dúvidas sobre partilha de bens, pensão alimentícia, guarda ou possibilidade de fazer o divórcio consensual de forma rápida em cartório.</p>
+      </article>
+
+      <article class="lfm-situacao-card lfm-animate-card">
+        <span class="lfm-situacao-tag">Sucessões · Inventário</span>
+        <h3>Bens de família aguardando inventário para poder transferir?</h3>
+        <p>Imóveis ou contas bloqueadas após falecimento que exigem inventário extrajudicial em cartório ou judicial para regularizar a herança.</p>
+      </article>
+
+      <article class="lfm-situacao-card lfm-animate-card">
+        <span class="lfm-situacao-tag">Imobiliário</span>
+        <h3>Comprou um imóvel apenas com contrato particular, sem escritura?</h3>
+        <p>Risco patrimonial por falta de matrícula definitiva, necessidade de usucapião, averbação ou regularização documental junto ao cartório de imóveis.</p>
+      </article>
+
+      <article class="lfm-situacao-card lfm-animate-card">
+        <span class="lfm-situacao-tag">Cível &amp; Contratos</span>
+        <h3>Prejuízo por contrato descumprido ou problema de consumo?</h3>
+        <p>Cobranças indevidas, quebra de acordo comercial, responsabilidade civil ou necessidade de revisar cláusulas antes de assumir um compromisso.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<aside class="lfm-parallax-band" data-parallax-box data-parallax-speed="35" aria-label="Compromisso do escritório">
+  <div class="lfm-parallax-media" aria-hidden="true">
+    <img
+      src="/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg"
+      alt="Fundamentação jurídica criteriosa e acompanhamento em todas as etapas"
+      width="1600"
+      height="1067"
+      loading="lazy"
+    />
+  </div>
+  <div class="lfm-parallax-overlay" aria-hidden="true"></div>
+
+  <div class="lfm-parallax-content">
+    <div class="lfm-parallax-quote">
+      <span class="lfm-parallax-badge">Compromisso Jurídico · OAB/SC 57.323</span>
+      <blockquote>
+        <span class="lfm-quote-line">“Decisões jurídicas exigem informações corretas</span>
+        <span class="lfm-quote-line">e acompanhamento em todas as etapas do processo.”</span>
+      </blockquote>
+    </div>
+    <a class="lfm-btn-primary" href="#contato">
+      <span>Solicitar orientação</span>
+      <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</aside>
+
+<script is:inline>
+  (() => {
+    if (window.__lfmParallaxBandInit) return;
+    window.__lfmParallaxBandInit = true;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+
+    const band = document.querySelector('.lfm-parallax-band');
+    if (!band) return;
+
+    let ticking = false;
+    const updateParallax = () => {
+      const rect = band.getBoundingClientRect();
+      const vh = window.innerHeight || 900;
+      if (rect.bottom > -100 && rect.top < vh + 100) {
+        const progress = (rect.top - vh / 2) / vh;
+        const speed = parseFloat(band.getAttribute('data-parallax-speed') || '35');
+        const shift = Math.round(-progress * speed);
+        band.style.setProperty('--band-parallax', `${shift}px`);
+      }
+      ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        requestAnimationFrame(updateParallax);
+        ticking = true;
+      }
+    }, { passive: true });
+    updateParallax();
+  })();
+</script>

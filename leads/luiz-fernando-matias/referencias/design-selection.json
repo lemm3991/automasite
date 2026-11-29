@@ -1,0 +1,53 @@
+{
+  "slug": "luiz-fernando-matias",
+  "selectedDesignSystems": [
+    {
+      "name": "parallax-clean",
+      "path": "Design System/temas_claros/parallax-clean/design-system.html",
+      "sourceSha256": "2d2bb18d4a8051ae73716c19e1de86dad0ae12d930067695c20b895bd7198639",
+      "selectionReason": "Proporção assimétrica de colunas e camadas de imagem com profundidade sutil no scroll (parallax limpo e respeitando prefers-reduced-motion).",
+      "observations": [
+        {
+          "excerpt": "grid-template-columns: 1fr 1.2fr;",
+          "benefit": "Proporção assimétrica de colunas e camadas de imagem com profundidade sutil no scroll (parallax limpo e respeitando prefers-reduced-motion).",
+          "factIds": [
+            "lawyer-name",
+            "brand-pillars"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "architecture-studio.aura.build",
+      "path": "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/design-system.html",
+      "sourceSha256": "8eed37ef6f2d3150a46a0d666d99a3a732aa81b18e3a91bdb3d0716b378e642e",
+      "selectionReason": "Linhas finas de contenção estrutural que organizam áreas jurídicas, etapas de atendimento e credenciais sem poluição visual.",
+      "observations": [
+        {
+          "excerpt": "border-x border-[#C4CFC0]/60",
+          "benefit": "Linhas finas de contenção estrutural que organizam áreas jurídicas, etapas de atendimento e credenciais sem poluição visual.",
+          "factIds": [
+            "practice-areas",
+            "oab-number"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aris-photograph.aura.build",
+      "path": "Design System/temas_claros/aris-photograph.aura.build/aris-photograph.aura.build/design-system.html",
+      "sourceSha256": "dee1287eb113b84b11dd0efd3f8f3d4351e6adc3ac209a57ca5e2c6ddc670099",
+      "selectionReason": "Combinação de Playfair Display editorial com fotografia autoral em molduras limpas, valorizando os 4 retratos reais do advogado.",
+      "observations": [
+        {
+          "excerpt": "Playfair+Display:wght@400;500;600;700;900",
+          "benefit": "Combinação de Playfair Display editorial com fotografia autoral em molduras limpas, valorizando os 4 retratos reais do advogado.",
+          "factIds": [
+            "lawyer-name",
+            "education-unesc"
+          ]
+        }
+      ]
+    }
+  ]
+}

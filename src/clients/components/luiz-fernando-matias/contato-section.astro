@@ -1,0 +1,137 @@
+---
+import './luiz-matias.css';
+---
+<section id="contato" class="lfm-sec lfm-sec-alt">
+  <div class="lfm-wrap">
+    <div class="lfm-section-head">
+      <div class="lfm-signature-bar" aria-hidden="true" style="display:none;"></div>
+      <h2>Solicite orientação jurídica com clareza e atendimento humanizado</h2>
+      <p class="lfm-section-lead">
+        Escolha o canal mais prático para conversar diretamente com o Dr. Luiz Fernando Iladi Matias (OAB/SC 57.323): atendimento imediato via WhatsApp ou envio de resumo pelo formulário.
+      </p>
+    </div>
+
+    <div class="lfm-contact-grid">
+      <aside class="lfm-contact-card lfm-animate-card">
+        <div class="lfm-contact-profile">
+          <img
+            src="/assets/clients/luiz-fernando-matias/10-retrato-close-acolhedor.jpg"
+            alt="Luiz Fernando Iladi Matias — Advogado OAB/SC 57.323"
+            width="1024"
+            height="1024"
+            loading="lazy"
+          />
+          <div>
+            <strong style="display:block; font-family: 'Playfair Display', serif; font-size: 1.15rem;">Dr. Luiz Fernando Iladi Matias</strong>
+            <span style="font-size: 0.86rem; color: #f3c4c6; font-weight: 700;">Advogado · OAB/SC 57.323</span>
+          </div>
+        </div>
+
+        <p style="font-size: 0.94rem; line-height: 1.65; color: #dce2ec; margin: 0;">
+          Atuação em Forquilhinha/SC e região em causas Cíveis, Trabalhistas, Previdenciárias, Divórcios, Inventários e Regularização de Imóveis.
+        </p>
+
+        <div class="lfm-contact-list">
+          <div>
+            <span style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; color:#a9b6c9;">WhatsApp / Telefone</span>
+            <a href="tel:+5548988094141">(48) 98809-4141</a>
+          </div>
+          <div>
+            <span style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; color:#a9b6c9;">E-mail Profissional</span>
+            <a href="mailto:luiz.fermatias@hotmail.com">luiz.fermatias@hotmail.com</a>
+          </div>
+          <div>
+            <span style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; color:#a9b6c9;">Atuação Regional</span>
+            <span>Forquilhinha / SC e atendimentos digitais</span>
+          </div>
+        </div>
+
+        <a
+          class="lfm-btn-primary"
+          style="justify-content:center; width:100%; box-sizing:border-box;"
+          href="https://wa.me/5548988094141?text=Ol%C3%A1%2C%20Dr.%20Luiz%20Fernando.%20Preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Iniciar Conversa no WhatsApp</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </aside>
+
+      <form id="lfm-contact-form" class="lfm-form lfm-animate-card" onsubmit="return false;">
+        <div class="lfm-form-row">
+          <div class="lfm-field">
+            <label for="lfm-nome">Nome completo *</label>
+            <input id="lfm-nome" name="nome" type="text" required placeholder="Seu nome" />
+          </div>
+          <div class="lfm-field">
+            <label for="lfm-telefone">Telefone / WhatsApp *</label>
+            <input id="lfm-telefone" name="telefone" type="tel" required placeholder="(48) 90000-0000" />
+          </div>
+        </div>
+
+        <div class="lfm-form-row">
+          <div class="lfm-field">
+            <label for="lfm-email">E-mail *</label>
+            <input id="lfm-email" name="email" type="email" required placeholder="seu@email.com" />
+          </div>
+          <div class="lfm-field">
+            <label for="lfm-assunto">Área / Assunto</label>
+            <select id="lfm-assunto" name="assunto">
+              <option value="Direito Civil / Contratos">Direito Civil / Contratos</option>
+              <option value="Direito Trabalhista">Direito Trabalhista</option>
+              <option value="Direito Previdenciário / INSS">Direito Previdenciário / INSS</option>
+              <option value="Divórcio / Inventário Extrajudicial">Divórcio / Inventário Extrajudicial</option>
+              <option value="Regularização de Imóveis">Regularização de Imóveis</option>
+              <option value="Outro assunto jurídico">Outro assunto jurídico</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="lfm-field">
+          <label for="lfm-mensagem">Resumo breve da situação</label>
+          <textarea id="lfm-mensagem" name="mensagem" rows="4" placeholder="Conte brevemente sua dúvida para agilizar a orientação inicial."></textarea>
+        </div>
+
+        <div id="lfm-form-feedback" class="lfm-form-status" role="status"></div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+          <button type="submit" class="lfm-btn-primary">
+            <span>Enviar e continuar no WhatsApp</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <span style="font-size:0.82rem; color: var(--lfm-muted);">
+            Atendimento protegido por sigilo profissional OAB/SC 57.323.
+          </span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const form = document.getElementById('lfm-contact-form');
+      const feedback = document.getElementById('lfm-form-feedback');
+      if (!form || !feedback) return;
+
+      form.addEventListener('submit', () => {
+        const nome = document.getElementById('lfm-nome')?.value?.trim() || '';
+        const tel = document.getElementById('lfm-telefone')?.value?.trim() || '';
+        const email = document.getElementById('lfm-email')?.value?.trim() || '';
+        const assunto = document.getElementById('lfm-assunto')?.value || 'Orientação Jurídica';
+        const msg = document.getElementById('lfm-mensagem')?.value?.trim() || '';
+
+        if (!nome || !tel || !email) {
+          feedback.style.display = 'block';
+          feedback.textContent = 'Preencha nome, telefone e e-mail antes de prosseguir.';
+          return;
+        }
+
+        const text = `Olá, Dr. Luiz Fernando. Meu nome é ${nome} (${tel} / ${email}). Assunto: ${assunto}. ${msg ? 'Resumo: ' + msg : ''}`;
+        const waUrl = `https://wa.me/5548988094141?text=${encodeURIComponent(text)}`;
+        feedback.style.display = 'block';
+        feedback.innerHTML = `Dados preparados com segurança. <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="color:#8e2124;font-weight:700;text-decoration:underline;">Abrir conversa no WhatsApp agora →</a> ou encaminhar para luiz.fermatias@hotmail.com.`;
+      });
+    })();
+  </script>
+</section>

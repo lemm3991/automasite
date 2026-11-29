@@ -1,0 +1,228 @@
+{
+  "assets": [
+    {
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "category": "logo",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Logotipo horizontal em fundo branco com monograma de balança em bordô e nome Luiz Fernando Iladi Matias OAB/SC 57.323 (baixa resolução 64x40 no site original).",
+      "observableDetails": [
+        "Dimensões reduzidas 64x40px no cabeçalho original",
+        "Monograma estilizado em forma de balança/duplo M em bordô sobre fundo branco"
+      ],
+      "allowedCaptions": [
+        "Logotipo Luiz Fernando Iladi Matias Advocacia"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/02-Instagram.png",
+      "sha256": "a787e2756ff1f50f457193dcd08f3fa5229f9266ae50c9b529cbf62e7d9e3650",
+      "category": "icon",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Ícone monocromático de mídia social (Instagram) usado no cabeçalho superior.",
+      "observableDetails": [
+        "Ícone pequeno 20x20px em fundo transparente",
+        "Traço linear preto do ícone Instagram"
+      ],
+      "allowedCaptions": [
+        "Instagram"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/03-08ab05_766fb57a9a774d578f39ad2152d750d9_mv2.jpg",
+      "sha256": "2df7b0f9d8111ac26d19cbd31dfc6f4b814687b13c32bc0e5c4a516f0555141d",
+      "category": "decoration",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Imagem genérica de terno escuro segurando livro jurídico aberto sobre prateleira no site Wix antigo (não utilizar na nova versão por haver fotos reais).",
+      "observableDetails": [
+        "Imagem 633x900px sem rosto identificável",
+        "Livro aberto segurado por pessoa em terno escuro"
+      ],
+      "allowedCaptions": [
+        "Imagem ilustrativa original do site Wix"
+      ],
+      "provenance": "stock"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/04-95d9be60e88844eaa92ed30f871d5bae.jpg",
+      "sha256": "c32886798797f35e96380de2d6e9a8baef6f0c391ad071d5d53a8d49e764dcb0",
+      "category": "decoration",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Foto de banco de imagens com silhuetas em reunião corporativa e tablet com gráficos financeiros (genérica; substituída pelos retratos reais).",
+      "observableDetails": [
+        "Foto de banco 543x800px com silhuetas contra janela",
+        "Tablet com gráficos em primeiro plano"
+      ],
+      "allowedCaptions": [
+        "Imagem genérica de reunião corporativa"
+      ],
+      "provenance": "stock"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/05-Instagram.png",
+      "sha256": "369ca3880146816a362e821481befcae078be4546c5f71df224f587942a26428",
+      "category": "icon",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Ícone de Instagram usado na área de contato e rodapé do site original.",
+      "observableDetails": [
+        "Ícone 26x26px em preto",
+        "Representa link social Instagram"
+      ],
+      "allowedCaptions": [
+        "Instagram"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/06-08ab05_44e8084468344fe7bd421dfabe194cf1_mv2.jpg",
+      "sha256": "e0e1349c1d483c6e016eea234c9dc14ab565253f525bc897d215632832f3d477",
+      "category": "decoration",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Arte vertical antiga com texto embutido em fundo bordô e recorte antigo do advogado (não reutilizar por texto cortado e baixa qualidade de recorte).",
+      "observableDetails": [
+        "Imagem 633x1120px com texto embutido e monograma",
+        "Retrato recortado com gravata azul na parte inferior"
+      ],
+      "allowedCaptions": [
+        "Banner antigo do site Wix"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "category": "logo",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Identidade visual oficial em fundo bordô sólido com monograma da balança em branco e inscrição Luiz Fernando Iladi Matias OAB/SC 57.323.",
+      "observableDetails": [
+        "Dimensões 220x220px em fundo bordô uniforme",
+        "Monograma estilizado branco da balança jurídica e tipografia serifada branca"
+      ],
+      "allowedCaptions": [
+        "Brasão e identidade visual Luiz Fernando Iladi Matias — OAB/SC 57.323"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/08-retrato-formal-mesa.jpg",
+      "sha256": "b500c9906faae94ae9ddfb2de5f1dced8e3226e2ccb56201505649d5edd393b2",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Retrato formal em primeiro plano de Luiz Fernando Iladi Matias sentado em poltrona executiva, terno azul-marinho, gravata listrada bordô e azul, óculos sem aro e estante jurídica ao fundo.",
+      "observableDetails": [
+        "Foto autêntica 1024x819px com iluminação natural lateral de persiana",
+        "Expressão sóbria e segura diante de estante de livros jurídicos"
+      ],
+      "allowedCaptions": [
+        "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+        "Atuação jurídica técnica e criteriosa"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/09-retrato-sorriso-mesa.jpg",
+      "sha256": "23b46e25487321811d9771dbd1b05edc0afe138128d3d65b705748d89dd259a4",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Retrato acolhedor de Luiz Fernando Iladi Matias sentado à mesa de madeira do escritório com mãos apoiadas e expressão confiante e empática.",
+      "observableDetails": [
+        "Foto autêntica 1024x819px em plano médio à mesa de atendimento",
+        "Terno azul-marinho, gravata listrada em bordô e estante com diplomas e códigos ao fundo"
+      ],
+      "allowedCaptions": [
+        "Atendimento humanizado e transparente em todas as etapas",
+        "Dr. Luiz Fernando Iladi Matias em seu escritório"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/10-retrato-close-acolhedor.jpg",
+      "sha256": "fc9082bce18d14e6b84693820f4091823ff666df3b14252a0e130a373e2d8526",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Retrato em close com leve sorriso de Luiz Fernando Iladi Matias em poltrona executiva, terno azul-marinho e gravata listrada em bordô.",
+      "observableDetails": [
+        "Foto quadrada 1024x1024px nítida com foco no rosto",
+        "Fundo discreto de persiana e poltrona executiva em couro"
+      ],
+      "allowedCaptions": [
+        "Luiz Fernando Iladi Matias — Advogado OAB/SC 57.323"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg",
+      "sha256": "ccbf5349bbee60e3ba6ffa6cac36da19ddbcc988a5c450103f91b2a83a2d9007",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Retrato executivo de Luiz Fernando Iladi Matias em pé com braços cruzados no escritório, janela ampla com vista urbana à esquerda e estante de códigos jurídicos à direita.",
+      "observableDetails": [
+        "Foto editorial 1024x824px em ambiente real de escritório de advocacia",
+        "Postura firme de autoridade profissional com terno azul-marinho e gravata listrada bordô"
+      ],
+      "allowedCaptions": [
+        "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323",
+        "Soluções jurídicas estratégicas com rigor técnico e clareza"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Fotografia editorial de acervo clássico com estantes em madeira escura e bustos em mármore (Unsplash, sem pessoas).",
+      "observableDetails": [
+        "Foto de alta resolução 1600x1067px oriunda do Unsplash (photo-1505664194779)",
+        "Estantes altas de livros clássicos encadernados em couro em ambiente escuro editorial"
+      ],
+      "allowedCaptions": [
+        "Fundamentação jurídica criteriosa e acompanhamento em todas as etapas"
+      ],
+      "provenance": "stock"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Fotografia arquitetônica contemporânea de edifícios corporativos em ângulo ascendente com linhas geométricas em vidro e estrutura escura (Unsplash, sem pessoas).",
+      "observableDetails": [
+        "Foto de alta resolução 1600x1067px oriunda do Unsplash (photo-1486406146926)",
+        "Perspectiva ascendente geométrica com iluminação dourada quente na marquise e céu claro"
+      ],
+      "allowedCaptions": [
+        "Estratégia jurídica moderna para decisões seguras"
+      ],
+      "provenance": "stock"
+    }
+  ]
+}

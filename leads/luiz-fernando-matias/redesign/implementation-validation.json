@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "slug": "luiz-fernando-matias",
+  "phase": "implemented",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "Resolução de conflito cinético registrada: Mantida intensidade 5/10 nos Five Dials com motionDirection 3/4 para entregar o parallax arquitetônico suave e animações fluidas solicitados pelo cliente, mantendo todas as microinterações abaixo de 260ms e conteúdo 100% visível sem bloqueio de opacidade.",
+    "Revisão visual de composição solicitada com caputo-bastos-advogados; 88% é heurística, não reprovação"
+  ],
+  "planHash": "110718aaa88c99a24f9588d49769f776dc3403155393cbe3e95016768b2def51",
+  "inputHashes": {
+    "leads/luiz-fernando-matias/referencias/creative-brief.md": "6ce0663264955ce2cde194646168192eacf95ffde142c5d653deb42d9f2d67b9",
+    "leads/luiz-fernando-matias/referencias/art-direction.json": "96660cb30a917079070ac9d14c1617492ea6fb851dfc6f8e0733282ad620dc35",
+    "leads/luiz-fernando-matias/referencias/design-selection.json": "9ebebd8d59d13e3e469db5060076c4bc81d0032303faa8cd854abbbac4a0ed42",
+    "leads/luiz-fernando-matias/visual/visual-handoff.json": "1a7f12b8b7017495a1c956e4245fffe5371e55871ebf4c4ef4b57fe2435c3456",
+    "leads/luiz-fernando-matias/referencias/site-atual.md": "08a57e9dd725f4841899742ce0a6db17a9c03e0011062f7a143a87e567f75bc3",
+    "leads/luiz-fernando-matias/lead.json": "2e48a39d0d99b77ac1bf48c7b583a2014974f2033a0de3e74d6505493e75bf9c",
+    "leads/luiz-fernando-matias/referencias/assets-manifest.json": "a91c2a590d624c71e0bef2ca5d44338f74b1655f1215e4c740036e0081e0712c",
+    "leads/luiz-fernando-matias/referencias/source-evidence.json": "8f600d43c8bd33e9a267a4fd257f908f447f12c6b812f7a96f47da8e5f414edb",
+    "leads/luiz-fernando-matias/referencias/source-review.json": "5fa89269e606b53b00fe89dff4d3d5d411e3d6e017c7df0e2d382f5b3ce32b13",
+    "leads/luiz-fernando-matias/referencias/asset-review.json": "acd60584576c1cf858589f37fa2cc0734833c2f0b47dabec5b66dabfff07173f",
+    "Design System/temas_claros/parallax-clean/design-system.html": "2d2bb18d4a8051ae73716c19e1de86dad0ae12d930067695c20b895bd7198639",
+    "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/design-system.html": "8eed37ef6f2d3150a46a0d666d99a3a732aa81b18e3a91bdb3d0716b378e642e",
+    "Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/STACK.md": "3ab2be6362f25e43e60ccb85b2e806a22b7915452f7debec593f9d22b9bd63ee",
+    "Design System/temas_claros/aris-photograph.aura.build/aris-photograph.aura.build/design-system.html": "dee1287eb113b84b11dd0efd3f8f3d4351e6adc3ac209a57ca5e2c6ddc670099",
+    "Design System/temas_claros/aris-photograph.aura.build/aris-photograph.aura.build/STACK.md": "9b08c2885770a77adf6d0618f4c40ad473b906a713eaa70a4a130de9f981962b"
+  },
+  "checkedAt": "2026-11-26T01:42:27.967Z",
+  "fingerprint": {
+    "heroType": "unknown",
+    "sectionOrder": [
+      "hero",
+      "benefits",
+      "services",
+      "about",
+      "process",
+      "faq",
+      "contact",
+      "footer"
+    ],
+    "imageStrategy": [],
+    "gridStrategy": [
+      "1",
+      "2",
+      "3"
+    ],
+    "backgroundTreatment": [
+      "light",
+      "none",
+      "continuous"
+    ],
+    "cardTreatment": "unknown",
+    "typography": [
+      "Playfair Display",
+      "Plus Jakarta Sans"
+    ],
+    "motion": "shared-parallax",
+    "rhythm": "unknown",
+    "ctaStyle": "unknown",
+    "selectedVariants": [
+      {
+        "variant": "luiz-hero",
+        "file": "src/clients/components/luiz-fernando-matias/luiz-hero.astro",
+        "sha256": "ba193c50c5b87b8519c5828604e46dbc35a59d07f163f2047339050be9a8f0c7"
+      },
+      {
+        "variant": "situacoes-section",
+        "file": "src/clients/components/luiz-fernando-matias/situacoes-section.astro",
+        "sha256": "88d1d5588badfeb4366bd58178981fe1d15af3d9b44476b7aa1c17c869297e85"
+      },
+      {
+        "variant": "solucoes-section",
+        "file": "src/clients/components/luiz-fernando-matias/solucoes-section.astro",
+        "sha256": "f27b5be14d7c7fffbf13f6c8e28344637ba411b970f647c40207263716bb1248"
+      },
+      {
+        "variant": "credibilidade-section",
+        "file": "src/clients/components/luiz-fernando-matias/credibilidade-section.astro",
+        "sha256": "9e183bd7fbb51401062c9c5fbe3346a966d638a474669ade1d7b8340269b4d91"
+      },
+      {
+        "variant": "atendimento-section",
+        "file": "src/clients/components/luiz-fernando-matias/atendimento-section.astro",
+        "sha256": "a72ca643ac18686add8e11193a4a3b2d54ab7e7ec6905f921bf4abd10a2d5f4e"
+      },
+      {
+        "variant": "faq-section",
+        "file": "src/clients/components/luiz-fernando-matias/faq-section.astro",
+        "sha256": "b038e20ff3e90a6b87d7cded5b855f1c96ccd1b0a261ed16e51260652de6687b"
+      },
+      {
+        "variant": "contato-section",
+        "file": "src/clients/components/luiz-fernando-matias/contato-section.astro",
+        "sha256": "9d30f12dab992b646a17e3115ad2f48f4d02074136f98884deae37343f438631"
+      },
+      {
+        "variant": "rodape-section",
+        "file": "src/clients/components/luiz-fernando-matias/rodape-section.astro",
+        "sha256": "efb78c8063efa5ace852df64fe5cc84abaccec0e375a724b41221c3ffef94300"
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "slug": "brotto-campelo",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 44,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.25,
+        "imageStrategy": null,
+        "gridStrategy": 0.6666666666666666,
+        "backgroundTreatment": 0.5,
+        "cardTreatment": null,
+        "typography": 0.3333333333333333,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "cadas-arquitetura",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 60,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.4444444444444444,
+        "imageStrategy": null,
+        "gridStrategy": 0.75,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 1,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "caputo-bastos-advogados",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 88,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.5,
+        "imageStrategy": null,
+        "gridStrategy": 1,
+        "backgroundTreatment": 1,
+        "cardTreatment": null,
+        "typography": 1,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "delta-pan",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 40,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.5555555555555556,
+        "imageStrategy": null,
+        "gridStrategy": 0.5,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 0.3333333333333333,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "dl-cabeleireiros",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 50,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.5,
+        "imageStrategy": null,
+        "gridStrategy": 0.6666666666666666,
+        "backgroundTreatment": 0.5,
+        "cardTreatment": null,
+        "typography": 0.3333333333333333,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "iorc-odontologia",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 42,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.5,
+        "imageStrategy": null,
+        "gridStrategy": 0.6666666666666666,
+        "backgroundTreatment": 0.5,
+        "cardTreatment": null,
+        "typography": 0,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "juliana-pippi-arquitetura",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 37,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.4444444444444444,
+        "imageStrategy": null,
+        "gridStrategy": 0.5,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 0.3333333333333333,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "metalurgica-sao-jorge",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 39,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.625,
+        "imageStrategy": null,
+        "gridStrategy": 0.75,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 0,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    },
+    {
+      "slug": "salete-cabeleireira",
+      "method": "Heurística aproximada de composição; hashes são diagnóstico separado e não reduzem a similaridade",
+      "structuralSimilarity": 54,
+      "knownDimensions": 4,
+      "dimensions": {
+        "heroType": null,
+        "sectionOrder": 0.375,
+        "imageStrategy": null,
+        "gridStrategy": 0.6,
+        "backgroundTreatment": 0.2,
+        "cardTreatment": null,
+        "typography": 1,
+        "rhythm": null,
+        "ctaStyle": null
+      },
+      "sharedBaseVariants": [],
+      "identicalComponentSources": 0
+    }
+  ],
+  "limitations": [
+    "Trechos existentes não comprovam interpretação factual; revisar sentido e imagens.",
+    "Similaridade estrutural não mede qualidade visual."
+  ]
+}

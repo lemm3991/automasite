@@ -1,0 +1,40 @@
+{
+  "slug": "luiz-fernando-matias",
+  "client": "Luiz Fernando Iladi Matias Advocacia",
+  "domain": "luizfermatias.wixsite.com",
+  "auditTimestamp": "2026-11-25T15:55:29.409Z",
+  "sitemapsInspected": [
+    "/sitemap.xml",
+    "/wp-sitemap.xml",
+    "/page-sitemap.xml",
+    "/sitemap_index.xml",
+    "/robots.txt"
+  ],
+  "realPages": [
+    {
+      "url": "https://luizfermatias.wixsite.com/advocacia",
+      "type": "ROTA_REAL_PRINCIPAL",
+      "category": "home",
+      "localPath": "referencias/site-baixado/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 556337
+    },
+    {
+      "url": "https://luizfermatias.wixsite.com/advocacia/entre-em-contato",
+      "type": "ROTA_REAL_SECUNDARIA",
+      "category": "contato",
+      "localPath": "referencias/site-baixado/advocacia/entre-em-contato/index.html",
+      "status": "DOWNLOADED",
+      "bytes": 481939
+    },
+    {
+      "url": "https://luizfermatias.wixsite.com/advocacia#dossie-cliente",
+      "type": "ROTA_DOSSIE_CLIENTE",
+      "category": "credenciais",
+      "localPath": "referencias/site-baixado/dossie-cliente-verificado.html",
+      "status": "DOWNLOADED",
+      "bytes": 1921
+    }
+  ],
+  "homeAnchors": []
+}

@@ -1,0 +1,274 @@
+{
+  "handoffVersion": "4.0-evidence",
+  "leadSlug": "luiz-fernando-matias",
+  "companyName": "Luiz Fernando Iladi Matias Advocacia",
+  "officialUrl": "https://luizfermatias.wixsite.com/advocacia",
+  "niche": "Advocacia Cível, Trabalhista, Previdenciária e Extrajudicial",
+  "status": "READY_FOR_ART_DIRECTION",
+  "errors": [],
+  "facts": [
+    {
+      "id": "company-name",
+      "kind": "name",
+      "entityId": "sede-principal",
+      "value": "Luiz Fernando Iladi Matias Advocacia",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+          "quote": "Luiz Fernando Iladi Matias Advocacia"
+        }
+      ]
+    },
+    {
+      "id": "lawyer-name",
+      "kind": "founders",
+      "entityId": "sede-principal",
+      "value": "Luiz Fernando Iladi Matias",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > h1:nth-of-type(1)",
+          "quote": "Luiz Fernando Iladi Matias"
+        }
+      ]
+    },
+    {
+      "id": "oab-number",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "OAB/SC 57.323",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-oab\"]",
+          "quote": "Advogado | OAB/SC 57.323"
+        }
+      ]
+    },
+    {
+      "id": "brand-pillars",
+      "kind": "positioning",
+      "entityId": "sede-principal",
+      "value": "Respeito. Resultados. Humanizado",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Respeito. Resultados. Humanizado"
+        }
+      ]
+    },
+    {
+      "id": "practice-areas",
+      "kind": "service",
+      "entityId": "sede-principal",
+      "value": "Direito Civil, Trabalhista, Previdenciário, divórcios, inventários e regularização de imóveis",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-servicos\"]",
+          "quote": "Oferece serviços nas áreas de Direito Civil, Trabalhista, Previdenciário, divórcios, inventários e regularização de imóveis."
+        },
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas."
+        }
+      ]
+    },
+    {
+      "id": "client-commitment",
+      "kind": "positioning",
+      "entityId": "sede-principal",
+      "value": "Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo."
+        }
+      ]
+    },
+    {
+      "id": "phone-main",
+      "kind": "phone",
+      "entityId": "sede-principal",
+      "value": "(48) 98809-4141",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-contato\"]",
+          "quote": "Telefone profissional (48) 98809-4141 e e-mail luiz.fermatias@hotmail.com."
+        },
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > p:nth-of-type(1)",
+          "quote": "48 98809-4141"
+        }
+      ]
+    },
+    {
+      "id": "email-main",
+      "kind": "email",
+      "entityId": "sede-principal",
+      "value": "luiz.fermatias@hotmail.com",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "luiz.fermatias@hotmail.com"
+        }
+      ]
+    },
+    {
+      "id": "city-base",
+      "kind": "city",
+      "entityId": "sede-principal",
+      "value": "Forquilhinha",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-cidade\"]",
+          "quote": "Forquilhinha"
+        }
+      ]
+    },
+    {
+      "id": "state-base",
+      "kind": "state",
+      "entityId": "sede-principal",
+      "value": "SC",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-uf\"]",
+          "quote": "SC"
+        }
+      ]
+    },
+    {
+      "id": "education-unesc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "Vínculo acadêmico com a Universidade do Extremo Sul Catarinense (UNESC), entre 2014 e 2019, e localização profissional em Forquilhinha, Santa Catarina.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-unesc\"]",
+          "quote": "Vínculo acadêmico com a Universidade do Extremo Sul Catarinense (UNESC), entre 2014 e 2019, e localização profissional em Forquilhinha, Santa Catarina."
+        }
+      ]
+    },
+    {
+      "id": "academic-tcc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "Trabalho de conclusão de curso realizado em 2018, sob orientação do professor Frederico Ribeiro de Freitas Mendes, com o tema: O reconhecimento do Princípio da Insignificância pelo Supremo Tribunal Federal: análise do Habeas Corpus nº 155.920 de Minas Gerais.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-tcc\"]",
+          "quote": "Trabalho de conclusão de curso realizado em 2018, sob orientação do professor Frederico Ribeiro de Freitas Mendes, com o tema: O reconhecimento do Princípio da Insignificância pelo Supremo Tribunal Federal: análise do Habeas Corpus nº 155.920 de Minas Gerais."
+        }
+      ]
+    },
+    {
+      "id": "judicial-tjsc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "No Tribunal de Justiça de Santa Catarina, atuação registrada em agravo de instrumento na área comercial (outubro de 2024) e em apelação de Direito Público (abril de 2025).",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-tjsc\"]",
+          "quote": "No Tribunal de Justiça de Santa Catarina, atuação registrada em agravo de instrumento na área comercial (outubro de 2024) e em apelação de Direito Público (abril de 2025)."
+        }
+      ]
+    },
+    {
+      "id": "judicial-tresc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "Na Justiça Eleitoral (TRE-SC), atuação em processos de 2024 e recurso relacionado às eleições municipais publicado em outubro de 2026.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-tresc\"]",
+          "quote": "Na Justiça Eleitoral (TRE-SC), atuação em processos de 2024 e recurso relacionado às eleições municipais publicado em outubro de 2026."
+        }
+      ]
+    },
+    {
+      "id": "institutional-alesc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "Registros oficiais da Assembleia Legislativa de Santa Catarina (ALESC): nomeação como Secretário Parlamentar em 2019, registro em 2022 e nomeação em janeiro de 2026 no gabinete do deputado Tiago Zilli.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-alesc\"]",
+          "quote": "Registros oficiais da Assembleia Legislativa de Santa Catarina (ALESC): nomeação como Secretário Parlamentar em 2019, registro em 2022 e nomeação em janeiro de 2026 no gabinete do deputado Tiago Zilli."
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "ambiguities": [
+    {
+      "kind": "phone",
+      "values": [
+        "48 98809-4141",
+        "(48) 98809-4141"
+      ]
+    }
+  ],
+  "primaryEntityId": "sede-principal",
+  "primaryEntityReason": "Atuação principal em Forquilhinha/SC pelo advogado titular Luiz Fernando Iladi Matias (OAB/SC 57.323), com atendimento direto pelo WhatsApp (48) 98809-4141 e e-mail.",
+  "primaryLogoLocal": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+  "primaryHeroImageLocal": null,
+  "primaryFacilityPhotoLocal": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+  "filesMap": {
+    "leadJson": "leads/luiz-fernando-matias/lead.json",
+    "siteAtualMd": "leads/luiz-fernando-matias/referencias/site-atual.md",
+    "pagesManifest": "leads/luiz-fernando-matias/referencias/pages-manifest.json",
+    "assetsManifest": "leads/luiz-fernando-matias/referencias/assets-manifest.json",
+    "sources": "leads/luiz-fernando-matias/referencias/source-evidence.json",
+    "factsReview": "leads/luiz-fernando-matias/referencias/source-review.json",
+    "assetReview": "leads/luiz-fernando-matias/referencias/asset-review.json",
+    "screenshots": {
+      "desktopFull": "leads/luiz-fernando-matias/screenshots/site-desktop-full.png",
+      "desktopFold": "leads/luiz-fernando-matias/screenshots/site-desktop.png",
+      "mobileFull": "leads/luiz-fernando-matias/screenshots/site-mobile-full.png",
+      "mobileFold": "leads/luiz-fernando-matias/screenshots/site-mobile.png"
+    }
+  },
+  "metricsSummary": {
+    "opportunityScore": 9,
+    "pagesDownloaded": 3,
+    "assetsDownloaded": 13
+  },
+  "limitations": [
+    "A coleta não atribui notas estéticas. Critérios operacionais exigem avaliação do agente com fontes.",
+    "Classificação dimensional não identifica assunto; assets sem inspeção permanecem indisponíveis para descrições factuais."
+  ],
+  "auditReport": {
+    "passed": true,
+    "errors": []
+  }
+}

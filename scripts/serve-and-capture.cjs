@@ -80,21 +80,18 @@ const server = http.createServer((req, res) => {
   }
 });
 
-const cliArgs = process.argv.slice(2);
-const getArg = (key, fallback) => cliArgs.includes(key) ? cliArgs[cliArgs.indexOf(key) + 1] : fallback;
-const targetSlug = getArg('--slug', 'luiz-fernando-matias-advocacia');
-
 async function main() {
   await ensureChrome();
 
   server.listen(4321, '127.0.0.1', () => {
-    console.log(`HTTP static server listening on http://127.0.0.1:4321/ for slug: ${targetSlug}`);
+    console.log('HTTP static server listening on http://127.0.0.1:4321/');
 
+    const slugArg = process.argv[2] || 'caputo-bastos-advogados';
     const args = [
       'scripts/capture-redesign.cjs',
-      '--slug', targetSlug,
+      '--slug', slugArg,
       '--cdp', 'http://127.0.0.1:9222',
-      '--url', `http://127.0.0.1:4321/${targetSlug}/`
+      '--url', `http://127.0.0.1:4321/${slugArg}/`
     ];
 
     const child = spawn(process.execPath, args, { cwd: root, stdio: 'inherit' });

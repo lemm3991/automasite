@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "method": "image-inspection",
+  "reviewedBy": "prospector-agent",
+  "reviewedAt": "2026-11-25T16:02:34.426Z",
+  "visualQualityScore": 4.5,
+  "scoreReason": "Possui paleta bordô coerente e dados básicos de contato, porém falha severamente com barra promocional do Wix, fotos genéricas sem o rosto real do titular e banner com texto/rosto cortado no desktop e mobile.",
+  "redesignOpportunityScore": 89,
+  "opportunityReason": "O advogado possui 4 retratos reais de estúdio em alta definição e sólido histórico verificável (UNESC, OAB/SC 57.323, TJSC, TRE-SC e ALESC), permitindo salto drástico de autoridade com estrutura focada em conversão.",
+  "firstFold": {
+    "desktop": "Barra Wix no topo, cabeçalho simples e hero dividido com foto anônima de livro aberto à esquerda e bloco bordô à direita sem CTA imediato para WhatsApp.",
+    "mobile": "Barra Wix no topo e texto branco sobreposto à foto de livro sem botão principal visível na primeira dobra."
+  },
+  "preserve": [
+    "Identidade cromática bordô oficial (#8e2124) e monograma estilizado da balança",
+    "Nome oficial Luiz Fernando Iladi Matias Advocacia e registro OAB/SC 57.323",
+    "Pilares institucionais: Respeito. Resultados. Humanizado",
+    "Contato direto (48) 98809-4141 e e-mail luiz.fermatias@hotmail.com"
+  ],
+  "improve": [
+    "Remover integralmente a barra e marca Wix para transmitir autonomia e estatura jurídica",
+    "Substituir fotos de banco genéricas e o banner recortado pelos 4 retratos profissionais reais enviados pelo cliente",
+    "Estruturar a jornada completa nas 7 etapas: Primeira Impressão, Identificação, Soluções Jurídicas, Credibilidade, Segurança no Atendimento, FAQ e Contato com WhatsApp",
+    "Garantir tipografia legível, responsividade perfeita de 390px no mobile e microinterações refinadas"
+  ],
+  "limitations": [
+    "Endereço físico completo de rua e horário exato de atendimento não constam publicados no site oficial nem no dossiê.",
+    "Links sociais de Instagram no site original não apontavam para um @ confirmado em domínio próprio."
+  ],
+  "inspections": [
+    {
+      "path": "leads/luiz-fernando-matias/screenshots/site-desktop.png",
+      "sha256": "319908e38f33bf0aa65d1326263d28121d31dcae77294aaf437fb97de8dc9465",
+      "width": 1280,
+      "height": 900,
+      "finding": "Header com logotipo 64x40 muito pequeno, barra publicitária Wix no topo e Hero dividido com foto genérica de mãos segurando livro (sem o rosto do advogado) à esquerda e bloco bordô sólido à direita.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 185,
+          "description": "Barra superior Wix e cabeçalho branco com logotipo minúsculo e telefone 48 98809-4141"
+        },
+        {
+          "x": 0,
+          "y": 230,
+          "width": 1260,
+          "height": 670,
+          "description": "Hero split: imagem stock escura sem rosto à esquerda e bloco bordô com título Luiz Fernando Iladi Matias Advocacia à direita"
+        }
+      ]
+    },
+    {
+      "path": "leads/luiz-fernando-matias/screenshots/site-desktop-full.png",
+      "sha256": "77375c6af9999c1bdd0a06880a3045646532b2e99b08df92a4ebcbeda1d111b1",
+      "width": 1265,
+      "height": 3780,
+      "finding": "Página longa com bloco de serviços usando foto genérica de reunião, e na terceira seção imagem estática bordô com texto branco cortado nas bordas (\"scrito na OAB\", \"úblico\") além de corte abrupto da foto antiga.",
+      "regions": [
+        {
+          "x": 50,
+          "y": 1180,
+          "width": 1160,
+          "height": 820,
+          "description": "Seção Serviços com caixa rosada e foto genérica de silhuetas corporativas"
+        },
+        {
+          "x": 0,
+          "y": 2050,
+          "width": 1265,
+          "height": 1150,
+          "description": "Seção Entre em contato com formulário à esquerda e banner com texto cortado nas laterais à direita"
+        }
+      ]
+    },
+    {
+      "path": "leads/luiz-fernando-matias/screenshots/site-mobile.png",
+      "sha256": "835cd99aa121fbe1b9ebc4802909897009bcd46dd40ee8bef433c0e308f012b2",
+      "width": 390,
+      "height": 844,
+      "finding": "Mobile exibe barra Wix no topo, título centralizado e texto branco sobre imagem escura com livro aberto sem contraste uniforme nem botão de ação (CTA) visível na primeira dobra.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 220,
+          "description": "Faixa Wix e cabeçalho mobile com monograma reduzido"
+        },
+        {
+          "x": 0,
+          "y": 225,
+          "width": 390,
+          "height": 400,
+          "description": "Hero mobile com texto branco diretamente sobre fotografia de mãos e livro"
+        }
+      ]
+    },
+    {
+      "path": "leads/luiz-fernando-matias/screenshots/site-mobile-full.png",
+      "sha256": "cf65ebd63472bfbbb9e1bce6755973f057beaabfe4e0988d9a86fdff329d7a22",
+      "width": 390,
+      "height": 3780,
+      "finding": "Layout Wix de 320px em mobile apresenta desalinhamento à direita e corta o banner com informações da OAB e o rosto do advogado pela metade na parte inferior.",
+      "regions": [
+        {
+          "x": 0,
+          "y": 950,
+          "width": 390,
+          "height": 950,
+          "description": "Bloco Serviços empilhado com foto de banco genérica seguida de texto em fundo rosado"
+        },
+        {
+          "x": 0,
+          "y": 1950,
+          "width": 390,
+          "height": 1200,
+          "description": "Formulário bordô e faixa inferior cortando a parte superior da cabeça do advogado no recorte antigo"
+        }
+      ]
+    }
+  ]
+}

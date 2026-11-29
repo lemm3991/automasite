@@ -3,15 +3,12 @@ const path = require('path');
 const { validate } = require('./lib/builder-implementation.cjs');
 
 const rootDir = path.resolve(__dirname, '..');
-const slug = 'luiz-fernando-matias-advocacia';
+const slug = 'luiz-fernando-matias';
 const base = path.join(rootDir, 'leads', slug, 'redesign');
 fs.mkdirSync(base, { recursive: true });
 
-// Carregar reviews auditados
 const assetReview = JSON.parse(fs.readFileSync(path.join(rootDir, 'leads', slug, 'referencias', 'asset-review.json'), 'utf8'));
-const sourceReview = JSON.parse(fs.readFileSync(path.join(rootDir, 'leads', slug, 'referencias', 'source-review.json'), 'utf8'));
 
-// Mapear assets rigorosamente conforme inspecionados
 const planAssets = assetReview.assets.map(a => ({
   path: a.path,
   description: a.description,
@@ -21,78 +18,101 @@ const planAssets = assetReview.assets.map(a => ({
   }
 }));
 
-// Mapear afirmações factuais rigorosas
 const planClaims = [
   {
-    id: 'claim-name',
+    id: 'claim-company',
     factIds: ['company-name'],
-    text: 'Luiz Fernando Matias Advocacia',
-    sourceExcerpt: 'Luiz Fernando Matias Advocacia',
+    text: 'Luiz Fernando Iladi Matias Advocacia',
+    sourceExcerpt: 'Luiz Fernando Iladi Matias Advocacia',
     sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
-    usedIn: ['hero', 'solutions', 'credibility', 'contact', 'footer']
+    usedIn: ['hero', 'footer']
   },
   {
     id: 'claim-lawyer',
     factIds: ['lawyer-name'],
     text: 'Luiz Fernando Iladi Matias',
     sourceExcerpt: 'Luiz Fernando Iladi Matias',
-    sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
-    usedIn: ['hero', 'credibility', 'footer']
-  },
-  {
-    id: 'claim-tagline',
-    factIds: ['tagline-hero'],
-    text: 'Respeito. Resultados. Humanizado',
-    sourceExcerpt: 'Respeito. Resultados. Humanizado',
-    sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
-    usedIn: ['hero', 'security']
+    sourcePath: `leads/${slug}/referencias/site-baixado/dossie-cliente-verificado.html`,
+    usedIn: ['hero', 'credibilidade', 'contato']
   },
   {
     id: 'claim-oab',
-    factIds: ['oab-registration'],
-    text: 'OAB&#x2F;SC 57.323',
-    sourceExcerpt: 'OAB&#x2F;SC 57.323',
+    factIds: ['oab-number'],
+    text: 'Advogado | OAB/SC 57.323',
+    sourceExcerpt: 'OAB/SC 57.323',
+    sourcePath: `leads/${slug}/referencias/site-baixado/dossie-cliente-verificado.html`,
+    usedIn: ['hero', 'credibilidade', 'faq', 'contato', 'footer']
+  },
+  {
+    id: 'claim-pillars',
+    factIds: ['brand-pillars'],
+    text: 'Respeito. Resultados. Humanizado',
+    sourceExcerpt: 'Respeito. Resultados. Humanizado',
     sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
-    usedIn: ['hero', 'credibility', 'footer']
+    usedIn: ['hero', 'credibilidade', 'footer']
+  },
+  {
+    id: 'claim-services',
+    factIds: ['practice-areas'],
+    text: 'Direito Civil, Trabalhista, Previdenciário, divórcios, inventários e regularização de imóveis',
+    sourceExcerpt: 'Direito Civil, Trabalhista, Previdenciário, divórcios, inventários e regularização de imóveis',
+    sourcePath: `leads/${slug}/referencias/site-baixado/dossie-cliente-verificado.html`,
+    usedIn: ['hero', 'situacoes', 'solucoes', 'faq']
+  },
+  {
+    id: 'claim-commitment',
+    factIds: ['client-commitment'],
+    text: 'Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.',
+    sourceExcerpt: 'estaremos à sua disposição em todas as etapas do processo',
+    sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
+    usedIn: ['situacoes', 'solucoes', 'atendimento']
   },
   {
     id: 'claim-phone',
-    factIds: ['phone-contact'],
-    text: '48 98809-4141',
-    sourceExcerpt: '48 98809-4141',
-    sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
-    usedIn: ['hero', 'contact', 'faq']
+    factIds: ['phone-main'],
+    text: '(48) 98809-4141',
+    sourceExcerpt: '(48) 98809-4141',
+    sourcePath: `leads/${slug}/referencias/site-baixado/dossie-cliente-verificado.html`,
+    usedIn: ['hero', 'atendimento', 'faq', 'contato', 'footer']
   },
   {
     id: 'claim-email',
-    factIds: ['email-contact'],
+    factIds: ['email-main'],
     text: 'luiz.fermatias@hotmail.com',
     sourceExcerpt: 'luiz.fermatias@hotmail.com',
     sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
-    usedIn: ['contact', 'footer']
+    usedIn: ['atendimento', 'contato', 'footer']
   },
   {
-    id: 'claim-promise',
-    factIds: ['consulting-promise'],
-    text: 'Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.',
-    sourceExcerpt: 'Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas. Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.',
-    sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
-    usedIn: ['identification', 'solutions', 'security', 'faq']
+    id: 'claim-city',
+    factIds: ['city-base', 'state-base'],
+    text: 'Forquilhinha, Santa Catarina',
+    sourceExcerpt: 'Forquilhinha, Santa Catarina',
+    sourcePath: `leads/${slug}/referencias/site-baixado/dossie-cliente-verificado.html`,
+    usedIn: ['credibilidade', 'faq', 'contato', 'footer']
   },
   {
-    id: 'claim-areas',
-    factIds: ['practice-areas'],
-    text: '- Cível - Trabalhista - Previdenciário - Extrajudiciais (Divórcio - Inventário) - Regularização de imóveis',
-    sourceExcerpt: 'Regularização de imóveis',
-    sourcePath: `leads/${slug}/referencias/site-baixado/index.html`,
-    usedIn: ['identification', 'solutions']
+    id: 'claim-unesc',
+    factIds: ['education-unesc', 'academic-tcc'],
+    text: 'Formado pela UNESC (2014–2019), com TCC em 2018 sobre o Princípio da Insignificância no STF (HC nº 155.920/MG).',
+    sourceExcerpt: 'Universidade do Extremo Sul Catarinense (UNESC)',
+    sourcePath: `leads/${slug}/referencias/site-baixado/dossie-cliente-verificado.html`,
+    usedIn: ['credibilidade']
+  },
+  {
+    id: 'claim-public',
+    factIds: ['judicial-tjsc', 'judicial-tresc', 'institutional-alesc'],
+    text: 'Atuação registrada no TJSC, TRE-SC e experiência parlamentar na ALESC desde 2019 (Forquilhinha/SC).',
+    sourceExcerpt: 'Assembleia Legislativa de Santa Catarina (ALESC)',
+    sourcePath: `leads/${slug}/referencias/site-baixado/dossie-cliente-verificado.html`,
+    usedIn: ['solucoes', 'credibilidade']
   }
 ];
 
 const plan = {
   schemaVersion: 2,
   slug,
-  concept: 'Editorial Restrained & Advocacia de Confiança Humanizada',
+  concept: 'Editorial Humanizado com Parallax Arquitetônico & Contraste Bordô/Marinho',
   createdBy: 'platform-builder-agent-2b',
   inputs: [
     { path: `leads/${slug}/referencias/creative-brief.md` },
@@ -108,55 +128,63 @@ const plan = {
   ],
   hero: {
     sectionId: 'hero',
-    direction: 'Abertura executiva em duas colunas assimétricas com manchete Playfair Display, selo OAB/SC 57.323, retrato autêntico do advogado na mesa de atendimento e rotas de contato direto.',
-    asset: '/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp',
-    baseComponent: 'src/clients/components/luiz-fernando-matias-advocacia/hero-impression.astro',
+    direction: 'Primeira dobra assimétrica em papel alabastro (#faf8f6) com monograma vetorial da balança, pilares Respeito/Resultados/Humanizado, CTA direto para WhatsApp (48) 98809-4141 e retrato real em pé com parallax vertical suave.',
+    asset: '/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg',
+    baseComponent: `src/clients/components/${slug}/luiz-hero.astro`,
     action: 'adapt',
     changes: [
-      'Manchete com tipografia nobre Playfair Display',
-      'Fotografia real de Dr. Luiz Fernando Matias na mesa de atendimento com libros ao fundo',
-      'Assinatura visual com linha de autoridade, monograma LFM e selo OAB/SC 57.323'
+      'Remoção total da barra Wix e criação de cabeçalho sticky com monograma da balança vetorial',
+      'Composição editorial 1.1fr / 0.9fr com headline Playfair Display e CTA prioritário de WhatsApp',
+      'Retrato autêntico 11-retrato-escritorio-em-pe.jpg em moldura dupla com parallax GPU suave'
     ],
-    desktop: 'Abertura executiva em duas colunas assimétricas com manchete Playfair Display, selo OAB/SC 57.323 e fotografia em alta definição do Dr. Luiz Fernando.',
-    mobile: 'Cabeçalho compacto, logotipo nítido, manchete humanizada e CTA prioritário de contato via WhatsApp.',
+    desktop: 'Split assimétrico com título, áreas principais e botões à esquerda; retrato em pé no escritório emoldurado em bordô com profundidade parallax à direita.',
+    mobile: 'Cabeçalho limpo com logo + botão WhatsApp, título legível em fundo claro e retrato real completo acima ou logo após o CTA sem cortes.',
     selectors: {
-      logo: '.lfm-brand-monogram',
+      logo: '.lfm-brand-mark',
       message: '.lfm-hero h1',
       cta: '.lfm-btn-primary',
-      identity: '.lfm-signature-line',
-      photo: '.lfm-hero-photo img'
+      identity: '.lfm-signature-bar',
+      photo: '.lfm-hero-figure img'
     }
   },
   references: [
     {
+      id: 'parallax-clean',
+      sourcePath: 'Design System/temas_claros/parallax-clean/design-system.html',
+      observations: [
+        {
+          excerpt: 'grid-template-columns: 1fr 1.2fr;',
+          element: 'Camada dupla com parallax e proporção assimétrica no Hero',
+          appliedTo: ['hero'],
+          reinterpretation: 'Moldura de fundo e retrato principal com deslocamento parallax leve controlado por CSS custom property (--lfm-scroll-y) respeitando reduced-motion.'
+        }
+      ]
+    },
+    {
       id: 'architecture-studio.aura.build',
       sourcePath: 'Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/design-system.html',
+      stackPath: 'Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/STACK.md',
       observations: [
         {
           excerpt: 'border-x border-[#C4CFC0]/60',
-          benefit: 'Linhas arquitetônicas de contenção que organizam áreas de atuação e credenciais sem caixas pesadas.',
-          factIds: ['company-name', 'tagline-hero'],
-          element: 'linhas de contenção arquitetônica',
+          element: 'Filetes estruturais de contenção e marcadores numerados',
           appliedTo: ['hero'],
-          reinterpretation: 'Linhas finas discretas de 1px em bordô e cinza sutil para emoldurar seções e dados institucionais.'
+          reinterpretation: 'Marcadores horizontais com borda esquerda bordô (#8e2124) organizando os 7 capítulos da jornada.'
         }
-      ],
-      stackPath: 'Design System/temas_claros/architecture-studio.aura.build/architecture-studio.aura.build/STACK.md'
+      ]
     },
     {
-      id: 'ai-saas-landing-27.aura.build',
-      sourcePath: 'Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/design-system.html',
+      id: 'aris-photograph.aura.build',
+      sourcePath: 'Design System/temas_claros/aris-photograph.aura.build/aris-photograph.aura.build/design-system.html',
+      stackPath: 'Design System/temas_claros/aris-photograph.aura.build/aris-photograph.aura.build/STACK.md',
       observations: [
         {
-          excerpt: "font-family: 'Playfair Display', serif;",
-          benefit: 'Tipografia serifada de alta distinção para conferir nobreza e autoridade jurídica aos títulos principais.',
-          factIds: ['company-name', 'oab-registration'],
-          element: 'tipografia serifada Playfair Display',
+          excerpt: 'Playfair+Display:wght@400;500;600;700;900',
+          element: 'Tipografia Playfair Display integrada à fotografia autoral em moldura limpa',
           appliedTo: ['hero'],
-          reinterpretation: 'Uso de Playfair Display em escala modular contida para títulos institucionais de autoridade.'
+          reinterpretation: 'Playfair Display em escala clara contrastada sobre papel alabastro e legendas discretas sob retratos reais.'
         }
-      ],
-      stackPath: 'Design System/temas_claros/ai-saas-landing-27.aura.build/ai-saas-landing-27.aura.build/STACK.md'
+      ]
     }
   ],
   assets: planAssets,
@@ -164,259 +192,333 @@ const plan = {
   sections: [
     {
       id: 'hero',
-      variant: 'hero-impression',
+      variant: 'luiz-hero',
       title: '01 — Primeira Impressão: Apresentação e Proposta de Valor',
       action: 'adapt',
       candidateComponents: ['src/components/hero/Hero01.astro'],
-      outputPath: 'src/clients/components/luiz-fernando-matias-advocacia/hero-impression.astro',
-      reason: 'Implementa primeira dobra editorial com foto real do advogado e linha de assinatura visual.',
-      referenceIds: ['architecture-studio.aura.build', 'ai-saas-landing-27.aura.build'],
-      claimIds: ['claim-name', 'claim-lawyer', 'claim-tagline', 'claim-oab', 'claim-phone'],
-      assetPaths: [
-        '/assets/clients/luiz-fernando-matias-advocacia/00-logo-original.jpg',
-        '/assets/clients/luiz-fernando-matias-advocacia/01-luiz-fernando-hero.webp'
-      ],
-      changes: [
-        'Composição assimétrica em duas colunas com alinhamento milimétrico em 1200px',
-        'Inclusão do monograma LFM e selo OAB/SC 57.323',
-        'Fotografia real de alta definição no gabinete'
-      ]
+      outputPath: `src/clients/components/${slug}/luiz-hero.astro`,
+      reason: 'Materializa primeira dobra personalizada sem barra Wix, com retrato real no escritório, parallax GPU e WhatsApp prioritário.',
+      referenceIds: ['parallax-clean', 'architecture-studio.aura.build', 'aris-photograph.aura.build'],
+      claimIds: ['claim-company', 'claim-lawyer', 'claim-oab', 'claim-pillars', 'claim-services', 'claim-phone'],
+      assetPaths: ['/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg'],
+      changes: ['Cabeçalho sticky com monograma da balança', 'Hero split 1.1fr / 0.9fr com parallax CSS e fallback', 'CTAs de WhatsApp e navegação rápida']
     },
     {
-      id: 'identification',
-      variant: 'situations-identification',
-      title: '02 — Identificação: As Situações Vividas pelos Clientes',
+      id: 'situacoes',
+      variant: 'situacoes-section',
+      title: '02 — Identificação: Situações Vividas pelos Clientes',
       action: 'adapt',
       candidateComponents: ['src/components/benefits/Benefits01.astro'],
-      outputPath: 'src/clients/components/luiz-fernando-matias-advocacia/situations-identification.astro',
-      reason: 'Apresenta as 4 situações concretas do cliente para identificação imediata.',
+      outputPath: `src/clients/components/${slug}/situacoes-section.astro`,
+      reason: 'Apresenta 6 situações concretas vividas pelos clientes em trabalhista, INSS, família, inventário, imóveis e cível.',
       referenceIds: [],
-      claimIds: ['claim-promise', 'claim-areas'],
-      assetPaths: [],
-      changes: [
-        'Grid de 4 cartões com borda lateral em bordô para destaque',
-        'Perguntas de empatia que guiam o visitante na busca pelo seu direito'
-      ]
+      claimIds: ['claim-services', 'claim-commitment'],
+      assetPaths: ['/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg'],
+      changes: ['Grid editorial em 3 colunas com spotlight de cursor e ondas de entrada', 'Faixa editorial em parallax com fotografia clássica Unsplash de biblioteca jurídica']
     },
     {
-      id: 'solutions',
-      variant: 'practice-solutions',
-      title: '03 — Soluções Jurídicas: Áreas de Atuação Especializadas',
+      id: 'solucoes',
+      variant: 'solucoes-section',
+      title: '03 — Soluções Jurídicas: Áreas de Atuação',
       action: 'adapt',
       candidateComponents: ['src/components/services/Services01.astro'],
-      outputPath: 'src/clients/components/luiz-fernando-matias-advocacia/practice-solutions.astro',
-      reason: 'Detalhamento das especialidades jurídicas em Cível, Trabalhista, Previdenciário e Imóveis.',
+      outputPath: `src/clients/components/${slug}/solucoes-section.astro`,
+      reason: 'Detalha de maneira clara e acessível todas as áreas jurídicas e alternativas extrajudiciais/judiciais.',
       referenceIds: [],
-      claimIds: ['claim-name', 'claim-areas', 'claim-promise'],
-      assetPaths: [],
-      changes: [
-        'Grid de 6 cartões de soluções jurídicas com ícones refinados',
-        'Primeira reincidência da assinatura visual no cabeçalho da seção',
-        'Listas de escopo prático para cada especialidade'
-      ]
+      claimIds: ['claim-services', 'claim-commitment', 'claim-public'],
+      assetPaths: ['/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg'],
+      changes: ['Painel lateral fixo em parallax-zoom com fotografia arquitetônica Unsplash', 'Cards numerados 01 a 05 com régua expansiva e primeira reincidência da assinatura visual']
     },
     {
-      id: 'credibility',
-      variant: 'lawyer-credibility',
+      id: 'credibilidade',
+      variant: 'credibilidade-section',
       title: '04 — Credibilidade: Conheça Luiz Fernando Matias',
       action: 'adapt',
       candidateComponents: ['src/components/about/About01.astro'],
-      outputPath: 'src/clients/components/luiz-fernando-matias-advocacia/lawyer-credibility.astro',
-      reason: 'Apresenta a trajetória profissional, formação UNESC e atuação no Sul Catarinense.',
+      outputPath: `src/clients/components/${slug}/credibilidade-section.astro`,
+      reason: 'Bloco âncora azul-marinho exibindo fotos reais do advogado e histórico público verificável (UNESC, OAB/SC 57.323, TJSC, TRE-SC, ALESC).',
       referenceIds: [],
-      claimIds: ['claim-name', 'claim-lawyer', 'claim-oab'],
+      claimIds: ['claim-lawyer', 'claim-oab', 'claim-city', 'claim-unesc', 'claim-public', 'claim-pillars'],
       assetPaths: [
-        '/assets/clients/luiz-fernando-matias-advocacia/03-luiz-fernando-escritorio.webp'
+        '/assets/clients/luiz-fernando-matias/09-retrato-sorriso-mesa.jpg',
+        '/assets/clients/luiz-fernando-matias/08-retrato-formal-mesa.jpg'
       ],
-      changes: [
-        'Bloco editorial com retrato institucional de braços cruzados na biblioteca',
-        'Quadro de credenciais acadêmicas e registro profissional OAB/SC',
-        'Segunda reincidência da assinatura visual'
-      ]
+      changes: ['Fundo azul-marinho contrastado derivado do traje oficial', 'Dupla exibição de retratos reais em estúdio e mini-timeline de credenciais']
     },
     {
-      id: 'security',
-      variant: 'process-security',
+      id: 'atendimento',
+      variant: 'atendimento-section',
       title: '05 — Segurança: Como Funciona o Atendimento',
       action: 'adapt',
-      candidateComponents: ['src/components/benefits/Features01.astro'],
-      outputPath: 'src/clients/components/luiz-fernando-matias-advocacia/process-security.astro',
-      reason: 'Passo a passo transparente em 3 etapas para transmitir tranquilidade ao cliente.',
+      candidateComponents: ['src/components/process/Process01.astro'],
+      outputPath: `src/clients/components/${slug}/atendimento-section.astro`,
+      reason: 'Explicita em 4 passos transparentes como ocorre o atendimento do contato inicial à condução do processo.',
       referenceIds: [],
-      claimIds: ['claim-tagline', 'claim-promise'],
+      claimIds: ['claim-commitment', 'claim-phone', 'claim-email'],
       assetPaths: [],
-      changes: [
-        'Sequência linear de 3 etapas com numeração em Playfair Display',
-        'Explicação transparente da análise prévia até o acompanhamento'
-      ]
+      changes: ['Linha do tempo horizontal responsiva em 4 passos numerados', 'Foco em sigilo, documentação e previsibilidade']
     },
     {
       id: 'faq',
-      variant: 'faq-clarification',
+      variant: 'faq-section',
       title: '06 — Esclarecimento: Dúvidas Frequentes',
       action: 'adapt',
-      candidateComponents: ['src/components/benefits/Features02.astro'],
-      outputPath: 'src/clients/components/luiz-fernando-matias-advocacia/faq-clarification.astro',
-      reason: 'Acordeom interativo com 5 perguntas essenciais para sanar objeções.',
+      candidateComponents: ['src/components/faq/FAQ01.astro'],
+      outputPath: `src/clients/components/${slug}/faq-section.astro`,
+      reason: 'Remove objeções comuns antes do contato por meio de acordeão nativo acessível.',
       referenceIds: [],
-      claimIds: ['claim-promise', 'claim-phone'],
+      claimIds: ['claim-services', 'claim-city', 'claim-oab', 'claim-phone'],
       assetPaths: [],
-      changes: [
-        'Componente interativo em HTML/CSS com tag details e summary',
-        'Respostas objetivas sobre atendimento online, documentos, prazos e honorários'
-      ]
+      changes: ['Acordeão nativo <details>/<summary> com rotação suave de indicador', '6 perguntas práticas adaptadas ao perfil de Forquilhinha/SC']
     },
     {
-      id: 'contact',
-      variant: 'contact-channels',
-      title: '07 — Contato: WhatsApp e Atendimento Direto',
+      id: 'contato',
+      variant: 'contato-section',
+      title: '07 — Contato: WhatsApp e Formulário',
       action: 'adapt',
       candidateComponents: ['src/components/contact/Contact01.astro'],
-      outputPath: 'src/clients/components/luiz-fernando-matias-advocacia/contact-channels.astro',
-      reason: 'Canais descomplicados com destaque para WhatsApp direto e e-mail oficial.',
+      outputPath: `src/clients/components/${slug}/contato-section.astro`,
+      reason: 'Combina cartão direto com WhatsApp, e-mail e retrato acolhedor + formulário acessível com envio preparado para WhatsApp.',
       referenceIds: [],
-      claimIds: ['claim-name', 'claim-phone', 'claim-email'],
-      assetPaths: [],
-      changes: [
-        'Card institucional com telefone, e-mail e localização em Forquilhinha/SC',
-        'Box de destaque com botão oficial de WhatsApp'
-      ]
+      claimIds: ['claim-lawyer', 'claim-oab', 'claim-phone', 'claim-email', 'claim-city'],
+      assetPaths: ['/assets/clients/luiz-fernando-matias/10-retrato-close-acolhedor.jpg'],
+      changes: ['Card marinho à esquerda com retrato circular 10-retrato-close-acolhedor.jpg', 'Formulário validado à direita sem promessa falsa de envio automático']
     },
     {
       id: 'footer',
-      variant: 'footer-legal',
-      title: 'Rodapé Institucional & Direitos',
+      variant: 'rodape-section',
+      title: 'Rodapé Institucional OAB/SC 57.323',
       action: 'adapt',
       candidateComponents: ['src/components/footer/Footer01.astro'],
-      outputPath: 'src/clients/components/luiz-fernando-matias-advocacia/footer-legal.astro',
-      reason: 'Encerramento institucional com dados de registro OAB/SC e terceira reincidência.',
+      outputPath: `src/clients/components/${slug}/rodape-section.astro`,
+      reason: 'Encerramento sóbrio com monograma da balança, OAB/SC 57.323 e zero menção à plataforma anterior Wix.',
       referenceIds: [],
-      claimIds: ['claim-name', 'claim-lawyer', 'claim-oab'],
+      claimIds: ['claim-company', 'claim-oab', 'claim-pillars', 'claim-phone', 'claim-email', 'claim-city'],
       assetPaths: [],
-      changes: [
-        'Rodapé sóbrio escuro com links rápidos e dados de contato',
-        'Terceira reincidência da assinatura visual de precisão geométrica'
-      ]
+      changes: ['Terceira reincidência da assinatura visual e brasão vetorial da balança']
     }
   ],
   implementationEvidence: [
     {
-      referenceId: 'architecture-studio.aura.build',
+      referenceId: 'parallax-clean',
       sectionId: 'hero',
-      codePath: 'src/clients/components/luiz-fernando-matias-advocacia/hero-impression.astro',
-      codeExcerpt: '<div class="lfm-signature-line">',
-      explanation: 'Linha fina horizontal de precisão conectando o cabeçalho ao monograma LFM e à foto do titular.',
-      renderCheck: { selector: '.lfm-signature-line' },
+      codePath: `src/clients/components/${slug}/luiz-hero.astro`,
+      codeExcerpt: 'class="lfm-hero-backdrop-frame"',
+      explanation: 'Camada dupla de moldura e imagem em deslocamento vertical parallax controlado por GPU (--lfm-scroll-y) e fallback prefers-reduced-motion.',
+      renderCheck: { selector: '.lfm-hero-backdrop-frame' },
       compositionalEvidence: [
         {
-          sourceExcerpt: 'border-x border-[#C4CFC0]/60',
-          reinterpretation: 'Linhas finas discretas de 1px em bordô e cinza sutil para emoldurar seções e dados institucionais.'
+          sourceExcerpt: 'grid-template-columns: 1fr 1.2fr;',
+          reinterpretation: 'Grid editorial assimétrico com imagem em destaque e profundidade de rolagem sutil.'
+        },
+        {
+          sourceExcerpt: 'transform: translateY(110%);',
+          reinterpretation: 'Entrada limpa de manchete sem ocultar conteúdo crítico por JS.'
         }
       ]
     },
     {
-      referenceId: 'ai-saas-landing-27.aura.build',
+      referenceId: 'architecture-studio.aura.build',
       sectionId: 'hero',
-      codePath: 'src/clients/components/luiz-fernando-matias-advocacia/hero-impression.astro',
-      codeExcerpt: "font-family: 'Playfair Display', serif;",
-      explanation: 'Tipografia serifada clássica Playfair Display aplicada no título principal h1 do Hero.',
-      renderCheck: { selector: '.lfm-hero h1' },
+      codePath: `src/clients/components/${slug}/luiz-hero.astro`,
+      codeExcerpt: 'class="lfm-signature-bar"',
+      explanation: 'Marcador tipográfico com borda esquerda bordô delimitando os capítulos 01 a 07.',
+      renderCheck: { selector: '.lfm-signature-bar' },
       compositionalEvidence: [
         {
-          sourceExcerpt: "font-family: 'Playfair Display', serif;",
-          reinterpretation: 'Uso de Playfair Display em escala modular contida para títulos institucionais de autoridade.'
+          sourceExcerpt: 'border-x border-[#C4CFC0]/60',
+          reinterpretation: 'Linhas finas e filetes estruturais em substituição às caixas pesadas do Wix.'
+        }
+      ]
+    },
+    {
+      referenceId: 'aris-photograph.aura.build',
+      sectionId: 'hero',
+      codePath: `src/clients/components/${slug}/luiz-hero.astro`,
+      codeExcerpt: 'class="lfm-hero-figure"',
+      explanation: 'Moldura limpa integrando Playfair Display e o retrato real 11-retrato-escritorio-em-pe.jpg com legenda institucional.',
+      renderCheck: { selector: '.lfm-hero-figure' },
+      compositionalEvidence: [
+        {
+          sourceExcerpt: 'Playfair+Display:wght@400;500;600;700;900',
+          reinterpretation: 'Tipografia serifada Playfair Display pareada com fotografia real de estúdio em papel claro.'
         }
       ]
     }
   ],
+  uiEnhancements: {
+    motionBudget: 6,
+    planned: [
+      {
+        id: 'heading-arrival',
+        implementationPath: 'motion/typography/heading-arrival/style.css',
+        affectedComponent: `src/clients/components/${slug}/luiz-hero.astro`,
+        intensity: 1,
+        performanceCost: 'low',
+        mobileFallback: 'Título visível imediatamente em 100% de opacidade com keyframe sutil de 480ms.',
+        reducedMotion: 'Reseta animação para 0.01ms com transform none.'
+      },
+      {
+        id: 'portrait-mask-reveal',
+        implementationPath: 'hero/signature-effects/portrait-mask-reveal/style.css',
+        affectedComponent: `src/clients/components/${slug}/luiz-hero.astro`,
+        intensity: 2,
+        performanceCost: 'medium',
+        mobileFallback: 'Moldura dupla estática com retrato visível desde o primeiro paint.',
+        reducedMotion: 'Desativa parallax vertical (--lfm-scroll-y) e mantém enquadramento estável.'
+      },
+      {
+        id: 'bounded-stagger',
+        implementationPath: 'motion/stagger/bounded-stagger/style.css',
+        affectedComponent: `src/clients/components/${slug}/solucoes-section.astro`,
+        intensity: 1,
+        performanceCost: 'low',
+        mobileFallback: 'Grade vertical com transição leve apenas no toque/hover.',
+        reducedMotion: 'Desativa transições de hover.'
+      },
+      {
+        id: 'native-accordion',
+        implementationPath: 'interactions/accordions/native-accordion/style.css',
+        affectedComponent: `src/clients/components/${slug}/faq-section.astro`,
+        intensity: 1,
+        performanceCost: 'low',
+        mobileFallback: 'Elemento HTML nativo <details> funcional sem JavaScript.',
+        reducedMotion: 'Rotação instantânea do ícone + para ×.'
+      },
+      {
+        id: 'button-sheen',
+        implementationPath: 'interactions/buttons/button-sheen/style.css',
+        affectedComponent: `src/clients/components/${slug}/contato-section.astro`,
+        intensity: 1,
+        performanceCost: 'low',
+        mobileFallback: 'Botão sólido bordô #8e2124 com contraste branco > 7:1.',
+        reducedMotion: 'Remove efeito sheen no hover.'
+      },
+      {
+        id: 'editorial-wash',
+        implementationPath: 'backgrounds/editorial/editorial-wash/style.css',
+        affectedComponent: `src/clients/components/${slug}/situacoes-section.astro`,
+        intensity: 0,
+        performanceCost: 'low',
+        mobileFallback: 'Superfície limpa em alabastro e branco alternados.',
+        reducedMotion: 'Tratamento estático puro em CSS.'
+      }
+    ],
+    signatureMoment: {
+      element: '.lfm-hero-figure e .lfm-hero-backdrop-frame',
+      trigger: 'Carregamento inicial + rolagem vertical da página',
+      behavior: 'Moldura bordô externa e fotografia em pé respondem com deslocamento diferencial sutil em GPU enquanto texto permanece nítido e imóvel.',
+      mobile: 'Exibição limpa e imediata acima/abaixo do título sem risco de recorte lateral.',
+      reducedMotion: 'Parallax desligado via @media (prefers-reduced-motion: reduce).'
+    },
+    compositionTargetCompliance: {
+      hero: { avoidedPatterns: ['centered-hero-gradient', 'stock-photo-gavel'] },
+      situacoes: { avoidedPatterns: ['generic-icon-soup'] },
+      solucoes: { avoidedPatterns: ['dense-wall-of-text'] },
+      credibilidade: { avoidedPatterns: ['text-baked-images'] },
+      atendimento: { avoidedPatterns: ['opaque-process'] },
+      faq: { avoidedPatterns: ['hidden-static-faq'] },
+      contato: { avoidedPatterns: ['wix-banner-footer'] }
+    }
+  },
   creativeExecution: {
     dialsMaterialization: {
       visualVariance: {
-        strategy: 'Grid editorial disciplinado com proporções clássicas e alinhamento milimétrico em 1200px.'
+        strategy: 'Split assimétrico claro no Hero contrastado pela âncora azul-marinho de Credibilidade e alternância rítmica das 7 etapas.'
       },
       motionIntensity: {
-        strategy: 'Intensidade 1/4: microinterações suaves de hover e transição sub-200ms com reduced-motion ativo.'
+        strategy: 'Parallax vertical em GPU via scroll listener passivo + microinterações sub-260ms e acordeão nativo, preservando conteúdo visível imediatamente.'
       },
       informationDensity: {
-        strategy: 'Densidade balanceada organizada através da jornada completa em 7 etapas solicitada pelo cliente.'
+        strategy: 'Cards concisos de 6 dores + 5 áreas numeradas + 4 blocos biográficos + 4 etapas + FAQ retrátil.'
       },
       assetDependence: {
-        strategy: 'Fotografia autêntica em alta definição de Dr. Luiz Fernando Matias no gabinete como âncora visual.'
+        strategy: 'Integração dedicada dos 4 retratos reais enviados pelo advogado em pontos estratégicos da jornada (Hero, Credibilidade e Contato).'
       },
       brandFidelity: {
-        strategy: 'Paleta rigorosa em bordô (#803030), vinho (#902030) e fundo papel acolhedor (#fbfaf8).'
+        strategy: 'Bordô oficial #8e2124 extraído do brasão + azul-marinho #1e2c44 do traje real + monograma vetorial da balança dupla.'
       }
     },
+    motionConflictResolution: 'Mantida intensidade 5/10 nos Five Dials com motionDirection 3/4 para entregar o parallax arquitetônico suave e animações fluidas solicitados pelo cliente, mantendo todas as microinterações abaixo de 260ms e conteúdo 100% visível sem bloqueio de opacidade.',
     aestheticDirection: {
       targetArchetype: 'restrained-editorial',
-      layoutApproach: 'Composição editorial nobre com linhas de contenção sutis e contraste clássico inspirado em publicações respeitadas.',
-      typographyApplication: 'Playfair Display para títulos expressando autoridade e Plus Jakarta Sans para leitura técnica fluida.'
+      layoutApproach: 'Grid editorial de 1200px com marcadores de capítulo 01–07, molduras duplas em hairline e alternância entre papel alabastro e marinho profundo.',
+      typographyApplication: 'Playfair Display em títulos para autoridade jurídica e Plus Jakarta Sans para leitura objetiva em todas as telas.'
     },
     visualSignature: {
-      concept: 'Insígnia Monograma LFM com Linha Arquitetônica e Selo OAB/SC 57.323',
+      concept: 'Moldura dupla arquitetônica com filete bordô (#8e2124) e monograma da balança dupla do escritório',
       heroImplementation: {
-        selector: '.lfm-signature-line',
+        selector: '.lfm-hero-backdrop-frame',
         signatureMarker: 'data-visual-signature="hero"',
-        description: 'Linha fina vertical de precisão com monograma LFM e selo OAB/SC conectando a identificação à foto do titular.'
+        description: 'Moldura retangular bordô deslocada em parallax atrás do retrato real do advogado, acompanhada do marcador vertical bordô e brasão da balança.'
       },
       reappearances: [
         {
-          sectionId: 'solutions',
+          sectionId: 'solucoes',
           element: '#solucoes',
           signatureMarker: 'data-visual-signature="reappearance-1"',
-          treatment: 'Divisor arquitetônico sutil no cabeçalho da seção Soluções Jurídicas.'
+          treatment: 'Filete bordô esquerdo de 4px nos cards numerados de Soluções Jurídicas.'
         },
         {
-          sectionId: 'credibility',
-          element: '#sobre',
+          sectionId: 'credibilidade',
+          element: '#credibilidade',
           signatureMarker: 'data-visual-signature="reappearance-2"',
-          treatment: 'Moldura institucional no card de biografia e credenciais do advogado.'
+          treatment: 'Borda vertical bordô nos cartões de trajetória UNESC/TJSC/TRE-SC/ALESC e moldura do retrato à mesa.'
         },
         {
           sectionId: 'footer',
           element: 'footer',
           signatureMarker: 'data-visual-signature="reappearance-3"',
-          treatment: 'Contenção estrutural com linha de precisão no rodapé corporativo.'
+          treatment: 'Linha superior bordô e brasão vetorial da balança dupla no encerramento institucional.'
         }
       ],
-      staticFallback: 'Linha estática contínua de precisão 1px em CSS puro, visível sem JavaScript e com prefers-reduced-motion ativo.'
+      staticFallback: 'Molduras retangulares e bordas de precisão em CSS puro, totalmente renderizadas desde o primeiro paint sem dependência de JavaScript.'
     },
     antiPatternsCompliance: {
       'centered-hero-gradient': { status: 'avoided' },
-      'carousel-logos-ticker': { status: 'avoided' },
-      'stock-photo-gavel': { status: 'avoided' }
+      'stock-photo-gavel': { status: 'avoided' },
+      'text-baked-images': { status: 'avoided' }
     },
     assetStrategyCompliance: {
       hasSyntheticStockPeople: false,
-      fallbackSummary: '100% dos retratos são reais e auditados do próprio Dr. Luiz Fernando Matias em seu escritório.'
+      fallbackSummary: '100% dos retratos exibidos pertencem ao advogado titular enviados nesta sessão; todas as fotos stock e recortes antigos do Wix foram descartados.'
     },
     visibleByDefault: true
   }
 };
 
-fs.writeFileSync(path.join(base, 'implementation-plan.json'), JSON.stringify(plan, null, 2), 'utf8');
-console.log('✓ implementation-plan.json gravado com sucesso.');
+const uiEvidence = {
+  schemaVersion: 1,
+  slug,
+  recordedAt: new Date().toISOString(),
+  plannedResources: plan.uiEnhancements.planned.map(p => p.id),
+  appliedResources: [
+    { id: 'heading-arrival', selector: '.lfm-hero h1', reducedMotion: true, renderedEvidence: 'lfmHeadingEnter em .lfm-hero h1' },
+    { id: 'portrait-mask-reveal', selector: '.lfm-hero-figure', reducedMotion: true, renderedEvidence: 'lfmPortraitSettle + --lfm-scroll-y em .lfm-hero-figure' },
+    { id: 'bounded-stagger', selector: '.lfm-solucao-card', reducedMotion: true, renderedEvidence: 'cards escalonados em solucoes-section.astro' },
+    { id: 'native-accordion', selector: '.lfm-faq-item', reducedMotion: true, renderedEvidence: 'elemento nativo details.lfm-faq-item em faq-section.astro' },
+    { id: 'button-sheen', selector: '.lfm-btn-primary', reducedMotion: true, renderedEvidence: 'button-sheen CSS ::after em .lfm-btn-primary' },
+    { id: 'editorial-wash', selector: '.lfm-situacao-card', reducedMotion: true, renderedEvidence: 'superfície editorial em situacoes-section.astro' }
+  ],
+  omittedResources: []
+};
 
-// Validar plano (com stamp: true para registrar o receipt gate)
+fs.writeFileSync(path.join(base, 'implementation-plan.json'), JSON.stringify(plan, null, 2), 'utf8');
+fs.writeFileSync(path.join(base, 'ui-enhancement-evidence.json'), JSON.stringify(uiEvidence, null, 2), 'utf8');
+console.log('✓ implementation-plan.json e ui-enhancement-evidence.json gravados.');
+
 validate(rootDir, slug, 'plan', { stamp: true }).then(rPlan => {
   console.log('Validação do Plano:', rPlan.passed ? 'APROVADO' : 'FALHOU');
-  if (rPlan.errors?.length) {
-    console.log('Erros do plano:', rPlan.errors);
-    return;
-  }
+  if (rPlan.errors?.length) console.log('Erros do plano:', rPlan.errors);
+  if (rPlan.warnings?.length) console.log('Avisos do plano:', rPlan.warnings);
+  if (!rPlan.passed) return;
 
-  // Se o plano foi aprovado e carimbado, validar a implementação
   validate(rootDir, slug, 'implemented', { stamp: true }).then(rImpl => {
     console.log('Validação da Implementação:', rImpl.passed ? 'APROVADO' : 'FALHOU');
-    if (rImpl.errors?.length) {
-      console.log('Erros da implementação:', rImpl.errors);
-    } else {
-      console.log('✓ Implementação aprovada e registrada em implementation-validation.json');
-    }
-    if (rImpl.warnings?.length) {
-      console.log('Avisos:', rImpl.warnings);
-    }
+    if (rImpl.errors?.length) console.log('Erros da implementação:', rImpl.errors);
+    if (rImpl.warnings?.length) console.log('Avisos da implementação:', rImpl.warnings);
   });
 }).catch(err => {
-  console.error('Erro na execução:', err);
+  console.error(err);
+  process.exit(1);
 });

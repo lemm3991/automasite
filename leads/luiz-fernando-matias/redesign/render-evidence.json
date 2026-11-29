@@ -1,0 +1,2171 @@
+{
+  "schemaVersion": 1,
+  "slug": "luiz-fernando-matias",
+  "url": "http://127.0.0.1:4321/luiz-fernando-matias/",
+  "capturedAt": "2026-11-25T16:50:30.574Z",
+  "httpStatus": 200,
+  "htmlSha256": "68f215e512c292d77431b72f524798130cfccfe80d0d01c1954b53f05f79808a",
+  "sourceHashes": {
+    "astro.config.mjs": "d66e9fe5a0593c3011cbe57d646b33f7c48db22dffd553519b336ac04d6226c2",
+    "package-lock.json": "604c18df5cb5dbc7e87eb51891a4bb4f83c487ede9fb6e9a868fcd3fbf2e656c",
+    "package.json": "7f0dd34ecc6cc535b05dc2e3ceae01ef9e56afe7ddcb73bf25fd04608687cc3f",
+    "public/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+    "public/assets/clients/luiz-fernando-matias/02-Instagram.png": "a787e2756ff1f50f457193dcd08f3fa5229f9266ae50c9b529cbf62e7d9e3650",
+    "public/assets/clients/luiz-fernando-matias/03-08ab05_766fb57a9a774d578f39ad2152d750d9_mv2.jpg": "2df7b0f9d8111ac26d19cbd31dfc6f4b814687b13c32bc0e5c4a516f0555141d",
+    "public/assets/clients/luiz-fernando-matias/04-95d9be60e88844eaa92ed30f871d5bae.jpg": "c32886798797f35e96380de2d6e9a8baef6f0c391ad071d5d53a8d49e764dcb0",
+    "public/assets/clients/luiz-fernando-matias/05-Instagram.png": "369ca3880146816a362e821481befcae078be4546c5f71df224f587942a26428",
+    "public/assets/clients/luiz-fernando-matias/06-08ab05_44e8084468344fe7bd421dfabe194cf1_mv2.jpg": "e0e1349c1d483c6e016eea234c9dc14ab565253f525bc897d215632832f3d477",
+    "public/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+    "public/assets/clients/luiz-fernando-matias/08-retrato-formal-mesa.jpg": "b500c9906faae94ae9ddfb2de5f1dced8e3226e2ccb56201505649d5edd393b2",
+    "public/assets/clients/luiz-fernando-matias/09-retrato-sorriso-mesa.jpg": "23b46e25487321811d9771dbd1b05edc0afe138128d3d65b705748d89dd259a4",
+    "public/assets/clients/luiz-fernando-matias/10-retrato-close-acolhedor.jpg": "fc9082bce18d14e6b84693820f4091823ff666df3b14252a0e130a373e2d8526",
+    "public/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg": "ccbf5349bbee60e3ba6ffa6cac36da19ddbcc988a5c450103f91b2a83a2d9007",
+    "public/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+    "public/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+    "src/clients/components/.gitkeep": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "src/clients/components/luiz-fernando-matias/atendimento-section.astro": "0a1f976bdb7909b156ba6a3c1137fdffe3a004d8f35ca3f89c84317d461fc809",
+    "src/clients/components/luiz-fernando-matias/contato-section.astro": "e541a5e6655d0085783e74910a55da0796cf4e0aa9d9556e9a4979dd79cf13aa",
+    "src/clients/components/luiz-fernando-matias/credibilidade-section.astro": "1d32d2fc30aceaca951fef6738814e97aeefdffde3923b469c997d3647fa4711",
+    "src/clients/components/luiz-fernando-matias/faq-section.astro": "0601e7410c629f47724e860a2213e931bceb36917a9d03aca38e052b190954c9",
+    "src/clients/components/luiz-fernando-matias/luiz-hero.astro": "c05e8d84119e221bd500b4fd9135a2e61651b6bd4ffb849b115d5b3c61875d73",
+    "src/clients/components/luiz-fernando-matias/luiz-matias.css": "bd99c36dd5b4cb874a4e8bc9447107abd7f4063377ed8a74ed198c2727e65073",
+    "src/clients/components/luiz-fernando-matias/rodape-section.astro": "efb78c8063efa5ace852df64fe5cc84abaccec0e375a724b41221c3ffef94300",
+    "src/clients/components/luiz-fernando-matias/situacoes-section.astro": "e2dc52656664ab3fda419dbc60793b5de4ee6d573f03cae1dca0e632e309ae15",
+    "src/clients/components/luiz-fernando-matias/solucoes-section.astro": "7eafc3e572155852a9ce76fce81797f09d2fe2eae4dc8e3ce30909831c99d1d4",
+    "src/clients/data/luiz-fernando-matias.ts": "8d1019c50ccc18c1ee54fb4d79bd47a4bd2772f86c32ef94cd7272aba740077d",
+    "src/clients/registry.ts": "06520298596a20dd5a100b87d0c02756967c983285cc3643153203e764fee0f2",
+    "src/clients/repository.ts": "b70d57b0cb5e7add44765b1b0824af34e533655eed41ff25dc0173f2d5e9ac73",
+    "src/clients/schema.ts": "f646aee97f0e3b684a9e49ccbea7cac4758faa5b8aff9dbb2e9d62693427b605",
+    "src/clients/types.ts": "f995f73ac127a0ae29511f53ca76ca47e5c529ac794ba2fd24c0dece37513e59",
+    "src/components/BaseLayout.astro": "f7c8734c88db624842eb948d7ff55db64e3096ee5bd4ca23dbb5725f6458dc91",
+    "src/components/SectionRenderer.astro": "f99da0db1e22992c161c7cb5794105db663138314c2a00e3c232847f383894d6",
+    "src/components/about/About01.astro": "0f2279f9f7b72bd5054e13b66059e5228d12334ad240c54dc85122c1caa080d7",
+    "src/components/backgrounds/DotMatrixBackground.astro": "cea58830d58f86163c4e603c8a294e607cc5efd8ed3cdaa86c86f62b6cf55942",
+    "src/components/backgrounds/MeshGradientBackground.astro": "6bd4deb03b30a21e7619386f11a08ac8ce77b61a716259c1925c4d6088deb212",
+    "src/components/backgrounds/PrismBackground.astro": "73ab6f3d30c3e61d427f76d124853218ee7d2c140b9817945e42d3b7ae1bddd2",
+    "src/components/benefits/Benefits01.astro": "f24e461d3dc2d6e8ba485d59da89eb0cb0d7a42627be98446bd8be0d0c6feb60",
+    "src/components/benefits/Features01.astro": "09b0d5305235b011c5784458bb37a514a5d7c238942581bf5f8fad62223e8045",
+    "src/components/benefits/Features02.astro": "45414ed343cf1405449215577d280ccbb2da1f3dc79103e92def95db662ae9e3",
+    "src/components/benefits/Features03.astro": "0db2bc3dc97066d5a9754bbf451912cee86e3b4dbc244ad3169c1a220161feb6",
+    "src/components/benefits/Features04.astro": "15472ee250b8fd7383b7926dd75360b1e63d1f0c644ef04a82633b1135df0e89",
+    "src/components/benefits/Features05.astro": "f28f253f521dd63c763acba040c16dd019a7bdb713c9e7edf8c83120dfb2d716",
+    "src/components/benefits/Features06.astro": "5ce6f355883aedb4a23cad957ec7dda7d9c859484d8370f8ef9e2a6a45e5a081",
+    "src/components/benefits/Features07.astro": "a93ca21bbcd0b31e54e904dac697293ba1a45fb7f56cd1588e4898c05b2d163a",
+    "src/components/benefits/Features08.astro": "c87047da9d66452128cdfead2fd9251a1005397d8a70ea97c80b924921a63f8a",
+    "src/components/bento/Bento01.astro": "851f31996f0408f179227a7ec6f4e9f5d3ebb9b300e38b645c63b9233eddacf4",
+    "src/components/bento/Bento02.astro": "d347fd1af597447cdd860847bb0839654c2c7f5b1797616e27b5d974a1ac393b",
+    "src/components/bento/Bento03.astro": "b14213d9bf7e68b895c65c3c7dcbc63dd449e67151496935b13493d4c6c138e2",
+    "src/components/bento/Bento04.astro": "836a398cfda611a7c424f7a5e8a5ac11d108fc4f59f333ee60fe6b4a8fab519f",
+    "src/components/bento/Bento05.astro": "09875327b5c2d6caa47c7749b5bce75f939a768bfbf5481247d93ab21d702c95",
+    "src/components/bento/Bento06.astro": "3b50d4df0d2c1b230001408332f412e3e0e0eac20bf6e5780d007b897aa1bf2f",
+    "src/components/bento/Bento07.astro": "605f3a5a83a229147e678453eb304f88660f9be63685ecc3079b161651adc433",
+    "src/components/bento/Bento08.astro": "547a0bddff51369f6eb3d60d8421c1b4f00a8ad2504b2cf601fbaa889b401aff",
+    "src/components/bento/Bento09.astro": "a93304cdbe44d85a86cf0836f5aade41cfb26d408bb48275cacdf6435f93f275",
+    "src/components/bento/Bento10.astro": "f1fc684554d5dc516d034f093dc67f194f77ae789f1b2e670d59dbc396dd0139",
+    "src/components/bento/Bento11.astro": "db446b95e0770676b2c1ab3f354806ad9aaaa126ec16d9c5ccf6dec12f2fdc66",
+    "src/components/bento/Bento12.astro": "7d04cc9ed0fc2e9f075552ba8036434309a92a740f1fae867c0d95f04835211b",
+    "src/components/component-registry.json": "285227cb12e40092132e11d1fa2e8a0c76cc1d0ce85f129497ecf84abb41e579",
+    "src/components/components-meta.ts": "d02969e61677fd96ab0232cb567afebbfa259d37a307d91ffee0f65255f54183",
+    "src/components/contact/Contact01.astro": "f71a6d8e4ee25f8b5c89532c25dcee85bc7a5231b642056a96ea3724f70a01d2",
+    "src/components/contact/Contact02.astro": "ccf9f3cdcfa93a0d3ce604148cde5945adb95cfce438cf3694b185020c14d5ff",
+    "src/components/contact/Contact03.astro": "03a9f7a7b42fd8418fe84adb69a5a2a170e9ca7c4ec97cc8c579e848565d9fa9",
+    "src/components/contact/Contact04.astro": "cab39800fdb684c282b9eed5ad034e3aad71c0b3bd50adfc9d5377010e7ce51b",
+    "src/components/credentials/Credentials01.astro": "3f69e7a0e8b3466f98fceb848fbe5e7415a18567bb6a69498cff68e63a8b9a19",
+    "src/components/cta/CTA01.astro": "47c181ba702c78239e41c585c2800965f1d40e0b82f2c9d71bf3841e9621dfb5",
+    "src/components/cta/CTA02.astro": "053323f4d05892e696e66c742ee69fd6576a6e610de7ce774d88a1e9efe7d5c0",
+    "src/components/cta/CTA03.astro": "07f1a68d75b4518bf5f94bfe92b08d1063123068a618ace90bd9ba9df2ef27d7",
+    "src/components/cta/CTA04.astro": "f3139fbae8b3b2319e377e7158f1001ed2c855d935f1a074577ab391eefa9862",
+    "src/components/cta/CTA05.astro": "948acf646995af9f9cc32465ace4a65a66c8c939ab6dded658418aad26e68351",
+    "src/components/cta/CTA06.astro": "49fd08337550b64b8b3c3631342e6e7ddf28acaee87cbc4807a0fc2d0d7803bc",
+    "src/components/cta/CTA07.astro": "db7b8be8da2a5674083188eac323d786b0a6f70f96ca5bbcede4b965d71a11d9",
+    "src/components/effects/BendingMarquee.astro": "9c20504e9e78e80ed2f40ceb07db3a5a897474ee76ebd7cb46a23ef6d0cdb5ab",
+    "src/components/effects/DepthCard.astro": "fe1ccef784f06fbe591e6a68dccdd62048049cead679ceb966a02fc807317aad",
+    "src/components/effects/FrameBorder.astro": "300e715dcda106facf01afea497e9753042eec1280f5ad6e87c64853cb104f26",
+    "src/components/effects/ParallaxPills.astro": "96353b416ff6da8c1f639bbd0daf98e87781d233dad5fa8932f10d66979e743b",
+    "src/components/effects/ParallaxScroll.astro": "67fa4cdc665565c7554f1bbc7e16b7de8b20a4b40e0a6dafd16264cf4d1a74f3",
+    "src/components/faq/FAQ01.astro": "a4c505436c93073db678579f72e8c542447264ffbf13be7170493e7ce7d3dfaa",
+    "src/components/footer/Footer01.astro": "a46001f1734bd76553e676caa890e7572c9e6c6779e2e724fe44ced644e3fafa",
+    "src/components/footer/Footer02.astro": "5853e42c8f8439daad68b4a4281be87187a290f62617c5636e0d6072b274e669",
+    "src/components/footer/Footer03.astro": "306d05bde92651132cccb1b3448b45a2d1226f7c72f305a0e2498037774a64f3",
+    "src/components/footer/Footer04.astro": "a10ef75b864c4e5b59c882932c80ce6cd9464925864a0a15db5cd72b9b22fa62",
+    "src/components/footer/Footer05.astro": "e6cab99c7895428db8c5c2989283bcefa9e1a9ddef86aae2647dc80fda32c346",
+    "src/components/footer/Footer06.astro": "70f51e422c8a06874b667bc986db5c233ec569503d3f780e217115b940b15beb",
+    "src/components/footer/Footer07.astro": "27a6d7315056f2980e8b8b9b6a39859b020ae15b28b3bda262e1309d3a0b20b3",
+    "src/components/footer/Footer08.astro": "eb5444ed7b52372456d2fb879ed9f41a00421c092bc83db555197b4deed48a8a",
+    "src/components/gallery/Gallery01.astro": "c34312198dfd4e81a6f273197671d1c9c6267ca16b032e46b9c35c4566208231",
+    "src/components/header/Header01.astro": "89a3c5af207dab461a87bb11ec99f0fadbe49f36e36766387497e136f3cc4ff4",
+    "src/components/header/Header02.astro": "29e39b84dea3a1c685660526fc2eac858321f672bc7bf76aa1398725986c8215",
+    "src/components/header/Header03.astro": "74a17ab11abfe575fbb7f88dc42b7b7905003ce6da500fa61cf4968f54747c06",
+    "src/components/header/Header04.astro": "f5f20d324232c7bb2b60e109e55a637b8cd42a2f15718350238ec8699bde8389",
+    "src/components/header/Header05.astro": "8bd81ca35a023b6b5cbd460a1686aa45b0686e72e40dc9fe7644c794f4e432e1",
+    "src/components/header/Header06.astro": "17bec2f8155d61ed12695663aae6ade235349051de5d176866774a091e228f0d",
+    "src/components/header/Header07.astro": "29c7e10bd7850f5fd7e0f66326ef757a546e6214585c0063b1bfd7bf7ccf7108",
+    "src/components/header/Header08.astro": "3acf7ccd6cca95367fddb63283e0d056477a6e473755a5d77d52c732a39823ae",
+    "src/components/header/Header09.astro": "e46d90f2511add9bb94038e542e1a72a0a6aef8d889284dd44749fb0d1c87904",
+    "src/components/header/Header10.astro": "dd7fe59c3b076d34f90cc7e2fa372ee4357a6b299ff5b0be473fdbd35679dcc0",
+    "src/components/header/Header11.astro": "2dda7e930f47caa80653397c4e5b0d07a1384311c143f0b92e22bfb3a40d5d70",
+    "src/components/header/Header12.astro": "c924eb55a823836d8c701f8f4060a949c3334f067e2e91a5997f3daf8102d110",
+    "src/components/header/Header13.astro": "77ed97bc59c84cec6a1b1e9fd773a695dfae92b136210444dd0e893b1dda0d7e",
+    "src/components/header/Header14.astro": "0a2d3c5700c6aeee679507eeb4b372d6e581128cb8fe3db28ee480ae8a617617",
+    "src/components/hero/Hero01.astro": "ef994c13cd4622bb5924e50210b037019329f1c8587f37ef97823057ddf4731a",
+    "src/components/hero/Hero02.astro": "bd97e4634256cf431c7b7ead7ee311240a349a2d6a532939b6adb7f5bba8312e",
+    "src/components/hero/Hero03.astro": "1b7194557130513f36a108d168448ebc1363a634be9a93614da3eb57e0672685",
+    "src/components/hero/Hero04.astro": "fb397c646e615fddcaa99f50e9adc91b60863f50fbcc35ebcf0ed53f170745e4",
+    "src/components/hero/Hero05.astro": "8ef78cfafb2a84e173fa0be76271c680aac6b7bdb93133124ba431cd6250172b",
+    "src/components/hero/Hero06.astro": "d38b04c05fa1f1e493efcb5a72d401ea901376b1123e6233f4364cd5183a71e0",
+    "src/components/hero/Hero07.astro": "7559fe3ff883c6dd253d43a8b4a365233acabafdf51da10786c5c04d2df66a6f",
+    "src/components/hero/Hero08.astro": "3215476097b1608382f382b280023e52fd7f91a8ea56002dbb09b2ae0ca4e58b",
+    "src/components/hero/Hero09.astro": "f8f1933545233b4ce78d4a4a7a2ecde0efbeb22319cefc70ec2466502b040ec3",
+    "src/components/hero/Hero10.astro": "0c4f3847e69dc8c03aaea6e7d2aaa6ba63434906344c943efaacd26d369e8c46",
+    "src/components/hero/Hero11.astro": "dd382ce3abd0b7621cefec78b69c6e5890e65da4de1726b2cd94a159b1fa4a54",
+    "src/components/map/Map01.astro": "8eb902726bde212e8e0b8774505d0b1dd5e182d372420d8c1eb0bad7dc700d27",
+    "src/components/process/Process01.astro": "7a690fa1f6f4f45d8d92ffd614c34b8ce82a852b1045c8b79a2ae440ff6cf189",
+    "src/components/products/Products01.astro": "598577eb687a6ec67c764c2e5347079611432c7785243f3f2286f91c819f977a",
+    "src/components/projects/Projects01.astro": "eee25df77f0d8ec922cd8cab8ce1ca2e18034a87af78fafcb840b233743cc3ef",
+    "src/components/projects/Showcase01.astro": "b58aa3bdeaf3c6110e9a8dbfd8b8796e99e94211a010c19b398ee82bffb5fe56",
+    "src/components/projects/Showcase02.astro": "667e0439127120782fea1f239ff360082505cb3b0e80c8d12bc022363fa8772d",
+    "src/components/projects/Showcase03.astro": "c0aa7b39ec0343bfb3bfbcaec5689fa86a9c891432761d97f7480548684b0b4e",
+    "src/components/projects/Showcase04.astro": "0efdec3e3181087ed78d5ed05da8960c258720192e0daca8f164a184164a28bd",
+    "src/components/projects/Showcase05.astro": "8540a0f7b20bc013ae9347f4b53233c99907be045ce2613535af660fcca7320a",
+    "src/components/projects/Showcase06.astro": "7f8d64a293295165166ef8d0111e474d42596f5713886148ad732cddac21a5db",
+    "src/components/registry.ts": "08e61ac47dc9ee24fbc42d5166d58055c7eab400795c2b8b3d5ed6bb812452e5",
+    "src/components/selector.ts": "c0416d1b105f0c8bde1e46967b74ce1b346d44ba4524495a4e498eb73fe22b4a",
+    "src/components/services/Services01.astro": "10b4f5e278a6d39747b74c35479dfebb75b40cb056864a187d997ce00074da01",
+    "src/components/services/Services02.astro": "30f7b210c2b93bf529c00e0be3be4d824aa59938b6e3601fb1e6385925d955e8",
+    "src/components/services/Services03.astro": "38210843f7fce7e153608d0ca759eb170212e71273599932d4cef51ba13a7103",
+    "src/components/stats/Stats01.astro": "f04f71b848827d0ba768ace25c0f4308279738044b4c3d4e565ba55ba67b7ccb",
+    "src/components/team/Team01.astro": "7b5779b2e8e3f34693127fd07f344c8b225c6aa1512754a5eea2837f72fca945",
+    "src/components/testimonials/SocialProof01.astro": "4aa489303a2e0c02329d4f382d617ab0904a98967b35fb3a1b48ff78d0fcfb57",
+    "src/components/testimonials/SocialProof02.astro": "2e494dc0aa8c66ebf69ccd3da29c81989305b4bf54d3f9333d4ab74faa85fae9",
+    "src/components/testimonials/SocialProof03.astro": "26597e4d8d8f0162f7def45c6c0dcb0d28411b88c7035f437f500097b5380d16",
+    "src/components/testimonials/SocialProof04.astro": "6dcd5cf37799b9885757ee88933bb30533d02a052cc4659b19434e0098b923f5",
+    "src/components/testimonials/SocialProof05.astro": "6d8b11b0e5223cc0d355ac631a495696a3ff9d9ae8bc342c09b30073550f6972",
+    "src/components/testimonials/Testimonials01.astro": "7e2ec3bbf2af8f15ab520b4441e11ebdbb7a483241cea8d5be67d4efcf9dce9e",
+    "src/components/ui/FloatingWhatsApp.astro": "903f07fcd90a389c11736d91ff27f706d93aa0d0ea3b81b314f3017f445b63eb",
+    "src/lib/crypto.ts": "07eb7d111756f9cfb1794150e1e073820ba333bbcacc9a609bbef6be98879ab2",
+    "src/lib/design-systems.ts": "d3b1dde96fe56cd61bd7e697176064015ab1003ba07d0c8bd3c5882e8f5cce2d",
+    "src/lib/dossier.ts": "c6e4a26bd3ee2d4943fa661573bba3398dd2710702e8bfc3177f6229dd0b271b",
+    "src/lib/rate-limiter.ts": "2fa818d48b4d4063131fe200f87d9a5f3c1fc1d24af4e818a23df5a16875582f",
+    "src/lib/session.ts": "f884a6e1989df948343ca006bd1cfebd38169fdaf567507a1997688b61609c1f",
+    "src/middleware.ts": "b047009218d0606b773f989a7792699392a831b2276bab3553e82a22394a2c0b",
+    "src/pages/[slug]/[...page].astro": "78efcea41dde99b15dbb8cce891c690be8d4973f0a1304874ff3e061abdb72c9",
+    "src/pages/[slug]/index.astro": "6a93a6c3e5e9b7c7c94bc6328db920d2be7032734ee1826332ff9c8b738106e0",
+    "src/pages/api/ai/generate.ts": "5298053ac4cf2e56ced2f9ab2b741d95d79a3051869c799437b42333edd8a719",
+    "src/pages/api/auth/login.ts": "703fb00c6301ec04c30e9743943ea19fac36d1eea4ca6acd19e20a68a3124223",
+    "src/pages/api/auth/logout.ts": "cf481f9c529efb4d03920b070318909f808f42ae3db101efcec87eb798cf71f8",
+    "src/pages/api/auth/register.ts": "850f515ef3cbbeb071381d064d7eeb2868b2f3c5f112a11033ff85a249a4ea9d",
+    "src/pages/api/auth/reset-password.ts": "da813f8371fa4f7130f7234ca22e2a2f03fe323431588af29efc4a30251037bd",
+    "src/pages/api/lead-asset/[slug]/[...path].ts": "431be62fe4c9b8f01d63250064f67f0d34908f288d085ac274e4ecf6b64ef0f2",
+    "src/pages/api/lead-status.ts": "2f079a63fd375859770b324b9d3ac7fcb667ec4ba9ef29636db1b2a47d02053f",
+    "src/pages/index.astro": "dc015c1ee0298a52a19f7986bc4ed2cd70b2cdb99650e0d45452009d0dff1f2e",
+    "src/pages/login.astro": "039c7784b6147ad41e017c0daa6fce968ccb9642953e19ab43c8d75be78246eb",
+    "src/pages/preview/[slug]/[...page].astro": "3adbcdfd325bbedddaf315fdf968dee762e2ab84112475bbf5eb5729b712fede",
+    "src/pages/preview/[slug]/index.astro": "5640529ae87f4f7987e1c3d84b01382ea66579a768c8d1d589fd73f9a4f289bf",
+    "src/pages/site/[slug].astro": "c56676f18c5afdcad0c871f840de4832ba76c440fd4d2b7b663f87bb6902238c",
+    "src/styles/global.css": "3826a789031e0508064fc6b5914ac07a49ca1997256dae5f4f56a5eb5e5c44ca",
+    "src/styles/theme.css": "8775a882c3b304a1ddb7522592a48191a668515de180d8e6adf90042f0d9b9fa",
+    "tsconfig.json": "d7f3de421fe150c04fafb4e018926a6622daf66f8f1c90346a1b4e4be084868a"
+  },
+  "clientConfigSha256": "8d1019c50ccc18c1ee54fb4d79bd47a4bd2772f86c32ef94cd7272aba740077d",
+  "captures": [
+    {
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      },
+      "checks": {
+        "title": "Luiz Fernando Iladi Matias Advocacia | OAB/SC 57.323 — Forquilhinha/SC",
+        "readyState": "complete",
+        "width": 1440,
+        "scrollWidth": 1425,
+        "height": 7952,
+        "brokenImages": [],
+        "missingAnchors": [],
+        "h1Count": 1,
+        "fontsStatus": "loaded"
+      },
+      "observations": {
+        "firstFold": {
+          "logo": {
+            "selector": ".lfm-brand-mark",
+            "exists": true,
+            "text": "",
+            "rect": {
+              "x": 120,
+              "y": 43,
+              "width": 42,
+              "height": 42
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "grid",
+            "gridTemplateColumns": "42px",
+            "children": 1,
+            "src": null,
+            "styles": {
+              "color": "rgb(255, 255, 255)",
+              "backgroundColor": "rgb(142, 33, 36)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          },
+          "message": {
+            "selector": ".lfm-hero h1",
+            "exists": true,
+            "text": "Luiz Fernando Iladi Matias Advocacia — Orientação jurídica sólida, próxima e transparente.",
+            "rect": {
+              "x": 120,
+              "y": 186.71875,
+              "width": 622.078125,
+              "height": 286.25
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "children": 0,
+            "src": null,
+            "styles": {
+              "color": "rgb(20, 30, 48)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Playfair Display\", serif",
+              "letterSpacing": "normal"
+            }
+          },
+          "cta": {
+            "selector": ".lfm-btn-primary",
+            "exists": true,
+            "text": "Falar pelo WhatsApp (48) 98809-4141→",
+            "rect": {
+              "x": 120,
+              "y": 749.96875,
+              "width": 378.15625,
+              "height": 53.03125
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "children": 3,
+            "src": null,
+            "styles": {
+              "color": "rgb(255, 255, 255)",
+              "backgroundColor": "rgb(142, 33, 36)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          },
+          "identity": {
+            "selector": ".lfm-signature-bar",
+            "exists": true,
+            "text": "01 · Primeira Impressão · OAB/SC 57.323",
+            "rect": {
+              "x": 120,
+              "y": 148,
+              "width": 622.078125,
+              "height": 18.71875
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "children": 1,
+            "src": null,
+            "styles": {
+              "color": "rgb(142, 33, 36)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "1.4976px"
+            }
+          },
+          "photo": {
+            "selector": ".lfm-hero-figure img",
+            "exists": true,
+            "text": "",
+            "rect": {
+              "x": 792.720458984375,
+              "y": 242.24533081054688,
+              "width": 542.63720703125,
+              "height": 434.1030578613281
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "children": 0,
+            "src": "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg",
+            "styles": {
+              "color": "rgb(27, 25, 24)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          }
+        },
+        "referenceChecks": [
+          {
+            "referenceId": "parallax-clean",
+            "sectionId": "hero",
+            "selector": ".lfm-hero-backdrop-frame",
+            "exists": true,
+            "text": "",
+            "rect": {
+              "x": 790.078125,
+              "y": 236.53125,
+              "width": 503.921875,
+              "height": 451.921875
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "children": 0,
+            "src": null,
+            "styles": {
+              "color": "rgb(27, 25, 24)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          },
+          {
+            "referenceId": "architecture-studio.aura.build",
+            "sectionId": "hero",
+            "selector": ".lfm-signature-bar",
+            "exists": true,
+            "text": "01 · Primeira Impressão · OAB/SC 57.323",
+            "rect": {
+              "x": 120,
+              "y": 148,
+              "width": 622.078125,
+              "height": 18.71875
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "children": 1,
+            "src": null,
+            "styles": {
+              "color": "rgb(142, 33, 36)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "1.4976px"
+            }
+          },
+          {
+            "referenceId": "aris-photograph.aura.build",
+            "sectionId": "hero",
+            "selector": ".lfm-hero-figure",
+            "exists": true,
+            "text": "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323Forquilhinha/SC",
+            "rect": {
+              "x": 808.078125,
+              "y": 254.53125,
+              "width": 511.921875,
+              "height": 459.921875
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "children": 2,
+            "src": null,
+            "styles": {
+              "color": "rgb(27, 25, 24)",
+              "backgroundColor": "rgb(20, 30, 48)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "🔒 MODO DEMONSTRAÇÃO"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Luiz Fernando Iladi Matias"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "ADVOCACIA · OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(1)",
+            "text": "Situações"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(2)",
+            "text": "Atuação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(3)",
+            "text": "Sobre"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(4)",
+            "text": "Atendimento"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(5)",
+            "text": "Dúvidas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(6) > span:nth-of-type(2)",
+            "text": "WhatsApp (48) 98809-4141"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(6) > span:nth-of-type(3)",
+            "text": "WhatsApp"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01 · Primeira Impressão · OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1:nth-of-type(1)",
+            "text": "Luiz Fernando Iladi Matias Advocacia — Orientação jurídica sólida, próxima e transparente."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Respeito"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "Resultados"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(3)",
+            "text": "Atendimento Humanizado"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Decisões jurídicas exigem informações corretas e acompanhamento em todas as etapas. Atuação em Forquilhinha/SC e região nas causas cíveis, trabalhistas, previdenciárias, extrajudiciais e imobiliárias."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > strong:nth-of-type(1)",
+            "text": "Áreas principais:"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Direito Civil · Trabalhista · Previdenciário · Divórcios e Inventários · Regularização de Imóveis"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Falar pelo WhatsApp (48) 98809-4141"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "→"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Ver soluções jurídicas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Atendimento direto com o advogado titular"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Forquilhinha/SC"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "02 · Identificação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Você está passando por alguma dessas situações?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Problemas jurídicos costumam gerar insegurança quando faltam explicações claras. Veja cenários comuns em que a análise técnica desde o início protege seus direitos e seu patrimônio."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Questões Trabalhistas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > h3:nth-of-type(1)",
+            "text": "Saiu do emprego e suspeita que valores ficaram para trás?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Verbas rescisórias, horas extras não pagas, trabalho sem registro em carteira, adicional de insalubridade ou demissão sem justa causa mal calculada."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Previdenciário · INSS"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > h3:nth-of-type(1)",
+            "text": "Teve aposentadoria ou auxílio negado pelo INSS?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Indeferimentos injustos, dúvidas sobre tempo de contribuição rural ou urbano, pensão por morte ou necessidade de revisão do benefício concedido."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Família · Divórcio"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > h3:nth-of-type(1)",
+            "text": "Precisa formalizar um divórcio com segurança e calma?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > p:nth-of-type(1)",
+            "text": "Dúvidas sobre partilha de bens, pensão alimentícia, guarda ou possibilidade de fazer o divórcio consensual de forma rápida em cartório."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "Sucessões · Inventário"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(4) > h3:nth-of-type(1)",
+            "text": "Bens de família aguardando inventário para poder transferir?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": "Imóveis ou contas bloqueadas após falecimento que exigem inventário extrajudicial em cartório ou judicial para regularizar a herança."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "Imobiliário"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(5) > h3:nth-of-type(1)",
+            "text": "Comprou um imóvel apenas com contrato particular, sem escritura?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(5) > p:nth-of-type(1)",
+            "text": "Risco patrimonial por falta de matrícula definitiva, necessidade de usucapião, averbação ou regularização documental junto ao cartório de imóveis."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(6) > span:nth-of-type(1)",
+            "text": "Cível & Contratos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(6) > h3:nth-of-type(1)",
+            "text": "Prejuízo por contrato descumprido ou problema de consumo?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(6) > p:nth-of-type(1)",
+            "text": "Cobranças indevidas, quebra de acordo comercial, responsabilidade civil ou necessidade de revisar cláusulas antes de assumir um compromisso."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Compromisso Jurídico · OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > blockquote:nth-of-type(1)",
+            "text": "“Decisões jurídicas exigem informações corretas — acompanhamento em todas as etapas do processo.”"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Solicitar orientação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "→"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03 · Soluções Jurídicas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Áreas de atuação e alternativas claras para o seu caso"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Cada demanda recebe avaliação individual para identificar se a melhor resposta está na solução extrajudicial amigável ou na medida judicial adequada."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Advocacia Cível, Trabalhista e Extrajudicial"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > figure:nth-of-type(1) > figcaption:nth-of-type(1)",
+            "text": "Atendimento técnico, moderno e transparente para resolver conflitos ou estruturar decisões patrimoniais com segurança."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > h3:nth-of-type(1)",
+            "text": "Direito Civil, Contratos e Consumidor"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Atuação em conflitos contratuais, indenizações, relações de consumo, cobranças e tutela de obrigações com segurança documental."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Elaboração, revisão e rescisão de contratos civis e comerciais"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Ações de responsabilidade civil e reparação de danos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Defesa em demandas do consumidor e disputas patrimoniais"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "02"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > h3:nth-of-type(1)",
+            "text": "Direito Trabalhista"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Orientação técnica para garantir o cumprimento integral dos direitos trabalhistas e acordos transparentes."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Conferência de verbas rescisórias, FGTS e horas extras"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Reconhecimento de vínculo e adicionais devidos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Acompanhamento completo em audiências e negociações"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > h3:nth-of-type(1)",
+            "text": "Direito Previdenciário"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > p:nth-of-type(1)",
+            "text": "Análise de histórico contributivo e planejamento ou recurso para obtenção de benefícios junto ao INSS e na via judicial."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Aposentadorias por idade, tempo ou atividade especial"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Benefícios por incapacidade, pensão por morte e BPC/LOAS"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Recursos administrativos e ações contra indeferimentos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "04"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > h3:nth-of-type(1)",
+            "text": "Extrajudicial: Divórcios e Inventários"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": "Soluções consensuais e céleres em cartório sempre que possível, ou condução judicial respeitosa para proteger a família."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Divórcio consensual em cartório ou judicial com partilha"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Inventário e partilha extrajudicial ou judicial de bens"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Mediação jurídica para redução de desgaste familiar"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "05"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > h3:nth-of-type(1)",
+            "text": "Regularização de Imóveis & Direito Público / Eleitoral"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > p:nth-of-type(1)",
+            "text": "Segurança jurídica definitiva para propriedades urbanas e rurais, somada à experiência comprovada em Direito Público e Eleitoral."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Usucapião extrajudicial e judicial, retificação de área e escrituras públicas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Regularização de matrículas e análise de risco na compra e venda imobiliária"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Atuação contenciosa registrada em demandas de Direito Público (TJSC) e Direito Eleitoral (TRE-SC)"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "04 · Credibilidade"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Conheça Luiz Fernando Iladi Matias"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > figure:nth-of-type(1) > figcaption:nth-of-type(1)",
+            "text": "Dr. Luiz Fernando Iladi Matias — Advogado titular (OAB/SC 57.323) com atuação em Forquilhinha e Sul de Santa Catarina."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Registro Oficial OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Formação jurídica pela UNESC (2014–2019), com pesquisa acadêmica dedicada à jurisprudência do STF."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(1) > h3:nth-of-type(1)",
+            "text": "Formação Acadêmica na UNESC (2014–2019)"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Graduado em Direito pela Universidade do Extremo Sul Catarinense (UNESC), com Trabalho de Conclusão de Curso (2018) sobre o reconhecimento do Princípio da Insignificância pelo Supremo Tribunal Federal (HC nº 155.920/MG), aprofundando estudos contínuos em Direito Público."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(2) > h3:nth-of-type(1)",
+            "text": "Atuação Contenciosa no TJSC e Justiça Eleitoral (TRE-SC)"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Experiência prática comprovada em registros oficiais do Poder Judiciário catarinense, incluindo agravo de instrumento na área comercial e apelação de Direito Público no Tribunal de Justiça de Santa Catarina (TJSC), bem como atuação recursal perante o TRE-SC."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(3) > h3:nth-of-type(1)",
+            "text": "Vivência Institucional na Assembleia Legislativa (ALESC)"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(3) > p:nth-of-type(1)",
+            "text": "Atuação vinculada à Assembleia Legislativa de Santa Catarina desde 2019 (Secretário Parlamentar em atividade externa com referência a Forquilhinha/SC e passagem pelos gabinetes parlamentares em 2022 e 2026), trazendo domínio direto do funcionamento legislativo e administrativo público para a defesa de seus clientes."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(4) > h3:nth-of-type(1)",
+            "text": "Compromisso com Atendimento Próximo em Forquilhinha/SC"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": "Atuação pautada nos pilares de"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(4) > p:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Respeito, Resultados e Atendimento Humanizado"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": ": você dialoga diretamente com o advogado responsável e permanece informado em cada etapa do procedimento."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "05 · Segurança no Atendimento"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Como funciona o atendimento, do primeiro contato à orientação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Ao contratar nossos serviços, você tem a certeza de acompanhamento próximo e linguagem acessível em todas as etapas do processo."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "1"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > h3:nth-of-type(1)",
+            "text": "Primeiro Contato"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Você relata sua dúvida ou situação pelo WhatsApp (48) 98809-4141 ou pelo formulário abaixo, com sigilo desde a primeira mensagem."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "2"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > h3:nth-of-type(1)",
+            "text": "Triagem & Documentos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Indicamos exatamente quais contratos, comprovantes, certidões ou extratos são necessários para fundamentar a análise com precisão."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "3"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > h3:nth-of-type(1)",
+            "text": "Estratégia & Alternativas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > p:nth-of-type(1)",
+            "text": "Apresentamos de maneira franca as alternativas disponíveis — via amigável, cartório extrajudicial ou ação judicial — antes de qualquer passo."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "4"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > h3:nth-of-type(1)",
+            "text": "Acompanhamento Integral"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": "Condução técnica contínua até a conclusão, mantendo você atualizado sobre prazos, audiências e decisões do procedimento."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "06 · Esclarecimento"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Dúvidas frequentes"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Respostas diretas para as perguntas que mais surgem antes do primeiro atendimento jurídico."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(1) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Como funciona o atendimento para avaliar o meu caso?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(1) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Basta enviar uma mensagem pelo WhatsApp (48) 98809-4141 ou preencher o formulário de contato com um resumo da situação. O Dr. Luiz Fernando orienta sobre os documentos iniciais e analisa os caminhos jurídicos mais adequados ao seu caso."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(2) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "O atendimento é apenas em Forquilhinha/SC ou também online?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(2) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "A base profissional está em Forquilhinha e região Sul de Santa Catarina, mas processos eletrônicos no TJSC, Justiça do Trabalho, INSS e cartórios permitem atendimento ágil presencial mediante agendamento ou totalmente digital por WhatsApp, chamada de vídeo e e-mail."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(3) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Divórcio ou inventário sempre precisam ir para a Justiça?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(3) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "Não necessariamente. Quando há consenso entre as partes e são preenchidos os requisitos legais, divórcios e inventários podem ser realizados na via extrajudicial diretamente em cartório com acompanhamento de advogado, garantindo maior agilidade e menor desgaste."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(4) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Tenho um imóvel apenas com contrato particular (\"de gaveta\"). É possível regularizar?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(4) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "Sim, existem instrumentos como usucapião extrajudicial em cartório ou judicial, adjudicação compulsória e regularização registral, definidos após análise da matrícula, cadeia de contratos e tempo de posse."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(5) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Quais documentos devo separar antes da conversa inicial?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(5) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "Documento de identificação e eventuais contratos, cartas de indeferimento do INSS, contracheques, notificações ou prints de conversas relacionados ao problema. Caso não tenha tudo reunido ainda, orientamos exatamente o que solicitar."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(6) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "As informações enviadas têm sigilo profissional?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(6) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(6) > div:nth-of-type(1)",
+            "text": "Sim. Todo contato realizado com advogado regularmente inscrito na OAB (OAB/SC 57.323) é protegido pelo sigilo profissional previsto no Estatuto da Advocacia e no Código de Ética e Disciplina da OAB."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "07 · Contato Direto"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Solicite orientação jurídica com clareza e atendimento humanizado"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Escolha o canal mais prático para conversar diretamente com o Dr. Luiz Fernando Iladi Matias (OAB/SC 57.323): atendimento imediato via WhatsApp ou envio de resumo pelo formulário."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Dr. Luiz Fernando Iladi Matias"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Advogado · OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Atuação em Forquilhinha/SC e região em causas Cíveis, Trabalhistas, Previdenciárias, Divórcios, Inventários e Regularização de Imóveis."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "WhatsApp / Telefone"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+            "text": "(48) 98809-4141"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "E-mail Profissional"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "text": "luiz.fermatias@hotmail.com"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Atuação Regional"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "Forquilhinha / SC e atendimentos digitais"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Iniciar Conversa no WhatsApp"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "→"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > label:nth-of-type(1)",
+            "text": "Nome completo *"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > label:nth-of-type(1)",
+            "text": "Telefone / WhatsApp *"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > label:nth-of-type(1)",
+            "text": "E-mail *"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > label:nth-of-type(1)",
+            "text": "Área / Assunto"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(1)",
+            "text": "Direito Civil / Contratos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(2)",
+            "text": "Direito Trabalhista"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(3)",
+            "text": "Direito Previdenciário / INSS"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(4)",
+            "text": "Divórcio / Inventário Extrajudicial"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(5)",
+            "text": "Regularização de Imóveis"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(6)",
+            "text": "Outro assunto jurídico"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(3) > label:nth-of-type(1)",
+            "text": "Resumo breve da situação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(5) > button:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Enviar e continuar no WhatsApp"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(5) > button:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "→"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "Atendimento protegido por sigilo profissional OAB/SC 57.323."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Luiz Fernando Iladi Matias Advocacia"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Respeito. Resultados. Atendimento Humanizado. Atuação jurídica em Forquilhinha/SC e região."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h4:nth-of-type(1)",
+            "text": "Seções"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+            "text": "Situações do dia a dia"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+            "text": "Áreas de atuação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(3)",
+            "text": "Conheça o advogado"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(4)",
+            "text": "Como funciona"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(5)",
+            "text": "Dúvidas frequentes"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > h4:nth-of-type(1)",
+            "text": "Canais Oficiais"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+            "text": "(48) 98809-4141"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(2)",
+            "text": "luiz.fermatias@hotmail.com"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Forquilhinha — Santa Catarina"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "© 2026 Luiz Fernando Iladi Matias Advocacia · OAB/SC 57.323. Todos os direitos reservados."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "Conteúdo informativo em conformidade com a ética da OAB."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Falar no WhatsApp"
+          }
+        ],
+        "images": [
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > figure:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg",
+            "alt": "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323",
+            "caption": "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323Forquilhinha/SC"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+            "alt": "Fundamentação jurídica criteriosa e acompanhamento em todas as etapas",
+            "caption": null
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > figure:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+            "alt": "Estratégia jurídica moderna para decisões seguras",
+            "caption": "Advocacia Cível, Trabalhista e ExtrajudicialAtendimento técnico, moderno e transparente para resolver conflitos ou estruturar decisões patrimoniais com segurança."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > figure:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/09-retrato-sorriso-mesa.jpg",
+            "alt": "Dr. Luiz Fernando Iladi Matias em seu escritório",
+            "caption": "Dr. Luiz Fernando Iladi Matias — Advogado titular (OAB/SC 57.323) com atuação em Forquilhinha e Sul de Santa Catarina."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/08-retrato-formal-mesa.jpg",
+            "alt": "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+            "caption": null
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/10-retrato-close-acolhedor.jpg",
+            "alt": "Luiz Fernando Iladi Matias — Advogado OAB/SC 57.323",
+            "caption": null
+          }
+        ]
+      },
+      "screenshots": [
+        {
+          "path": "leads/luiz-fernando-matias/redesign/screenshots/home-desktop.png",
+          "sha256": "42f5b27dfb54892ad427cc5143ebd49bc22b7c11dd7163a36f305110418d091a",
+          "fullPage": false,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "path": "leads/luiz-fernando-matias/redesign/screenshots/home-desktop-full.png",
+          "sha256": "f06c38f71d5c453225054a138679b2d0409a2c1ee657742454581d50f7eae6eb",
+          "fullPage": true,
+          "width": 1440,
+          "height": 7952
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "checks": {
+        "title": "Luiz Fernando Iladi Matias Advocacia | OAB/SC 57.323 — Forquilhinha/SC",
+        "readyState": "complete",
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 13762,
+        "brokenImages": [],
+        "missingAnchors": [],
+        "h1Count": 1,
+        "fontsStatus": "loaded"
+      },
+      "observations": {
+        "firstFold": {
+          "logo": {
+            "selector": ".lfm-brand-mark",
+            "exists": true,
+            "text": "",
+            "rect": {
+              "x": 16,
+              "y": 54.8125,
+              "width": 42,
+              "height": 42
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "grid",
+            "gridTemplateColumns": "42px",
+            "children": 1,
+            "src": null,
+            "styles": {
+              "color": "rgb(255, 255, 255)",
+              "backgroundColor": "rgb(142, 33, 36)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          },
+          "message": {
+            "selector": ".lfm-hero h1",
+            "exists": true,
+            "text": "Luiz Fernando Iladi Matias Advocacia — Orientação jurídica sólida, próxima e transparente.",
+            "rect": {
+              "x": 16,
+              "y": 180.34375,
+              "width": 358,
+              "height": 188.125
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "children": 0,
+            "src": null,
+            "styles": {
+              "color": "rgb(20, 30, 48)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Playfair Display\", serif",
+              "letterSpacing": "normal"
+            }
+          },
+          "cta": {
+            "selector": ".lfm-btn-primary",
+            "exists": true,
+            "text": "Falar pelo WhatsApp (48) 98809-4141→",
+            "rect": {
+              "x": 16,
+              "y": 746.671875,
+              "width": 358,
+              "height": 76.0625
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "children": 3,
+            "src": null,
+            "styles": {
+              "color": "rgb(255, 255, 255)",
+              "backgroundColor": "rgb(142, 33, 36)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          },
+          "identity": {
+            "selector": ".lfm-signature-bar",
+            "exists": true,
+            "text": "01 · Primeira Impressão · OAB/SC 57.323",
+            "rect": {
+              "x": 16,
+              "y": 147.625,
+              "width": 358,
+              "height": 18.71875
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "children": 1,
+            "src": null,
+            "styles": {
+              "color": "rgb(142, 33, 36)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "1.4976px"
+            }
+          },
+          "photo": {
+            "selector": ".lfm-hero-figure img",
+            "exists": true,
+            "text": "",
+            "rect": {
+              "x": 23.800003051757812,
+              "y": 949.1369018554688,
+              "width": 360.4000244140625,
+              "height": 288.31988525390625
+            },
+            "rendered": true,
+            "inFirstFold": false,
+            "visibleRatio": 0,
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "children": 0,
+            "src": "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg",
+            "styles": {
+              "color": "rgb(27, 25, 24)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          }
+        },
+        "referenceChecks": [
+          {
+            "referenceId": "parallax-clean",
+            "sectionId": "hero",
+            "selector": ".lfm-hero-backdrop-frame",
+            "exists": true,
+            "text": "",
+            "rect": {
+              "x": 16,
+              "y": 939.296875,
+              "width": 332,
+              "height": 334.78125
+            },
+            "rendered": true,
+            "inFirstFold": false,
+            "visibleRatio": 0,
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "children": 0,
+            "src": null,
+            "styles": {
+              "color": "rgb(27, 25, 24)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          },
+          {
+            "referenceId": "architecture-studio.aura.build",
+            "sectionId": "hero",
+            "selector": ".lfm-signature-bar",
+            "exists": true,
+            "text": "01 · Primeira Impressão · OAB/SC 57.323",
+            "rect": {
+              "x": 16,
+              "y": 147.625,
+              "width": 358,
+              "height": 18.71875
+            },
+            "rendered": true,
+            "inFirstFold": true,
+            "visibleRatio": 1,
+            "display": "flex",
+            "gridTemplateColumns": "none",
+            "children": 1,
+            "src": null,
+            "styles": {
+              "color": "rgb(142, 33, 36)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "1.4976px"
+            }
+          },
+          {
+            "referenceId": "aris-photograph.aura.build",
+            "sectionId": "hero",
+            "selector": ".lfm-hero-figure",
+            "exists": true,
+            "text": "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323Forquilhinha/SC",
+            "rect": {
+              "x": 34,
+              "y": 957.296875,
+              "width": 340,
+              "height": 342.78125
+            },
+            "rendered": true,
+            "inFirstFold": false,
+            "visibleRatio": 0,
+            "display": "block",
+            "gridTemplateColumns": "none",
+            "children": 2,
+            "src": null,
+            "styles": {
+              "color": "rgb(27, 25, 24)",
+              "backgroundColor": "rgb(20, 30, 48)",
+              "fontFamily": "\"Plus Jakarta Sans\", sans-serif",
+              "letterSpacing": "normal"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "🔒 MODO DEMONSTRAÇÃO"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Luiz Fernando Iladi Matias"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "ADVOCACIA · OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(1)",
+            "text": "Situações"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(2)",
+            "text": "Atuação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(3)",
+            "text": "Sobre"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(4)",
+            "text": "Atendimento"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(5)",
+            "text": "Dúvidas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(6) > span:nth-of-type(2)",
+            "text": "WhatsApp (48) 98809-4141"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > a:nth-of-type(6) > span:nth-of-type(3)",
+            "text": "WhatsApp"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01 · Primeira Impressão · OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1:nth-of-type(1)",
+            "text": "Luiz Fernando Iladi Matias Advocacia — Orientação jurídica sólida, próxima e transparente."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Respeito"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "Resultados"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(3)",
+            "text": "Atendimento Humanizado"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Decisões jurídicas exigem informações corretas e acompanhamento em todas as etapas. Atuação em Forquilhinha/SC e região nas causas cíveis, trabalhistas, previdenciárias, extrajudiciais e imobiliárias."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > strong:nth-of-type(1)",
+            "text": "Áreas principais:"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Direito Civil · Trabalhista · Previdenciário · Divórcios e Inventários · Regularização de Imóveis"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Falar pelo WhatsApp (48) 98809-4141"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "→"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Ver soluções jurídicas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Atendimento direto com o advogado titular"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Forquilhinha/SC"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "02 · Identificação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Você está passando por alguma dessas situações?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Problemas jurídicos costumam gerar insegurança quando faltam explicações claras. Veja cenários comuns em que a análise técnica desde o início protege seus direitos e seu patrimônio."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Questões Trabalhistas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > h3:nth-of-type(1)",
+            "text": "Saiu do emprego e suspeita que valores ficaram para trás?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Verbas rescisórias, horas extras não pagas, trabalho sem registro em carteira, adicional de insalubridade ou demissão sem justa causa mal calculada."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Previdenciário · INSS"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > h3:nth-of-type(1)",
+            "text": "Teve aposentadoria ou auxílio negado pelo INSS?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Indeferimentos injustos, dúvidas sobre tempo de contribuição rural ou urbano, pensão por morte ou necessidade de revisão do benefício concedido."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Família · Divórcio"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > h3:nth-of-type(1)",
+            "text": "Precisa formalizar um divórcio com segurança e calma?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > p:nth-of-type(1)",
+            "text": "Dúvidas sobre partilha de bens, pensão alimentícia, guarda ou possibilidade de fazer o divórcio consensual de forma rápida em cartório."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "Sucessões · Inventário"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(4) > h3:nth-of-type(1)",
+            "text": "Bens de família aguardando inventário para poder transferir?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": "Imóveis ou contas bloqueadas após falecimento que exigem inventário extrajudicial em cartório ou judicial para regularizar a herança."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "Imobiliário"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(5) > h3:nth-of-type(1)",
+            "text": "Comprou um imóvel apenas com contrato particular, sem escritura?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(5) > p:nth-of-type(1)",
+            "text": "Risco patrimonial por falta de matrícula definitiva, necessidade de usucapião, averbação ou regularização documental junto ao cartório de imóveis."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(6) > span:nth-of-type(1)",
+            "text": "Cível & Contratos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(6) > h3:nth-of-type(1)",
+            "text": "Prejuízo por contrato descumprido ou problema de consumo?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(6) > p:nth-of-type(1)",
+            "text": "Cobranças indevidas, quebra de acordo comercial, responsabilidade civil ou necessidade de revisar cláusulas antes de assumir um compromisso."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Compromisso Jurídico · OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > blockquote:nth-of-type(1)",
+            "text": "“Decisões jurídicas exigem informações corretas — acompanhamento em todas as etapas do processo.”"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Solicitar orientação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "→"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03 · Soluções Jurídicas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Áreas de atuação e alternativas claras para o seu caso"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Cada demanda recebe avaliação individual para identificar se a melhor resposta está na solução extrajudicial amigável ou na medida judicial adequada."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > figure:nth-of-type(1) > figcaption:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Advocacia Cível, Trabalhista e Extrajudicial"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > figure:nth-of-type(1) > figcaption:nth-of-type(1)",
+            "text": "Atendimento técnico, moderno e transparente para resolver conflitos ou estruturar decisões patrimoniais com segurança."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > h3:nth-of-type(1)",
+            "text": "Direito Civil, Contratos e Consumidor"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Atuação em conflitos contratuais, indenizações, relações de consumo, cobranças e tutela de obrigações com segurança documental."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Elaboração, revisão e rescisão de contratos civis e comerciais"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Ações de responsabilidade civil e reparação de danos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Defesa em demandas do consumidor e disputas patrimoniais"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "02"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > h3:nth-of-type(1)",
+            "text": "Direito Trabalhista"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Orientação técnica para garantir o cumprimento integral dos direitos trabalhistas e acordos transparentes."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Conferência de verbas rescisórias, FGTS e horas extras"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Reconhecimento de vínculo e adicionais devidos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Acompanhamento completo em audiências e negociações"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > h3:nth-of-type(1)",
+            "text": "Direito Previdenciário"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > p:nth-of-type(1)",
+            "text": "Análise de histórico contributivo e planejamento ou recurso para obtenção de benefícios junto ao INSS e na via judicial."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Aposentadorias por idade, tempo ou atividade especial"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Benefícios por incapacidade, pensão por morte e BPC/LOAS"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Recursos administrativos e ações contra indeferimentos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "04"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > h3:nth-of-type(1)",
+            "text": "Extrajudicial: Divórcios e Inventários"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": "Soluções consensuais e céleres em cartório sempre que possível, ou condução judicial respeitosa para proteger a família."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Divórcio consensual em cartório ou judicial com partilha"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Inventário e partilha extrajudicial ou judicial de bens"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Mediação jurídica para redução de desgaste familiar"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "05"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > h3:nth-of-type(1)",
+            "text": "Regularização de Imóveis & Direito Público / Eleitoral"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > p:nth-of-type(1)",
+            "text": "Segurança jurídica definitiva para propriedades urbanas e rurais, somada à experiência comprovada em Direito Público e Eleitoral."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(1)",
+            "text": "Usucapião extrajudicial e judicial, retificação de área e escrituras públicas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(2)",
+            "text": "Regularização de matrículas e análise de risco na compra e venda imobiliária"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(3)",
+            "text": "Atuação contenciosa registrada em demandas de Direito Público (TJSC) e Direito Eleitoral (TRE-SC)"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "04 · Credibilidade"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Conheça Luiz Fernando Iladi Matias"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > figure:nth-of-type(1) > figcaption:nth-of-type(1)",
+            "text": "Dr. Luiz Fernando Iladi Matias — Advogado titular (OAB/SC 57.323) com atuação em Forquilhinha e Sul de Santa Catarina."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Registro Oficial OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Formação jurídica pela UNESC (2014–2019), com pesquisa acadêmica dedicada à jurisprudência do STF."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(1) > h3:nth-of-type(1)",
+            "text": "Formação Acadêmica na UNESC (2014–2019)"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Graduado em Direito pela Universidade do Extremo Sul Catarinense (UNESC), com Trabalho de Conclusão de Curso (2018) sobre o reconhecimento do Princípio da Insignificância pelo Supremo Tribunal Federal (HC nº 155.920/MG), aprofundando estudos contínuos em Direito Público."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(2) > h3:nth-of-type(1)",
+            "text": "Atuação Contenciosa no TJSC e Justiça Eleitoral (TRE-SC)"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Experiência prática comprovada em registros oficiais do Poder Judiciário catarinense, incluindo agravo de instrumento na área comercial e apelação de Direito Público no Tribunal de Justiça de Santa Catarina (TJSC), bem como atuação recursal perante o TRE-SC."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(3) > h3:nth-of-type(1)",
+            "text": "Vivência Institucional na Assembleia Legislativa (ALESC)"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(3) > p:nth-of-type(1)",
+            "text": "Atuação vinculada à Assembleia Legislativa de Santa Catarina desde 2019 (Secretário Parlamentar em atividade externa com referência a Forquilhinha/SC e passagem pelos gabinetes parlamentares em 2022 e 2026), trazendo domínio direto do funcionamento legislativo e administrativo público para a defesa de seus clientes."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(4) > h3:nth-of-type(1)",
+            "text": "Compromisso com Atendimento Próximo em Forquilhinha/SC"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": "Atuação pautada nos pilares de"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(4) > p:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Respeito, Resultados e Atendimento Humanizado"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": ": você dialoga diretamente com o advogado responsável e permanece informado em cada etapa do procedimento."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "05 · Segurança no Atendimento"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Como funciona o atendimento, do primeiro contato à orientação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Ao contratar nossos serviços, você tem a certeza de acompanhamento próximo e linguagem acessível em todas as etapas do processo."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "1"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > h3:nth-of-type(1)",
+            "text": "Primeiro Contato"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Você relata sua dúvida ou situação pelo WhatsApp (48) 98809-4141 ou pelo formulário abaixo, com sigilo desde a primeira mensagem."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "2"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > h3:nth-of-type(1)",
+            "text": "Triagem & Documentos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Indicamos exatamente quais contratos, comprovantes, certidões ou extratos são necessários para fundamentar a análise com precisão."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "3"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > h3:nth-of-type(1)",
+            "text": "Estratégia & Alternativas"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(3) > p:nth-of-type(1)",
+            "text": "Apresentamos de maneira franca as alternativas disponíveis — via amigável, cartório extrajudicial ou ação judicial — antes de qualquer passo."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "4"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > h3:nth-of-type(1)",
+            "text": "Acompanhamento Integral"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(4) > p:nth-of-type(1)",
+            "text": "Condução técnica contínua até a conclusão, mantendo você atualizado sobre prazos, audiências e decisões do procedimento."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "06 · Esclarecimento"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Dúvidas frequentes"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Respostas diretas para as perguntas que mais surgem antes do primeiro atendimento jurídico."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(1) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Como funciona o atendimento para avaliar o meu caso?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(1) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Basta enviar uma mensagem pelo WhatsApp (48) 98809-4141 ou preencher o formulário de contato com um resumo da situação. O Dr. Luiz Fernando orienta sobre os documentos iniciais e analisa os caminhos jurídicos mais adequados ao seu caso."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(2) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "O atendimento é apenas em Forquilhinha/SC ou também online?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(2) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "A base profissional está em Forquilhinha e região Sul de Santa Catarina, mas processos eletrônicos no TJSC, Justiça do Trabalho, INSS e cartórios permitem atendimento ágil presencial mediante agendamento ou totalmente digital por WhatsApp, chamada de vídeo e e-mail."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(3) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Divórcio ou inventário sempre precisam ir para a Justiça?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(3) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "Não necessariamente. Quando há consenso entre as partes e são preenchidos os requisitos legais, divórcios e inventários podem ser realizados na via extrajudicial diretamente em cartório com acompanhamento de advogado, garantindo maior agilidade e menor desgaste."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(4) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Tenho um imóvel apenas com contrato particular (\"de gaveta\"). É possível regularizar?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(4) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "Sim, existem instrumentos como usucapião extrajudicial em cartório ou judicial, adjudicação compulsória e regularização registral, definidos após análise da matrícula, cadeia de contratos e tempo de posse."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(5) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Quais documentos devo separar antes da conversa inicial?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(5) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "Documento de identificação e eventuais contratos, cartas de indeferimento do INSS, contracheques, notificações ou prints de conversas relacionados ao problema. Caso não tenha tudo reunido ainda, orientamos exatamente o que solicitar."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(6) > summary:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "As informações enviadas têm sigilo profissional?"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(6) > summary:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "+"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > details:nth-of-type(6) > div:nth-of-type(1)",
+            "text": "Sim. Todo contato realizado com advogado regularmente inscrito na OAB (OAB/SC 57.323) é protegido pelo sigilo profissional previsto no Estatuto da Advocacia e no Código de Ética e Disciplina da OAB."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "07 · Contato Direto"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+            "text": "Solicite orientação jurídica com clareza e atendimento humanizado"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Escolha o canal mais prático para conversar diretamente com o Dr. Luiz Fernando Iladi Matias (OAB/SC 57.323): atendimento imediato via WhatsApp ou envio de resumo pelo formulário."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Dr. Luiz Fernando Iladi Matias"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Advogado · OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Atuação em Forquilhinha/SC e região em causas Cíveis, Trabalhistas, Previdenciárias, Divórcios, Inventários e Regularização de Imóveis."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "WhatsApp / Telefone"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+            "text": "(48) 98809-4141"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "E-mail Profissional"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "text": "luiz.fermatias@hotmail.com"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Atuação Regional"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "Forquilhinha / SC e atendimentos digitais"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Iniciar Conversa no WhatsApp"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > a:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "→"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > label:nth-of-type(1)",
+            "text": "Nome completo *"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > label:nth-of-type(1)",
+            "text": "Telefone / WhatsApp *"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > label:nth-of-type(1)",
+            "text": "E-mail *"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > label:nth-of-type(1)",
+            "text": "Área / Assunto"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(1)",
+            "text": "Direito Civil / Contratos"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(2)",
+            "text": "Direito Trabalhista"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(3)",
+            "text": "Direito Previdenciário / INSS"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(4)",
+            "text": "Divórcio / Inventário Extrajudicial"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(5)",
+            "text": "Regularização de Imóveis"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > select:nth-of-type(1) > option:nth-of-type(6)",
+            "text": "Outro assunto jurídico"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(3) > label:nth-of-type(1)",
+            "text": "Resumo breve da situação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(5) > button:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Enviar e continuar no WhatsApp"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(5) > button:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "→"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > form:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "Atendimento protegido por sigilo profissional OAB/SC 57.323."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Luiz Fernando Iladi Matias Advocacia"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "OAB/SC 57.323"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Respeito. Resultados. Atendimento Humanizado. Atuação jurídica em Forquilhinha/SC e região."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h4:nth-of-type(1)",
+            "text": "Seções"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+            "text": "Situações do dia a dia"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(2)",
+            "text": "Áreas de atuação"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(3)",
+            "text": "Conheça o advogado"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(4)",
+            "text": "Como funciona"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(5)",
+            "text": "Dúvidas frequentes"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > h4:nth-of-type(1)",
+            "text": "Canais Oficiais"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+            "text": "(48) 98809-4141"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(2)",
+            "text": "luiz.fermatias@hotmail.com"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Forquilhinha — Santa Catarina"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "© 2026 Luiz Fernando Iladi Matias Advocacia · OAB/SC 57.323. Todos os direitos reservados."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "Conteúdo informativo em conformidade com a ética da OAB."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Falar no WhatsApp"
+          }
+        ],
+        "images": [
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > figure:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg",
+            "alt": "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323",
+            "caption": "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323Forquilhinha/SC"
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+            "alt": "Fundamentação jurídica criteriosa e acompanhamento em todas as etapas",
+            "caption": null
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > figure:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+            "alt": "Estratégia jurídica moderna para decisões seguras",
+            "caption": "Advocacia Cível, Trabalhista e ExtrajudicialAtendimento técnico, moderno e transparente para resolver conflitos ou estruturar decisões patrimoniais com segurança."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > figure:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/09-retrato-sorriso-mesa.jpg",
+            "alt": "Dr. Luiz Fernando Iladi Matias em seu escritório",
+            "caption": "Dr. Luiz Fernando Iladi Matias — Advogado titular (OAB/SC 57.323) com atuação em Forquilhinha e Sul de Santa Catarina."
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/08-retrato-formal-mesa.jpg",
+            "alt": "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+            "caption": null
+          },
+          {
+            "selector": "html:nth-of-type(0) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > aside:nth-of-type(1) > div:nth-of-type(1) > img:nth-of-type(1)",
+            "src": "/assets/clients/luiz-fernando-matias/10-retrato-close-acolhedor.jpg",
+            "alt": "Luiz Fernando Iladi Matias — Advogado OAB/SC 57.323",
+            "caption": null
+          }
+        ]
+      },
+      "screenshots": [
+        {
+          "path": "leads/luiz-fernando-matias/redesign/screenshots/home-mobile.png",
+          "sha256": "05b16957cbf776bb6bdd90e35896ae6c931d4677bedd069d470ac7e87117a881",
+          "fullPage": false,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "path": "leads/luiz-fernando-matias/redesign/screenshots/home-mobile-full.png",
+          "sha256": "f318563d5ea4b83e9a5f93b011a28e82f0441cb7d9386f7a3f4e69512681ae5f",
+          "fullPage": true,
+          "width": 390,
+          "height": 13762
+        }
+      ]
+    }
+  ],
+  "runtimeErrors": []
+}

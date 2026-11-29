@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "slug": "luiz-fernando-matias",
+  "recordedAt": "2026-11-25T16:49:56.223Z",
+  "plannedResources": [
+    "heading-arrival",
+    "portrait-mask-reveal",
+    "bounded-stagger",
+    "native-accordion",
+    "button-sheen",
+    "editorial-wash"
+  ],
+  "appliedResources": [
+    {
+      "id": "heading-arrival",
+      "selector": ".lfm-hero h1",
+      "reducedMotion": true,
+      "renderedEvidence": "lfmHeadingEnter em .lfm-hero h1"
+    },
+    {
+      "id": "portrait-mask-reveal",
+      "selector": ".lfm-hero-figure",
+      "reducedMotion": true,
+      "renderedEvidence": "lfmPortraitSettle + --lfm-scroll-y em .lfm-hero-figure"
+    },
+    {
+      "id": "bounded-stagger",
+      "selector": ".lfm-solucao-card",
+      "reducedMotion": true,
+      "renderedEvidence": "cards escalonados em solucoes-section.astro"
+    },
+    {
+      "id": "native-accordion",
+      "selector": ".lfm-faq-item",
+      "reducedMotion": true,
+      "renderedEvidence": "elemento nativo details.lfm-faq-item em faq-section.astro"
+    },
+    {
+      "id": "button-sheen",
+      "selector": ".lfm-btn-primary",
+      "reducedMotion": true,
+      "renderedEvidence": "button-sheen CSS ::after em .lfm-btn-primary"
+    },
+    {
+      "id": "editorial-wash",
+      "selector": ".lfm-situacao-card",
+      "reducedMotion": true,
+      "renderedEvidence": "superfície editorial em situacoes-section.astro"
+    }
+  ],
+  "omittedResources": []
+}

@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 4,
+  "slug": "luiz-fernando-matias",
+  "status": "READY_FOR_BUILDER",
+  "artDirection": "leads/luiz-fernando-matias/referencias/art-direction.json",
+  "facts": [
+    {
+      "id": "company-name",
+      "kind": "name",
+      "entityId": "sede-principal",
+      "value": "Luiz Fernando Iladi Matias Advocacia",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+          "quote": "Luiz Fernando Iladi Matias Advocacia"
+        }
+      ]
+    },
+    {
+      "id": "lawyer-name",
+      "kind": "founders",
+      "entityId": "sede-principal",
+      "value": "Luiz Fernando Iladi Matias",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > h1:nth-of-type(1)",
+          "quote": "Luiz Fernando Iladi Matias"
+        }
+      ]
+    },
+    {
+      "id": "oab-number",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "OAB/SC 57.323",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-oab\"]",
+          "quote": "Advogado | OAB/SC 57.323"
+        }
+      ]
+    },
+    {
+      "id": "brand-pillars",
+      "kind": "positioning",
+      "entityId": "sede-principal",
+      "value": "Respeito. Resultados. Humanizado",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "quote": "Respeito. Resultados. Humanizado"
+        }
+      ]
+    },
+    {
+      "id": "practice-areas",
+      "kind": "service",
+      "entityId": "sede-principal",
+      "value": "Direito Civil, Trabalhista, Previdenciário, divórcios, inventários e regularização de imóveis",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-servicos\"]",
+          "quote": "Oferece serviços nas áreas de Direito Civil, Trabalhista, Previdenciário, divórcios, inventários e regularização de imóveis."
+        },
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Decisões jurídicas podem ser difíceis e complicadas, por isso é importante ter uma abordagem fundamentada em informações corretas."
+        }
+      ]
+    },
+    {
+      "id": "client-commitment",
+      "kind": "positioning",
+      "entityId": "sede-principal",
+      "value": "Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "Ao contratar nossos serviços, você pode ter a certeza de que estaremos à sua disposição em todas as etapas do processo."
+        }
+      ]
+    },
+    {
+      "id": "phone-main",
+      "kind": "phone",
+      "entityId": "sede-principal",
+      "value": "(48) 98809-4141",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-contato\"]",
+          "quote": "Telefone profissional (48) 98809-4141 e e-mail luiz.fermatias@hotmail.com."
+        },
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > p:nth-of-type(1)",
+          "quote": "48 98809-4141"
+        }
+      ]
+    },
+    {
+      "id": "email-main",
+      "kind": "email",
+      "entityId": "sede-principal",
+      "value": "luiz.fermatias@hotmail.com",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-1",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(1)",
+          "quote": "luiz.fermatias@hotmail.com"
+        }
+      ]
+    },
+    {
+      "id": "city-base",
+      "kind": "city",
+      "entityId": "sede-principal",
+      "value": "Forquilhinha",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-cidade\"]",
+          "quote": "Forquilhinha"
+        }
+      ]
+    },
+    {
+      "id": "state-base",
+      "kind": "state",
+      "entityId": "sede-principal",
+      "value": "SC",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-uf\"]",
+          "quote": "SC"
+        }
+      ]
+    },
+    {
+      "id": "education-unesc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "Vínculo acadêmico com a Universidade do Extremo Sul Catarinense (UNESC), entre 2014 e 2019, e localização profissional em Forquilhinha, Santa Catarina.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-unesc\"]",
+          "quote": "Vínculo acadêmico com a Universidade do Extremo Sul Catarinense (UNESC), entre 2014 e 2019, e localização profissional em Forquilhinha, Santa Catarina."
+        }
+      ]
+    },
+    {
+      "id": "academic-tcc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "Trabalho de conclusão de curso realizado em 2018, sob orientação do professor Frederico Ribeiro de Freitas Mendes, com o tema: O reconhecimento do Princípio da Insignificância pelo Supremo Tribunal Federal: análise do Habeas Corpus nº 155.920 de Minas Gerais.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-tcc\"]",
+          "quote": "Trabalho de conclusão de curso realizado em 2018, sob orientação do professor Frederico Ribeiro de Freitas Mendes, com o tema: O reconhecimento do Princípio da Insignificância pelo Supremo Tribunal Federal: análise do Habeas Corpus nº 155.920 de Minas Gerais."
+        }
+      ]
+    },
+    {
+      "id": "judicial-tjsc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "No Tribunal de Justiça de Santa Catarina, atuação registrada em agravo de instrumento na área comercial (outubro de 2024) e em apelação de Direito Público (abril de 2025).",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-tjsc\"]",
+          "quote": "No Tribunal de Justiça de Santa Catarina, atuação registrada em agravo de instrumento na área comercial (outubro de 2024) e em apelação de Direito Público (abril de 2025)."
+        }
+      ]
+    },
+    {
+      "id": "judicial-tresc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "Na Justiça Eleitoral (TRE-SC), atuação em processos de 2024 e recurso relacionado às eleições municipais publicado em outubro de 2026.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-tresc\"]",
+          "quote": "Na Justiça Eleitoral (TRE-SC), atuação em processos de 2024 e recurso relacionado às eleições municipais publicado em outubro de 2026."
+        }
+      ]
+    },
+    {
+      "id": "institutional-alesc",
+      "kind": "identity",
+      "entityId": "sede-principal",
+      "value": "Registros oficiais da Assembleia Legislativa de Santa Catarina (ALESC): nomeação como Secretário Parlamentar em 2019, registro em 2022 e nomeação em janeiro de 2026 no gabinete do deputado Tiago Zilli.",
+      "status": "verified",
+      "evidence": [
+        {
+          "pageId": "page-3",
+          "selector": "[id=\"dossie-alesc\"]",
+          "quote": "Registros oficiais da Assembleia Legislativa de Santa Catarina (ALESC): nomeação como Secretário Parlamentar em 2019, registro em 2022 e nomeação em janeiro de 2026 no gabinete do deputado Tiago Zilli."
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "hero": {
+    "desktop": "Abertura executiva assimétrica em papel alabastro (#faf8f6): à esquerda monograma + OAB/SC 57.323, título Playfair Display, pilares Respeito. Resultados. Humanizado e dois CTAs (WhatsApp prioritário + conhecer atuação); à direita retrato em pé no escritório com parallax vertical contido e placa flutuante com cidade-base Forquilhinha/SC.",
+    "mobile": "Topo limpo sem banner Wix, cabeçalho compacto com logo e botão WhatsApp, manchete legível em alto contraste e retrato do advogado bem enquadrado acima da dobra.",
+    "assetPath": "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg"
+  },
+  "compositionTarget": {
+    "hero": {
+      "type": "editorial-asymmetric-parallax",
+      "imageRole": "dominant",
+      "avoid": [
+        "centered-hero-gradient",
+        "stock-photo-gavel"
+      ]
+    },
+    "situacoes": {
+      "type": "relatable-questions-grid",
+      "avoid": [
+        "generic-icon-soup"
+      ]
+    },
+    "solucoes": {
+      "type": "numbered-practice-cards",
+      "avoid": [
+        "dense-wall-of-text"
+      ]
+    },
+    "credibilidade": {
+      "type": "navy-anchor-biography-portraits",
+      "avoid": [
+        "text-baked-images"
+      ]
+    },
+    "atendimento": {
+      "type": "4-step-clarity-timeline",
+      "avoid": [
+        "opaque-process"
+      ]
+    },
+    "faq": {
+      "type": "native-details-accordion",
+      "avoid": [
+        "hidden-static-faq"
+      ]
+    },
+    "contato": {
+      "type": "split-whatsapp-and-form",
+      "avoid": [
+        "wix-banner-footer"
+      ]
+    }
+  },
+  "motionDirection": {
+    "personality": "composed-architectural-parallax",
+    "intensity": 3,
+    "motionBudget": 6,
+    "reducedMotionRequired": true,
+    "signatureMoment": "hero-portrait-parallax-frame"
+  },
+  "interactionPlan": null,
+  "polishRequirements": null,
+  "selectedUIEnhancements": [
+    {
+      "id": "heading-arrival",
+      "score": 28.5,
+      "reason": "Entrada editorial sutil dos títulos serifados sem fragmentar palavras em spans separados.",
+      "targetSection": "hero",
+      "fitReason": "Dá presença imediata ao nome Luiz Fernando Iladi Matias preservando LCP.",
+      "contraindications": "Nunca usar múltiplos spans colados sem espaço.",
+      "intensity": 1
+    },
+    {
+      "id": "portrait-mask-reveal",
+      "score": 29,
+      "reason": "Assinatura visual de revelação controlada do retrato oficial no Hero aliada ao parallax vertical.",
+      "targetSection": "hero",
+      "fitReason": "Conecta a moldura arquitetônica à foto em pé real no escritório.",
+      "contraindications": "Aplicar somente uma vez como Signature Moment da primeira dobra.",
+      "intensity": 2
+    },
+    {
+      "id": "bounded-stagger",
+      "score": 26.8,
+      "reason": "Escalonamento curto e contido (50ms entre itens) nos cards de Situações e Soluções Jurídicas.",
+      "targetSection": "solucoes",
+      "fitReason": "Cria ritmo fluido de leitura sem atrasar acesso ao conteúdo (Visible-by-Default).",
+      "contraindications": "Manter visível imediatamente se JS falhar ou com reduced-motion.",
+      "intensity": 1
+    },
+    {
+      "id": "native-accordion",
+      "score": 29.2,
+      "reason": "Acordeão nativo (<details>/<summary>) para a seção 06 — Dúvidas Frequentes.",
+      "targetSection": "faq",
+      "fitReason": "Acessibilidade nativa por teclado e resposta visual suave sem dependências externas.",
+      "contraindications": "Zero altura fixa que corte respostas longas.",
+      "intensity": 1
+    },
+    {
+      "id": "button-sheen",
+      "score": 25.4,
+      "reason": "Brilho sutil sub-250ms nos botões primários de WhatsApp e envio do formulário.",
+      "targetSection": "contato",
+      "fitReason": "Eleva a qualidade tátil das chamadas de contato sem efeito neon.",
+      "contraindications": "Evitar animação contínua em loop.",
+      "intensity": 1
+    },
+    {
+      "id": "editorial-wash",
+      "score": 27,
+      "reason": "Tratamento tonal suave de fundo alabastro separando Situações de Soluções Jurídicas.",
+      "targetSection": "situacoes",
+      "fitReason": "Mantém leitura serena e contraste WCAG AA.",
+      "contraindications": "Preservar contraste mínimo de texto.",
+      "intensity": 0
+    }
+  ],
+  "fiveDials": {
+    "visualVariance": {
+      "value": 5,
+      "rationale": "Arquitetura autoral de 7 capítulos que foge de templates genéricos Wix ao alternar papel alabastro claro, ancora biográfica em azul-marinho profundo e acentos em bordô oficial.",
+      "evidence": "Contraste com o site Wix antigo que usava blocos genéricos rosados/bordôs cortados.",
+      "consequences": "Grid assimétrico 12 colunas no Hero, cards numerados 01–07 e bloco biográfico contrastado em azul-marinho."
+    },
+    "motionIntensity": {
+      "value": 5,
+      "rationale": "O cliente solicitou explicitamente animações e parallax onde aceitável para tornar o site apresentável e moderno sem perder sobriedade jurídica.",
+      "evidence": "Instrução explícita do cliente (\"com animações e parallax onde for aceitável\") + referência parallax-clean.",
+      "consequences": "Parallax sutil por GPU (translate3d em scroll listener passivo/rAF) no retrato do Hero, reveal escalonado limitado na entrada das seções, acordeão FAQ fluido e sheen discreto no botão principal, tudo com fallback prefers-reduced-motion."
+    },
+    "informationDensity": {
+      "value": 7,
+      "rationale": "Reúne 5 áreas jurídicas, 6 dores/situações concretas, trajetória verificável (UNESC, TCC STF, TJSC, TRE-SC, ALESC), 4 etapas de atendimento, FAQ e formulário.",
+      "evidence": "7 etapas estruturadas solicitadas + 15 fatos verificados entre site oficial e dossiê.",
+      "consequences": "Tipografia clara em blocos escaneáveis, listas numeradas e FAQ retrátil (<details>) mantendo respiro visual."
+    },
+    "assetDependence": {
+      "value": 8,
+      "rationale": "Os 4 retratos reais em alta definição (1024px) são o coração da confiança pessoal do advogado titular frente às fotos falsas/cortadas do Wix.",
+      "evidence": [
+        "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg",
+        "/assets/clients/luiz-fernando-matias/09-retrato-sorriso-mesa.jpg"
+      ],
+      "consequences": "Enquadramento hero focado no retrato em pé no escritório e retrato à mesa na seção de Credibilidade, zero fotos stock genéricas."
+    },
+    "brandFidelity": {
+      "value": 9,
+      "rationale": "Preserva o bordô exato (#8e2124) do monograma original, a inscrição OAB/SC 57.323, o slogan oficial e todos os canais verificados sem inventar dados.",
+      "evidence": [
+        "Logotipo oficial 07-Screenshot (42.062px #8e2124)",
+        "OAB/SC 57.323 e telefone (48) 98809-4141"
+      ],
+      "consequences": "Monograma vetorial fiel da balança dupla presente no cabeçalho, assinaturas visuais e rodapé."
+    }
+  },
+  "aestheticDirection": {
+    "archetype": "restrained-editorial",
+    "name": "restrained-editorial",
+    "concept": "Advocacia Pessoal de Alta Estatura: Sobriedade Editorial & Humanização Visível",
+    "rationale": "Traduz a atuação individual próxima de Luiz Fernando Iladi Matias (OAB/SC 57.323) combinando o peso institucional do bordô oficial + azul-marinho com retratos reais acolhedores e micro-movimento arquitetônico.",
+    "designSystemFit": "Combina proporção parallax-clean com bordas de contenção de architecture-studio.aura.build e refinamento fotográfico Playfair Display de aris-photograph.aura.build."
+  },
+  "visualSignature": {
+    "concept": "Moldura dupla arquitetônica com filete bordô (#8e2124) e monograma da balança dupla do escritório",
+    "origin": "Símbolo original da balança em dupla haste sobre o nome Luiz Fernando Iladi Matias (OAB/SC 57.323)",
+    "heroExecution": "Brasão vetorial da balança dupla acompanhado de moldura arquitetônica assimétrica em bordô e marinho ao redor do retrato com parallax suave",
+    "reappearances": [
+      "Marcadores de capítulo (02 a 07) com filete horizontal bordô de precisão e numeração editorial",
+      "Moldura vertical dupla com borda esquerda bordô nos cards de atuação jurídica e biografia institucional",
+      "Linha estrutural dupla com monograma da balança no bloco de encerramento do Contato e Rodapé"
+    ],
+    "staticFallback": "Molduras de 1px e filete vertical bordô de 3px puramente em CSS estático, sempre visíveis sem JavaScript e com prefers-reduced-motion ativo."
+  },
+  "antiPatterns": [
+    {
+      "pattern": "centered-hero-gradient",
+      "decision": "avoid",
+      "rationale": "Hero genérico centralizado substituído por split assimétrico editorial com retrato real e parallax."
+    },
+    {
+      "pattern": "stock-photo-gavel",
+      "decision": "avoid",
+      "rationale": "Proibidas fotos de banco de martelos ou reuniões falsas presentes no Wix antigo; usar exclusivamente os 4 retratos reais."
+    },
+    {
+      "pattern": "text-baked-images",
+      "decision": "avoid",
+      "rationale": "Elimina o banner Wix antigo que embutia texto em JPG e sofria cortes nas bordas."
+    }
+  ],
+  "assetStrategy": {
+    "availableAudit": [
+      "4 retratos autênticos em estúdio (1024px) enviados pelo cliente e auditados em asset-review.json",
+      "2 fotografias editoriais Unsplash inspecionadas sem pessoas (12-unsplash-biblioteca-juridica.jpg e 13-unsplash-arquitetura-corporativa.jpg) para intermezzo parallax e composição moderna",
+      "Identidade cromática e monograma dupla-balança extraídos do brasão original 07-Screenshot",
+      "Fotos genéricas do Wix (03, 04, 06) descartadas conscientemente do redesign"
+    ],
+    "fallbackPlan": "Caso imagens não carreguem, manter estrutura tipográfica Playfair Display com monograma SVG da balança e molduras bordô/marinho integradas."
+  },
+  "implementationRules": null,
+  "assets": [
+    {
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "category": "logo",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Logotipo horizontal em fundo branco com monograma de balança em bordô e nome Luiz Fernando Iladi Matias OAB/SC 57.323 (baixa resolução 64x40 no site original).",
+      "observableDetails": [
+        "Dimensões reduzidas 64x40px no cabeçalho original",
+        "Monograma estilizado em forma de balança/duplo M em bordô sobre fundo branco"
+      ],
+      "allowedCaptions": [
+        "Logotipo Luiz Fernando Iladi Matias Advocacia"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/02-Instagram.png",
+      "sha256": "a787e2756ff1f50f457193dcd08f3fa5229f9266ae50c9b529cbf62e7d9e3650",
+      "category": "icon",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Ícone monocromático de mídia social (Instagram) usado no cabeçalho superior.",
+      "observableDetails": [
+        "Ícone pequeno 20x20px em fundo transparente",
+        "Traço linear preto do ícone Instagram"
+      ],
+      "allowedCaptions": [
+        "Instagram"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/03-08ab05_766fb57a9a774d578f39ad2152d750d9_mv2.jpg",
+      "sha256": "2df7b0f9d8111ac26d19cbd31dfc6f4b814687b13c32bc0e5c4a516f0555141d",
+      "category": "decoration",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Imagem genérica de terno escuro segurando livro jurídico aberto sobre prateleira no site Wix antigo (não utilizar na nova versão por haver fotos reais).",
+      "observableDetails": [
+        "Imagem 633x900px sem rosto identificável",
+        "Livro aberto segurado por pessoa em terno escuro"
+      ],
+      "allowedCaptions": [
+        "Imagem ilustrativa original do site Wix"
+      ],
+      "provenance": "stock"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/04-95d9be60e88844eaa92ed30f871d5bae.jpg",
+      "sha256": "c32886798797f35e96380de2d6e9a8baef6f0c391ad071d5d53a8d49e764dcb0",
+      "category": "decoration",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Foto de banco de imagens com silhuetas em reunião corporativa e tablet com gráficos financeiros (genérica; substituída pelos retratos reais).",
+      "observableDetails": [
+        "Foto de banco 543x800px com silhuetas contra janela",
+        "Tablet com gráficos em primeiro plano"
+      ],
+      "allowedCaptions": [
+        "Imagem genérica de reunião corporativa"
+      ],
+      "provenance": "stock"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/05-Instagram.png",
+      "sha256": "369ca3880146816a362e821481befcae078be4546c5f71df224f587942a26428",
+      "category": "icon",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Ícone de Instagram usado na área de contato e rodapé do site original.",
+      "observableDetails": [
+        "Ícone 26x26px em preto",
+        "Representa link social Instagram"
+      ],
+      "allowedCaptions": [
+        "Instagram"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/06-08ab05_44e8084468344fe7bd421dfabe194cf1_mv2.jpg",
+      "sha256": "e0e1349c1d483c6e016eea234c9dc14ab565253f525bc897d215632832f3d477",
+      "category": "decoration",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Arte vertical antiga com texto embutido em fundo bordô e recorte antigo do advogado (não reutilizar por texto cortado e baixa qualidade de recorte).",
+      "observableDetails": [
+        "Imagem 633x1120px com texto embutido e monograma",
+        "Retrato recortado com gravata azul na parte inferior"
+      ],
+      "allowedCaptions": [
+        "Banner antigo do site Wix"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "category": "logo",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Identidade visual oficial em fundo bordô sólido com monograma da balança em branco e inscrição Luiz Fernando Iladi Matias OAB/SC 57.323.",
+      "observableDetails": [
+        "Dimensões 220x220px em fundo bordô uniforme",
+        "Monograma estilizado branco da balança jurídica e tipografia serifada branca"
+      ],
+      "allowedCaptions": [
+        "Brasão e identidade visual Luiz Fernando Iladi Matias — OAB/SC 57.323"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/08-retrato-formal-mesa.jpg",
+      "sha256": "b500c9906faae94ae9ddfb2de5f1dced8e3226e2ccb56201505649d5edd393b2",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Retrato formal em primeiro plano de Luiz Fernando Iladi Matias sentado em poltrona executiva, terno azul-marinho, gravata listrada bordô e azul, óculos sem aro e estante jurídica ao fundo.",
+      "observableDetails": [
+        "Foto autêntica 1024x819px com iluminação natural lateral de persiana",
+        "Expressão sóbria e segura diante de estante de livros jurídicos"
+      ],
+      "allowedCaptions": [
+        "Dr. Luiz Fernando Iladi Matias — OAB/SC 57.323",
+        "Atuação jurídica técnica e criteriosa"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/09-retrato-sorriso-mesa.jpg",
+      "sha256": "23b46e25487321811d9771dbd1b05edc0afe138128d3d65b705748d89dd259a4",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Retrato acolhedor de Luiz Fernando Iladi Matias sentado à mesa de madeira do escritório com mãos apoiadas e expressão confiante e empática.",
+      "observableDetails": [
+        "Foto autêntica 1024x819px em plano médio à mesa de atendimento",
+        "Terno azul-marinho, gravata listrada em bordô e estante com diplomas e códigos ao fundo"
+      ],
+      "allowedCaptions": [
+        "Atendimento humanizado e transparente em todas as etapas",
+        "Dr. Luiz Fernando Iladi Matias em seu escritório"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/10-retrato-close-acolhedor.jpg",
+      "sha256": "fc9082bce18d14e6b84693820f4091823ff666df3b14252a0e130a373e2d8526",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Retrato em close com leve sorriso de Luiz Fernando Iladi Matias em poltrona executiva, terno azul-marinho e gravata listrada em bordô.",
+      "observableDetails": [
+        "Foto quadrada 1024x1024px nítida com foco no rosto",
+        "Fundo discreto de persiana e poltrona executiva em couro"
+      ],
+      "allowedCaptions": [
+        "Luiz Fernando Iladi Matias — Advogado OAB/SC 57.323"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg",
+      "sha256": "ccbf5349bbee60e3ba6ffa6cac36da19ddbcc988a5c450103f91b2a83a2d9007",
+      "category": "team",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Retrato executivo de Luiz Fernando Iladi Matias em pé com braços cruzados no escritório, janela ampla com vista urbana à esquerda e estante de códigos jurídicos à direita.",
+      "observableDetails": [
+        "Foto editorial 1024x824px em ambiente real de escritório de advocacia",
+        "Postura firme de autoridade profissional com terno azul-marinho e gravata listrada bordô"
+      ],
+      "allowedCaptions": [
+        "Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323",
+        "Soluções jurídicas estratégicas com rigor técnico e clareza"
+      ],
+      "provenance": "client-source"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/12-unsplash-biblioteca-juridica.jpg",
+      "sha256": "422188f6d5f7a90676cb9d046306d3deb06472eb93c5b1d813715af7f6e7be05",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Fotografia editorial de acervo clássico com estantes em madeira escura e bustos em mármore (Unsplash, sem pessoas).",
+      "observableDetails": [
+        "Foto de alta resolução 1600x1067px oriunda do Unsplash (photo-1505664194779)",
+        "Estantes altas de livros clássicos encadernados em couro em ambiente escuro editorial"
+      ],
+      "allowedCaptions": [
+        "Fundamentação jurídica criteriosa e acompanhamento em todas as etapas"
+      ],
+      "provenance": "stock"
+    },
+    {
+      "path": "/assets/clients/luiz-fernando-matias/13-unsplash-arquitetura-corporativa.jpg",
+      "sha256": "8734d09c65a26cb0ae5041a381163b9c17967505854b4d0e3c4bfb21bc507a31",
+      "category": "environment",
+      "method": "image-view",
+      "reviewedBy": "prospector-agent",
+      "reviewedAt": "2026-11-25T16:43:32.054Z",
+      "description": "Fotografia arquitetônica contemporânea de edifícios corporativos em ângulo ascendente com linhas geométricas em vidro e estrutura escura (Unsplash, sem pessoas).",
+      "observableDetails": [
+        "Foto de alta resolução 1600x1067px oriunda do Unsplash (photo-1486406146926)",
+        "Perspectiva ascendente geométrica com iluminação dourada quente na marquise e céu claro"
+      ],
+      "allowedCaptions": [
+        "Estratégia jurídica moderna para decisões seguras"
+      ],
+      "provenance": "stock"
+    }
+  ],
+  "palette": {
+    "primary": {
+      "value": "#8e2124",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/07-Screenshot_20220130-201813_Studio_2_.jpg",
+      "sha256": "a2f1d9d84f2cea9155770127adf3ba7661a412433905bede66c8a3830b0617ff",
+      "reason": "Bordô institucional oficial medido diretamente em 42.062 pixels do brasão/identidade Luiz Fernando Iladi Matias OAB/SC 57.323."
+    },
+    "secondary": {
+      "value": "#1e2c44",
+      "status": "inferred",
+      "source": "explicit-visual-inference",
+      "path": "/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg",
+      "sha256": "ccbf5349bbee60e3ba6ffa6cac36da19ddbcc988a5c450103f91b2a83a2d9007",
+      "reason": "Azul-marinho profundo extraído visualmente do terno executivo do advogado nos retratos de estúdio, formando contraste clássico com a gravata listrada em bordô."
+    },
+    "accent": {
+      "value": "#500010",
+      "status": "official",
+      "source": "logo",
+      "path": "/assets/clients/luiz-fernando-matias/01-Imagem_20do_20WhatsApp_20de_202025-08-13_20_C3_A0_s__2009_28_30_b0ec537b.jpg",
+      "sha256": "a823b77cbba7aade35369094ee82fdbebf85069ea6dd79275489df4f3e88b98f",
+      "reason": "Tom vinho profundo medido no logotipo horizontal do cabeçalho original para estados de hover e bordas de precisão."
+    },
+    "background": {
+      "value": "#faf8f6",
+      "status": "neutral",
+      "source": "editorial-neutral",
+      "reason": "Papel alabastro editorial quente para alta legibilidade e contraste superior em textos jurídicos extensos."
+    },
+    "text": {
+      "value": "#1b1918",
+      "status": "neutral",
+      "source": "editorial-neutral",
+      "reason": "Grafite profundo neutro garantindo contraste WCAG acima de 14:1 sobre o fundo claro."
+    }
+  },
+  "requiresIndependentVisualReview": true
+}

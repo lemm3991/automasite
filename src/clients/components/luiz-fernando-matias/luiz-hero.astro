@@ -1,0 +1,220 @@
+---
+import "./luiz-matias.css";
+const { content } = Astro.props;
+---
+
+<header class="lfm-header" id="lfm-site-header">
+  <div class="lfm-header-inner">
+    <a
+      href="#hero"
+      class="lfm-brand"
+      aria-label="Luiz Fernando Iladi Matias Advocacia — Início"
+    >
+      <span class="lfm-brand-mark" aria-hidden="true">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 32 32"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M8 22L13 8L18 22"
+            stroke="currentColor"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M14 22L19 8L24 22"
+            stroke="currentColor"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M6 23.5C9.5 25.5 22.5 25.5 26 23.5"
+            stroke="currentColor"
+            stroke-width="2.3"
+            stroke-linecap="round"
+          />
+        </svg>
+      </span>
+      <span class="lfm-brand-text">
+        <span class="lfm-brand-name">Luiz Fernando Iladi Matias</span>
+        <span class="lfm-brand-oab">ADVOCACIA · OAB/SC 57.323</span>
+      </span>
+    </a>
+
+    <nav class="lfm-nav" aria-label="Navegação principal">
+      <a href="#situacoes">Situações</a>
+      <a href="#solucoes">Atuação</a>
+      <a href="#credibilidade">Sobre</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+  </div>
+  <div class="lfm-scroll-progress" aria-hidden="true"></div>
+</header>
+
+<section id="hero" class="lfm-hero" data-visual-signature="hero">
+  <div class="lfm-hero-ambient-grid" aria-hidden="true"></div>
+
+  <div class="lfm-wrap lfm-hero-grid">
+    <div class="lfm-hero-copy">
+      <div
+        class="lfm-signature-bar"
+        aria-hidden="true"
+        style="display:none;"
+      ></div>
+      <h1>
+        <span class="lfm-hero-l">Orientação jurídica</span>
+        <span class="lfm-hero-l">sólida, próxima e</span>
+        <span class="lfm-hero-l">transparente.</span>
+      </h1>
+
+      <div class="lfm-pillars" aria-label="Pilares de atuação">
+        <span class="lfm-pillar-chip">Respeito</span>
+        <span class="lfm-pillar-chip">Resultados</span>
+        <span class="lfm-pillar-chip">Atendimento Humanizado</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="lfm-hero-visual">
+    <div class="lfm-hero-backdrop-frame" aria-hidden="true"></div>
+
+    <figure class="lfm-hero-figure">
+      <img
+        src="/assets/clients/luiz-fernando-matias/11-retrato-escritorio-em-pe.jpg"
+        alt="Luiz Fernando Iladi Matias Advocacia — OAB/SC 57.323"
+        width="1024"
+        height="824"
+        loading="eager"
+        fetchpriority="high"
+      />
+    </figure>
+  </div>
+
+  <div class="lfm-hero-float-badge" aria-hidden="true">
+    <div>
+      <strong>OAB/SC 57.323</strong>
+      <span>Atendimento direto com o advogado titular</span>
+    </div>
+  </div>
+</section>
+
+<div class="lfm-marquee-band" aria-label="Áreas principais de atuação">
+  <div class="lfm-marquee-track">
+    <div class="lfm-marquee-content">
+      <span>
+        Direito Civil • Direito Trabalhista • Direito Previdenciário • Divórcios e Inventário • Regularização de Imóveis •&nbsp;
+      </span>
+      <span>
+        Direito Civil • Direito Trabalhista • Direito Previdenciário • Divórcios e Inventário • Regularização de Imóveis •&nbsp;
+      </span>
+    </div>
+    <div class="lfm-marquee-content" aria-hidden="true">
+      <span>
+        Direito Civil • Direito Trabalhista • Direito Previdenciário • Divórcios e Inventário • Regularização de Imóveis •&nbsp;
+      </span>
+      <span>
+        Direito Civil • Direito Trabalhista • Direito Previdenciário • Divórcios e Inventário • Regularização de Imóveis •&nbsp;
+      </span>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (() => {
+    const reduced = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    const rootEl = document.documentElement;
+    const header = document.getElementById("lfm-site-header");
+
+    if (!reduced) {
+      let ticking = false;
+      const onScroll = () => {
+        const y = window.scrollY || 0;
+        const docH = Math.max(
+          document.documentElement.scrollHeight - window.innerHeight,
+          1,
+        );
+        rootEl.style.setProperty("--lfm-scroll-y", `${Math.min(y, 1000)}px`);
+        rootEl.style.setProperty("--lfm-scroll-ratio", (y / docH).toFixed(4));
+        if (header) header.classList.toggle("is-scrolled", y > 24);
+
+        // Parallax em bandas e imagens dinâmicas
+        document.querySelectorAll("[data-parallax-box]").forEach((box) => {
+          const rect = box.getBoundingClientRect();
+          const vh = window.innerHeight || 900;
+          if (rect.bottom > -120 && rect.top < vh + 120) {
+            const progress = (rect.top - vh / 2) / vh;
+            const speed = parseFloat(
+              box.getAttribute("data-parallax-speed") || "35",
+            );
+            const shift = Math.round(-progress * speed);
+            box.style.setProperty("--band-parallax", `${shift}px`);
+            box.style.setProperty(
+              "--arch-shift",
+              `${Math.round(progress * -20)}px`,
+            );
+            box.style.setProperty(
+              "--arch-scale",
+              (1.06 + Math.max(0, 0.08 - Math.abs(progress) * 0.06)).toFixed(3),
+            );
+            box.style.setProperty(
+              "--cred-photo-shift",
+              `${Math.round(progress * 22)}px`,
+            );
+          }
+        });
+        ticking = false;
+      };
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (!ticking) {
+            requestAnimationFrame(onScroll);
+            ticking = true;
+          }
+        },
+        { passive: true },
+      );
+      onScroll();
+    }
+
+    // Scroll-triggered entrance waves preservando Visible-by-Default
+    const animTargets = document.querySelectorAll(
+      ".lfm-animate-card, .lfm-cred-item, .lfm-steps-grid",
+    );
+    if (!reduced && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-in");
+              io.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+      animTargets.forEach((el, idx) => {
+        el.style.setProperty("--lfm-delay", `${(idx % 6) * 65}ms`);
+        io.observe(el);
+      });
+    }
+
+    // Spotlight sutil nos cards de situações
+    document.querySelectorAll(".lfm-situacao-card").forEach((card) => {
+      card.addEventListener("pointermove", (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${Math.round(e.clientX - r.left)}px`);
+        card.style.setProperty("--my", `${Math.round(e.clientY - r.top)}px`);
+      });
+    });
+  })();
+</script>
