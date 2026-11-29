@@ -440,6 +440,75 @@ const whatsappUrl =
         pointer-events: none;
       }
 
+      /* Sandwich Button (Desktop hidden, Mobile visible) */
+      .lfm-mobile-menu-btn {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 42px;
+        height: 42px;
+        padding: 8px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        z-index: 60;
+      }
+      .lfm-burger-line {
+        display: block;
+        width: 22px;
+        height: 1.5px;
+        background-color: #9E2923;
+        border-radius: 1px;
+        transition:
+          transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+          opacity 0.2s ease;
+      }
+      .lfm-mobile-menu-btn.is-open .lfm-burger-line:nth-child(1) {
+        transform: translateY(6.5px) rotate(45deg);
+      }
+      .lfm-mobile-menu-btn.is-open .lfm-burger-line:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+      }
+      .lfm-mobile-menu-btn.is-open .lfm-burger-line:nth-child(3) {
+        transform: translateY(-6.5px) rotate(-45deg);
+      }
+
+      /* Floating WhatsApp Button */
+      .lfm-floating-wa {
+        position: fixed;
+        right: 22px;
+        bottom: 22px;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: linear-gradient(45deg, #C93A1A 0%, #972724 100%);
+        color: #ffffff;
+        display: grid;
+        place-items: center;
+        box-shadow:
+          0 8px 24px rgba(151, 39, 36, 0.42),
+          0 2px 6px rgba(0, 0, 0, 0.12);
+        z-index: 999;
+        text-decoration: none;
+        transition:
+          transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .lfm-floating-wa:hover {
+        transform: translateY(-3px) scale(1.06);
+        box-shadow:
+          0 14px 30px rgba(151, 39, 36, 0.55),
+          0 4px 10px rgba(0, 0, 0, 0.18);
+      }
+      .lfm-floating-wa svg {
+        width: 32px;
+        height: 32px;
+        display: block;
+      }
+
       /* ==========================================================================
          01. HERO (.lfm-hero)
          ========================================================================== */
@@ -1517,6 +1586,63 @@ const whatsappUrl =
       }
 
       @media (max-width: 960px) {
+        .lfm-brand-text {
+          display: none !important;
+        }
+        .lfm-mobile-menu-btn {
+          display: flex;
+        }
+        .lfm-nav {
+          position: fixed;
+          top: 66px;
+          left: 0;
+          right: 0;
+          background: rgba(255, 255, 255, 0.98);
+          backdrop-filter: blur(16px);
+          border-bottom: 1px solid var(--hair-ink);
+          padding: 20px 24px 28px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 16px;
+          box-shadow: 0 16px 36px rgba(22, 21, 19, 0.1);
+          transform: translateY(-120%);
+          opacity: 0;
+          pointer-events: none;
+          visibility: hidden;
+          transition:
+            transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+            opacity 0.28s ease,
+            visibility 0.32s;
+          z-index: 49;
+        }
+        .lfm-nav.is-open {
+          transform: translateY(0);
+          opacity: 1;
+          pointer-events: auto;
+          visibility: visible;
+        }
+        .lfm-nav .nav-link {
+          font-size: 13px;
+          padding: 8px 0;
+          border-bottom: 1px solid rgba(22, 21, 19, 0.05);
+        }
+        .lfm-nav .lfm-nav-cta {
+          margin-top: 6px;
+          text-align: center;
+          justify-content: center;
+          padding: 12px;
+        }
+        .lfm-floating-wa {
+          right: 16px;
+          bottom: 16px;
+          width: 52px;
+          height: 52px;
+        }
+        .lfm-floating-wa svg {
+          width: 27px;
+          height: 27px;
+        }
+
         .lfm-areas-section {
           padding: 24px 0 260px;
           min-height: calc(100svh + 260px);
@@ -2239,6 +2365,18 @@ const whatsappUrl =
             Solicitar Orientação
           </a>
         </nav>
+
+        <button
+          type="button"
+          class="lfm-mobile-menu-btn"
+          id="lfm-mobile-menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+        >
+          <span class="lfm-burger-line"></span>
+          <span class="lfm-burger-line"></span>
+          <span class="lfm-burger-line"></span>
+        </button>
       </div>
       <div class="lfm-scroll-progress" aria-hidden="true"></div>
     </header>
@@ -3271,6 +3409,36 @@ const whatsappUrl =
       </div>
     </footer>
 
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/5548988094141?text=Ol%C3%A1%2C%20Dr.%20Luiz%20Fernando.%20Gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica."
+      class="lfm-floating-wa"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Falar com Dr. Luiz Fernando Matias no WhatsApp"
+    >
+      <svg
+        version="1.0"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 512 512"
+        preserveAspectRatio="xMidYMid meet"
+        aria-hidden="true"
+      >
+        <g
+          transform="translate(0,512) scale(0.1,-0.1)"
+          fill="#ffffff"
+          stroke="none"
+        >
+          <path
+            d="M2290 4945 c-1101 -136 -1967 -1020 -2081 -2124 -17 -163 -7 -473 21 -630 43 -247 115 -465 227 -688 l56 -112 -167 -611 c-92 -337 -166 -613 -164 -614 2 -2 282 71 623 161 496 131 625 162 645 154 14 -5 79 -34 145 -64 214 -97 439 -161 676 -193 165 -22 454 -22 614 0 526 74 995 306 1365 676 194 193 323 370 445 611 110 217 188 454 232 704 25 146 25 577 0 730 -43 259 -110 466 -223 695 -323 651 -919 1115 -1632 1270 -222 48 -553 63 -782 35z m625 -414 c287 -53 525 -149 760 -306 402 -269 697 -686 814 -1148 86 -340 79 -726 -18 -1053 -158 -528 -533 -973 -1025 -1213 -286 -140 -550 -201 -871 -201 -368 0 -693 89 -1026 281 l-56 32 -368 -97 c-202 -53 -370 -95 -371 -93 -2 2 39 160 92 352 52 192 96 356 96 364 1 9 -25 59 -57 111 -472 768 -348 1780 295 2420 320 318 726 514 1180 570 123 15 429 4 555 -19z"
+          />
+          <path
+            d="M1641 3658 c-57 -28 -163 -153 -207 -245 -87 -180 -85 -408 5 -618 110 -259 399 -627 684 -871 200 -171 367 -272 612 -368 251 -98 299 -109 465 -109 131 0 152 2 212 25 100 38 175 85 249 158 58 57 70 75 89 135 23 76 37 197 26 239 -5 22 -34 40 -176 111 -260 130 -365 175 -409 175 -37 0 -43 -4 -87 -62 -101 -133 -194 -236 -218 -242 -29 -7 -86 14 -217 80 -213 106 -386 249 -535 440 -81 104 -154 222 -154 250 0 11 38 70 84 130 90 117 116 161 116 194 0 11 -20 66 -43 123 -24 56 -72 172 -107 257 -44 106 -74 165 -96 188 l-32 32 -108 0 c-91 0 -116 -4 -153 -22z"
+          />
+        </g>
+      </svg>
+    </a>
+
     <script is:inline>
       (() => {
         const reduced = window.matchMedia(
@@ -3279,6 +3447,25 @@ const whatsappUrl =
         const touch = window.matchMedia("(pointer: coarse)").matches;
         const rootEl = document.documentElement;
         const header = document.getElementById("lfm-site-header");
+
+        /* 0. Mobile Hamburger Menu Toggle */
+        const mobileMenuToggle = document.getElementById("lfm-mobile-menu-toggle");
+        const navEl = document.querySelector(".lfm-nav");
+        if (mobileMenuToggle && navEl) {
+          mobileMenuToggle.addEventListener("click", () => {
+            const isOpen = navEl.classList.toggle("is-open");
+            mobileMenuToggle.classList.toggle("is-open", isOpen);
+            mobileMenuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          });
+
+          navEl.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+              navEl.classList.remove("is-open");
+              mobileMenuToggle.classList.remove("is-open");
+              mobileMenuToggle.setAttribute("aria-expanded", "false");
+            });
+          });
+        }
 
         /* 1. Intro Veil lift */
         const veil = document.getElementById("ds-veil");
