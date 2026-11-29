@@ -4,6 +4,7 @@ export const prerender = false;
 import { resolveClient } from '../../clients/registry';
 import BaseLayout from '../../components/BaseLayout.astro';
 import SectionRenderer from '../../components/SectionRenderer.astro';
+import LuizFernandoMatias from '../../clients/components/luiz-fernando-matias/index.astro';
 
 const { slug } = Astro.params;
 
@@ -25,7 +26,9 @@ Astro.response.headers.set('X-Robots-Tag', 'noindex, nofollow');
 const homePage = client.pages.find(p => p.path === "") || client.pages[0];
 ---
 
-{isInactive ? (
+{slug === 'luiz-fernando-matias' ? (
+  <LuizFernandoMatias />
+) : isInactive ? (
   <BaseLayout title={`Demonstração Inativa | ${client.business.name}`}>
     <div style="min-height: 80vh; display: flex; align-items: center; justify-content: center; background: #090d16; color: #f1f5f9; padding: 2rem; font-family: system-ui, sans-serif;">
       <div style="background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; padding: 2.5rem; max-width: 540px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">

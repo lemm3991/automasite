@@ -3,6 +3,7 @@ import { getPublishedClients } from '../../clients/registry';
 import type { ClientConfig } from '../../clients/schema';
 import BaseLayout from '../../components/BaseLayout.astro';
 import SectionRenderer from '../../components/SectionRenderer.astro';
+import LuizFernandoMatias from '../../clients/components/luiz-fernando-matias/index.astro';
 
 export async function getStaticPaths() {
   const published = await getPublishedClients();
@@ -20,10 +21,14 @@ const { client } = Astro.props;
 const homePage = client.pages.find(p => p.path === "") || client.pages[0];
 ---
 
-<BaseLayout client={client} title={homePage.seo.title} description={homePage.seo.description} isPrivatePreview={true}>
-  <main>
-    {homePage.sections.map(section => (
-      <SectionRenderer section={section} client={client} />
-    ))}
-  </main>
-</BaseLayout>
+{client.slug === 'luiz-fernando-matias' ? (
+  <LuizFernandoMatias />
+) : (
+  <BaseLayout client={client} title={homePage.seo.title} description={homePage.seo.description} isPrivatePreview={true}>
+    <main>
+      {homePage.sections.map(section => (
+        <SectionRenderer section={section} client={client} />
+      ))}
+    </main>
+  </BaseLayout>
+)}
