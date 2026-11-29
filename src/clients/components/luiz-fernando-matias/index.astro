@@ -1518,15 +1518,21 @@ const whatsappUrl =
 
       @media (max-width: 960px) {
         .lfm-areas-section {
-          padding: 16px 0 24px;
-          min-height: calc(100svh - 60px);
+          padding: 24px 0 260px;
+          min-height: calc(100svh + 260px);
           display: flex;
           flex-direction: column;
           justify-content: flex-start;
           overflow: hidden;
         }
+        .lfm-areas-section .lfm-wrap {
+          width: 100%;
+          max-width: 100%;
+          margin: 0;
+        }
         .lfm-areas-section .ds-section-head {
-          margin-bottom: 12px;
+          padding-inline: clamp(16px, 5vw, 24px);
+          margin-bottom: 16px;
           gap: 4px;
         }
         .lfm-areas-section .ds-section-head h2 {
@@ -1539,15 +1545,20 @@ const whatsappUrl =
         .lfm-areas-grid {
           grid-template-columns: 1fr;
           gap: 14px;
+          width: 100%;
         }
         .lfm-area-media-box {
           width: 100%;
+          max-width: 100%;
           aspect-ratio: 18 / 10;
-          margin-inline: auto;
-          border-radius: 12px;
-          box-shadow: 0 10px 24px rgba(22, 21, 19, 0.1);
+          margin: 0;
+          border-radius: 0;
+          border: none;
+          box-shadow: 0 10px 24px rgba(22, 21, 19, 0.08);
+          flex-shrink: 0;
         }
         .lfm-area-stage {
+          padding-inline: clamp(16px, 5vw, 24px);
           gap: 6px;
         }
         .lfm-area-panel {
@@ -3534,7 +3545,21 @@ const whatsappUrl =
 
           const areasTrigger = ScrollTrigger.create({
             trigger: areasSection,
-            start: () => `top ${header ? header.offsetHeight : 68}px`,
+            start: () => {
+              const isMobile = window.innerWidth <= 960;
+              const h = header ? header.offsetHeight : (isMobile ? 56 : 68);
+              if (isMobile) {
+                const mediaBox = areasSection.querySelector(".lfm-area-media-box");
+                if (mediaBox) {
+                  const offset = Math.round(
+                    mediaBox.getBoundingClientRect().top -
+                      areasSection.getBoundingClientRect().top,
+                  );
+                  return `top+=${offset} ${h}px`;
+                }
+              }
+              return `top ${h}px`;
+            },
             end: () => `+=${Math.round(window.innerHeight * 3.4)}`,
             pin: true,
             pinSpacing: true,
