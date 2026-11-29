@@ -1534,12 +1534,54 @@ const whatsappUrl =
       .lfm-desktop-br {
         display: inline;
       }
-      @media (max-width: 768px) {
+      @media (max-width: 960px) {
+        .lfm-parallax-band {
+          min-height: 240px;
+        }
+        .lfm-parallax-media img {
+          object-position: left center;
+        }
+        .lfm-parallax-overlay {
+          background: linear-gradient(
+            180deg,
+            rgba(15, 14, 13, 0.88) 0%,
+            rgba(15, 14, 13, 0.76) 50%,
+            rgba(15, 14, 13, 0.9) 100%
+          );
+        }
         .lfm-parallax-content {
           flex-direction: column;
-          align-items: flex-start;
-          gap: 28px;
-          padding: 56px 0;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          gap: 12px;
+          padding: 26px 0;
+        }
+        .lfm-parallax-quote {
+          flex: none;
+          max-width: 100%;
+          width: 100%;
+          text-align: center;
+          margin: 0 auto;
+        }
+        .lfm-parallax-quote blockquote {
+          text-align: center;
+          font-size: clamp(19px, 5.2vw, 24px);
+          line-height: 1.34;
+          margin: 0 auto;
+        }
+        .lfm-parallax-action {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 100%;
+          margin: 0 auto;
+          text-align: center;
+        }
+        .lfm-parallax-action .shiny-cta {
+          padding: 0.82rem 1.6rem;
+          font-size: 0.88rem;
+          margin: 0 auto;
         }
         .lfm-desktop-br {
           display: none;
@@ -2736,10 +2778,7 @@ const whatsappUrl =
       <div class="lfm-wrap lfm-parallax-content">
         <div class="lfm-parallax-quote lfm-animate-card">
           <blockquote>
-            “Decisões jurídicas exigem<br class="lfm-desktop-br" />
-            informações corretas e<br class="lfm-desktop-br" />
-            acompanhamento em todas<br class="lfm-desktop-br" />
-            as etapas do processo.”
+            “Decisões jurídicas exigem <br class="lfm-desktop-br" />informações corretas e <br class="lfm-desktop-br" />acompanhamento em todas <br class="lfm-desktop-br" />as etapas do processo.”
           </blockquote>
         </div>
         <div class="lfm-parallax-action lfm-animate-card">
