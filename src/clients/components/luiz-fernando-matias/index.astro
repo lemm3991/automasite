@@ -2043,11 +2043,6 @@ const whatsappUrl =
         gap: 44px;
         align-items: start;
       }
-      @media (max-width: 960px) {
-        .lfm-cred-grid {
-          grid-template-columns: 1fr;
-        }
-      }
       .lfm-cred-mini-card {
         margin-top: 20px;
         display: flex;
@@ -2083,17 +2078,119 @@ const whatsappUrl =
         transform: translateX(4px);
         box-shadow: 0 12px 30px rgba(22, 21, 19, 0.06);
       }
+      .lfm-cred-header {
+        display: block;
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 0;
+        margin: 0;
+        text-align: left;
+        cursor: default;
+        font: inherit;
+        color: inherit;
+      }
+      .lfm-cred-chevron {
+        display: none;
+      }
       .lfm-cred-item h3 {
         font-size: 17.5px;
         font-weight: 800;
         margin-bottom: 8px;
         letter-spacing: -0.015em;
       }
+      .lfm-cred-body {
+        display: block;
+      }
+      .lfm-cred-body > div {
+        overflow: visible;
+      }
       .lfm-cred-item p {
         font-family: var(--lfm-sans);
         font-size: 14.5px;
         line-height: 1.65;
         color: var(--lfm-muted);
+      }
+
+      /* Mobile: Trajetória cards accordion */
+      @media (max-width: 960px) {
+        .lfm-cred-grid {
+          grid-template-columns: 1fr;
+          gap: 24px;
+        }
+        .lfm-cred-timeline {
+          gap: 10px;
+        }
+        .lfm-cred-item {
+          padding: 16px 18px !important;
+          border-radius: 10px;
+          cursor: pointer;
+          -webkit-tap-highlight-color: transparent;
+          transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .lfm-cred-item:hover {
+          transform: none !important;
+        }
+        .lfm-cred-header {
+          display: flex !important;
+          justify-content: space-between !important;
+          align-items: center !important;
+          gap: 12px;
+          cursor: pointer;
+        }
+        .lfm-cred-item h3 {
+          font-size: 15.5px !important;
+          font-weight: 700;
+          line-height: 1.35;
+          margin: 0 !important;
+          color: var(--ink);
+          flex: 1;
+        }
+        .lfm-cred-chevron {
+          display: flex !important;
+          align-items: center;
+          justify-content: center;
+          width: 26px;
+          height: 26px;
+          border-radius: 50%;
+          background: rgba(22, 21, 19, 0.05);
+          color: var(--verm);
+          flex-shrink: 0;
+          transition: transform 0.28s var(--ease), background-color 0.2s ease, color 0.2s ease;
+        }
+        .lfm-cred-body {
+          display: grid !important;
+          grid-template-rows: 0fr !important;
+          opacity: 0 !important;
+          visibility: hidden !important;
+          transition: grid-template-rows 0.32s var(--ease), opacity 0.25s ease, margin-top 0.25s ease, visibility 0.25s;
+          margin-top: 0 !important;
+        }
+        .lfm-cred-body > div {
+          overflow: hidden !important;
+          min-height: 0 !important;
+        }
+        .lfm-cred-item p {
+          padding-top: 10px;
+          margin: 0;
+          font-size: 13.8px;
+          line-height: 1.58;
+        }
+        .lfm-cred-item.is-open {
+          border-left-color: var(--verm);
+          background: #ffffff;
+          box-shadow: 0 6px 20px rgba(22, 21, 19, 0.06);
+        }
+        .lfm-cred-item.is-open .lfm-cred-body {
+          grid-template-rows: 1fr !important;
+          opacity: 1 !important;
+          visibility: visible !important;
+          margin-top: 10px !important;
+        }
+        .lfm-cred-item.is-open .lfm-cred-chevron {
+          transform: rotate(180deg);
+          background: rgba(212, 61, 23, 0.12);
+        }
       }
 
       /* ==========================================================================
@@ -3049,47 +3146,91 @@ const whatsappUrl =
 
           <div class="lfm-cred-timeline">
             <article class="lfm-cred-item lfm-animate-card">
-              <h3>Formação Acadêmica na UNESC (2014–2019)</h3>
-              <p>
-                Graduado em Direito pela Universidade do Extremo Sul Catarinense
-                (UNESC), com Trabalho de Conclusão de Curso (2018) sobre o
-                reconhecimento do Princípio da Insignificância pelo Supremo
-                Tribunal Federal (HC nº 155.920/MG), aprofundando estudos
-                contínuos em Direito Público.
-              </p>
+              <button type="button" class="lfm-cred-header" aria-expanded="false">
+                <h3>Formação Acadêmica na UNESC (2014–2019)</h3>
+                <span class="lfm-cred-chevron" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+              <div class="lfm-cred-body">
+                <div>
+                  <p>
+                    Graduado em Direito pela Universidade do Extremo Sul Catarinense
+                    (UNESC), com Trabalho de Conclusão de Curso (2018) sobre o
+                    reconhecimento do Princípio da Insignificância pelo Supremo
+                    Tribunal Federal (HC nº 155.920/MG), aprofundando estudos
+                    contínuos em Direito Público.
+                  </p>
+                </div>
+              </div>
             </article>
 
             <article class="lfm-cred-item lfm-animate-card">
-              <h3>Atuação Contenciosa no TJSC e Justiça Eleitoral (TRE-SC)</h3>
-              <p>
-                Experiência prática comprovada em registros oficiais do Poder
-                Judiciário catarinense, incluindo agravo de instrumento na área
-                comercial e apelação de Direito Público no Tribunal de Justiça
-                de Santa Catarina (TJSC), bem como atuação recursal perante o
-                TRE-SC.
-              </p>
+              <button type="button" class="lfm-cred-header" aria-expanded="false">
+                <h3>Atuação Contenciosa no TJSC e Justiça Eleitoral (TRE-SC)</h3>
+                <span class="lfm-cred-chevron" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+              <div class="lfm-cred-body">
+                <div>
+                  <p>
+                    Experiência prática comprovada em registros oficiais do Poder
+                    Judiciário catarinense, incluindo agravo de instrumento na área
+                    comercial e apelação de Direito Público no Tribunal de Justiça
+                    de Santa Catarina (TJSC), bem como atuação recursal perante o
+                    TRE-SC.
+                  </p>
+                </div>
+              </div>
             </article>
 
             <article class="lfm-cred-item lfm-animate-card">
-              <h3>Vivência Institucional na Assembleia Legislativa (ALESC)</h3>
-              <p>
-                Atuação vinculada à Assembleia Legislativa de Santa Catarina
-                desde 2019 (Secretário Parlamentar em atividade externa com
-                referência a Forquilhinha/SC e passagem pelos gabinetes
-                parlamentares em 2022 e 2026), trazendo domínio direto do
-                funcionamento legislativo e administrativo público para a defesa
-                de seus clientes.
-              </p>
+              <button type="button" class="lfm-cred-header" aria-expanded="false">
+                <h3>Vivência Institucional na Assembleia Legislativa (ALESC)</h3>
+                <span class="lfm-cred-chevron" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+              <div class="lfm-cred-body">
+                <div>
+                  <p>
+                    Atuação vinculada à Assembleia Legislativa de Santa Catarina
+                    desde 2019 (Secretário Parlamentar em atividade externa com
+                    referência a Forquilhinha/SC e passagem pelos gabinetes
+                    parlamentares em 2022 e 2026), trazendo domínio direto do
+                    funcionamento legislativo e administrativo público para a defesa
+                    de seus clientes.
+                  </p>
+                </div>
+              </div>
             </article>
 
             <article class="lfm-cred-item lfm-animate-card">
-              <h3>Compromisso com Atendimento Próximo em Forquilhinha/SC</h3>
-              <p>
-                Atuação pautada nos pilares de{" "}
-                <strong>Respeito, Resultados e Atendimento Humanizado</strong>:
-                você dialoga diretamente com o advogado responsável e permanece
-                informado em cada etapa do procedimento.
-              </p>
+              <button type="button" class="lfm-cred-header" aria-expanded="false">
+                <h3>Compromisso com Atendimento Próximo em Forquilhinha/SC</h3>
+                <span class="lfm-cred-chevron" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+              <div class="lfm-cred-body">
+                <div>
+                  <p>
+                    Atuação pautada nos pilares de{" "}
+                    <strong>Respeito, Resultados e Atendimento Humanizado</strong>:
+                    você dialoga diretamente com o advogado responsável e permanece
+                    informado em cada etapa do procedimento.
+                  </p>
+                </div>
+              </div>
             </article>
           </div>
         </div>
@@ -3984,6 +4125,18 @@ const whatsappUrl =
             feedback.innerHTML = `Dados preparados com segurança. <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="color:#d43d17;font-weight:700;text-decoration:underline;">Abrir conversa no WhatsApp agora →</a> ou encaminhar para luiz.fermatias@hotmail.com.`;
           });
         }
+
+        /* 9. Credibilidade / Trajetória Cards Accordion (Mobile) */
+        const credItems = document.querySelectorAll(".lfm-cred-item");
+        credItems.forEach((item) => {
+          item.addEventListener("click", () => {
+            if (window.innerWidth > 960) return;
+            const isOpen = item.classList.contains("is-open");
+            const btn = item.querySelector(".lfm-cred-header");
+            item.classList.toggle("is-open", !isOpen);
+            if (btn) btn.setAttribute("aria-expanded", !isOpen ? "true" : "false");
+          });
+        });
       })();
     </script>
   </body>
