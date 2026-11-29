@@ -1792,6 +1792,69 @@ const whatsappUrl =
           height: 27px;
         }
 
+        /* 01 / Diagnóstico Inicial — Mobile Scroll Stacking */
+        #situacoes {
+          padding-top: 20px;
+          padding-bottom: 24px;
+          overflow: hidden;
+        }
+        #situacoes .ds-section-head {
+          padding-bottom: 4px;
+          margin-bottom: 12px;
+          gap: 10px;
+          border-bottom: none;
+        }
+        #situacoes .ds-section-head h2 {
+          font-size: clamp(22px, 6vw, 27px);
+          line-height: 1.15;
+          margin-bottom: 0;
+        }
+        #situacoes .ds-section-head p {
+          font-size: 13.5px;
+          line-height: 1.48;
+          margin: 0;
+        }
+        #situacoes .ds-section-head.lfm-animate-card,
+        #situacoes .lfm-situacao-card.lfm-animate-card {
+          opacity: 1 !important;
+          transition: none !important;
+        }
+        #situacoes .lfm-situacoes-grid {
+          display: block;
+          position: relative;
+          min-height: 410px;
+        }
+        #situacoes .lfm-situacao-card.card-glow {
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          width: 100%;
+          padding: 16px 18px 18px;
+          border-radius: 14px;
+          background: var(--ds-white);
+          box-shadow:
+            0 -6px 20px rgba(22, 21, 19, 0.07),
+            0 10px 24px rgba(22, 21, 19, 0.06);
+          will-change: transform;
+          transition: none;
+        }
+        #situacoes .lfm-situacao-card.card-glow .ds-badge {
+          margin-bottom: 8px;
+          font-size: 10px;
+          padding: 4px 10px;
+        }
+        #situacoes .lfm-situacao-card.card-glow h3 {
+          font-size: 16.5px;
+          line-height: 1.24;
+          margin: 0 0 6px;
+        }
+        #situacoes .lfm-situacao-card.card-glow p {
+          font-size: 13px;
+          line-height: 1.44;
+          margin: 0;
+        }
+
         .lfm-areas-section {
           padding: 24px 0 28px;
           min-height: auto;
@@ -4004,6 +4067,100 @@ const whatsappUrl =
               if (e2) e2.style.transform = `translate3d(${r2}%,0,0)`;
             });
           }
+        }
+
+        /* 6.2. Diagnóstico Inicial — Scroll Stacking exclusivo Mobile */
+        const situacoesSection = document.getElementById("situacoes");
+        if (situacoesSection && window.gsap && window.ScrollTrigger) {
+          gsap.registerPlugin(ScrollTrigger);
+          const mmSituacoes = gsap.matchMedia();
+
+          mmSituacoes.add("(max-width: 960px)", () => {
+            const headEl = situacoesSection.querySelector(".ds-section-head");
+            const headH2 = headEl?.querySelector("h2");
+            const headP = headEl?.querySelector("p");
+            const gridEl = situacoesSection.querySelector(".lfm-situacoes-grid");
+            const cards = Array.from(
+              situacoesSection.querySelectorAll(".lfm-situacao-card"),
+            );
+
+            if (!headEl || !headH2 || !headP || !gridEl || !cards.length) {
+              return;
+            }
+
+            const firstBadge = cards[0].querySelector(".ds-badge");
+            const badgeBottom = firstBadge
+              ? firstBadge.offsetTop + firstBadge.offsetHeight
+              : 38;
+            const stackStep = badgeBottom + 6;
+
+            const gridRect = gridEl.getBoundingClientRect();
+            const h2Rect = headH2.getBoundingClientRect();
+            const liftOffset = Math.max(
+              0,
+              Math.round(gridRect.top - (h2Rect.bottom + 14)),
+            );
+
+            const lastCardH = cards[cards.length - 1].offsetHeight || 180;
+            const finalStackBottom =
+              -liftOffset + stackStep * (cards.length - 1) + lastCardH + 12;
+            gridEl.style.height = `${Math.max(320, finalStackBottom)}px`;
+
+            const startBelow = Math.round(window.innerHeight * 0.9);
+            cards.forEach((card, i) => {
+              card.style.zIndex = String(i + 1);
+              gsap.set(card, { y: i === 0 ? 0 : startBelow });
+            });
+            gsap.set(headP, { opacity: 1, y: 0 });
+
+            const stackTl = gsap.timeline({
+              scrollTrigger: {
+                trigger: situacoesSection,
+                start: () => {
+                  const h = header ? header.offsetHeight : 60;
+                  return `top ${h + 4}px`;
+                },
+                end: () => `+=${Math.round(window.innerHeight * 3.8)}`,
+                pin: true,
+                pinSpacing: true,
+                scrub: 0.55,
+                anticipatePin: 1,
+                invalidateOnRefresh: true,
+              },
+            });
+
+            // 1. Texto complementar desaparece enquanto o 1º card ocupa o espaço até o título
+            stackTl.to(
+              headP,
+              { opacity: 0, y: -12, duration: 0.75, ease: "power1.out" },
+              0,
+            );
+            stackTl.to(
+              cards[0],
+              { y: -liftOffset, duration: 1, ease: "none" },
+              0,
+            );
+
+            // 2..6. Cards subsequentes sobem e param logo abaixo do badge do card anterior
+            for (let i = 1; i < cards.length; i++) {
+              stackTl.to(cards[i], {
+                y: -liftOffset + stackStep * i,
+                duration: 1,
+                ease: "none",
+              });
+            }
+
+            // Respiro sutil antes de liberar a rolagem normal da seção
+            stackTl.to({}, { duration: 0.35 });
+
+            return () => {
+              gridEl.style.height = "";
+              cards.forEach((c) => {
+                c.style.zIndex = "";
+              });
+              requestAnimationFrame(() => ScrollTrigger.refresh());
+            };
+          });
         }
 
         /* 6.5. Áreas de Atuação — Scroll Pin + Troca das 5 Áreas (Desktop & Mobile) */
