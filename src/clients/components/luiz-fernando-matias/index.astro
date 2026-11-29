@@ -2119,14 +2119,14 @@ const whatsappUrl =
           gap: 24px;
         }
         .lfm-cred-timeline {
-          gap: 10px;
+          gap: 8px;
         }
         .lfm-cred-item {
-          padding: 16px 18px !important;
-          border-radius: 10px;
+          padding: 10px 14px !important;
+          border-radius: 8px;
           cursor: pointer;
           -webkit-tap-highlight-color: transparent;
-          transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+          transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, padding 0.25s ease;
         }
         .lfm-cred-item:hover {
           transform: none !important;
@@ -2135,13 +2135,13 @@ const whatsappUrl =
           display: flex !important;
           justify-content: space-between !important;
           align-items: center !important;
-          gap: 12px;
+          gap: 10px;
           cursor: pointer;
         }
         .lfm-cred-item h3 {
-          font-size: 15.5px !important;
+          font-size: 14.5px !important;
           font-weight: 700;
-          line-height: 1.35;
+          line-height: 1.28;
           margin: 0 !important;
           color: var(--ink);
           flex: 1;
@@ -2150,13 +2150,17 @@ const whatsappUrl =
           display: flex !important;
           align-items: center;
           justify-content: center;
-          width: 26px;
-          height: 26px;
+          width: 22px;
+          height: 22px;
           border-radius: 50%;
           background: rgba(22, 21, 19, 0.05);
           color: var(--verm);
           flex-shrink: 0;
           transition: transform 0.28s var(--ease), background-color 0.2s ease, color 0.2s ease;
+        }
+        .lfm-cred-chevron svg {
+          width: 12px;
+          height: 12px;
         }
         .lfm-cred-body {
           display: grid !important;
@@ -2171,21 +2175,23 @@ const whatsappUrl =
           min-height: 0 !important;
         }
         .lfm-cred-item p {
-          padding-top: 10px;
+          padding-top: 8px;
           margin: 0;
-          font-size: 13.8px;
-          line-height: 1.58;
+          font-size: 13.5px;
+          line-height: 1.55;
+          color: var(--lfm-muted);
         }
         .lfm-cred-item.is-open {
+          padding: 12px 14px 14px !important;
           border-left-color: var(--verm);
           background: #ffffff;
-          box-shadow: 0 6px 20px rgba(22, 21, 19, 0.06);
+          box-shadow: 0 6px 18px rgba(22, 21, 19, 0.06);
         }
         .lfm-cred-item.is-open .lfm-cred-body {
           grid-template-rows: 1fr !important;
           opacity: 1 !important;
           visibility: visible !important;
-          margin-top: 10px !important;
+          margin-top: 6px !important;
         }
         .lfm-cred-item.is-open .lfm-cred-chevron {
           transform: rotate(180deg);
@@ -4131,10 +4137,18 @@ const whatsappUrl =
         credItems.forEach((item) => {
           item.addEventListener("click", () => {
             if (window.innerWidth > 960) return;
-            const isOpen = item.classList.contains("is-open");
+            const willOpen = !item.classList.contains("is-open");
+            // Fecha qualquer outro card que esteja aberto para manter a tela limpa
+            credItems.forEach((other) => {
+              if (other !== item && other.classList.contains("is-open")) {
+                other.classList.remove("is-open");
+                const otherBtn = other.querySelector(".lfm-cred-header");
+                if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
+              }
+            });
+            item.classList.toggle("is-open", willOpen);
             const btn = item.querySelector(".lfm-cred-header");
-            item.classList.toggle("is-open", !isOpen);
-            if (btn) btn.setAttribute("aria-expanded", !isOpen ? "true" : "false");
+            if (btn) btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
           });
         });
       })();
